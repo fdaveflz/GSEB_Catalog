@@ -16,9 +16,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 899.0,
+    "price": 999.0,
     "list_price": 999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 22 litros.",
@@ -58,9 +58,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2924.35,
+    "price": 4499.0,
     "list_price": 4499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 24/30 cm Excellence+",
@@ -79,9 +79,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1924.45,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Excellence+ 20cm Fusion Core",
@@ -100,9 +100,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 824.45,
+    "price": 1499.0,
     "list_price": 1499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Excellence+ 30cm Fusion Core",
@@ -121,30 +121,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1264.45,
+    "price": 2299.0,
     "list_price": 2299.0,
-    "on_sale": true
-  },
-  {
-    "name": "Sartén Excellence+ 24cm Fusion Core",
-    "reference": "2100139011",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
-    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
-    "skus": [
-      {
-        "sku_id": "1088",
-        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 934.45,
-    "list_price": 1699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaso de vidrio de 2.2 Lts del rango Infinyforce xl y Ultraforce+",
@@ -184,9 +163,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2449.0,
+    "price": 3849.0,
     "list_price": 3849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 20 piezas Easy Care",
@@ -205,9 +184,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2049.0,
+    "price": 3219.0,
     "list_price": 3219.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Milkpot Opti’Space 16 cm de acero con tapa",
+    "reference": "2100130060",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "* Acero inoxidable resistente. \n* Diseño apilable Opti’Space. \n* Incluye tapa de vidrio. \n* Compatible con todas las fuentes e inducción. \n* Apto lavavajillas.",
+    "url": "https://www.t-fal.com.mx/milkpot-opti-space-16-cm-de-acero-con-tapa/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158059/2100130060_G7371795_Lechero_CT_16cm_Opti_Space-1-.jpg?v=638932150358900000",
+    "skus": [
+      {
+        "sku_id": "970",
+        "sku_name": "Milkpot Opti’Space 16 cm de acero con tapa",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158059/2100130060_G7371795_Lechero_CT_16cm_Opti_Space-1-.jpg?v=638932150358900000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1199.0,
+    "list_price": 1199.0,
+    "on_sale": false
   },
   {
     "name": "Ventilador de Pedestal  Silence Force de 18\" con Control Remoto",
@@ -226,9 +226,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.35,
+    "price": 2199.0,
     "list_price": 2199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Access Steam Easy, elimina arrugas rápido",
@@ -247,9 +247,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 909.36,
+    "price": 1399.01,
     "list_price": 1399.01,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Pozolera Supercook 26 cm con tapa vidrio",
@@ -268,9 +268,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 799.0,
+    "price": 1299.0,
     "list_price": 1299.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Olla a presión 16L aluminio, segura y versátil",
+    "reference": "7114900080",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* La olla a presión de 16 litros. \n* Hecha de aluminio. \n* Garantiza seguridad y facilidad de uso para grandes preparaciones. \n* Equipada con 5 sistemas de seguridad. \n* Esta olla proporciona una experiencia de cocina sin riesgos. \n* Es ideal para cocinar grandes volúmenes de comida. \n* Ofreciendo versatilidad para una amplia variedad de recetas. \n* La construcción en aluminio asegura una estructura ligera y fácil manejo. \n* Permitiéndote cocinar eficientemente en cualquier ocasión. \n* Con esta olla a presión. \n* Podrás realizar grandes preparaciones de manera segura y rápida. \n* Manteniendo la frescura y calidad de tus alimentos.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-16l-aluminio-segura-y-versatil-943/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157973/YL307LA10_7114900080_OLLADEPRESION16QTDEALUMINIO_3168430228085-1-.jpg?v=638930556369500000",
+    "skus": [
+      {
+        "sku_id": "943",
+        "sku_name": "Olla a presión 16L aluminio, segura y versátil",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157973/YL307LA10_7114900080_OLLADEPRESION16QTDEALUMINIO_3168430228085-1-.jpg?v=638930556369500000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2519.0,
+    "list_price": 2519.0,
+    "on_sale": false
   },
   {
     "name": "Aspiradora Vertical 6 en 1 Inalámbrica X-Pert 7.60",
@@ -289,9 +310,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2499.0,
+    "price": 3999.0,
     "list_price": 3999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Removedor de Pelusas para Ropa y Telas",
@@ -310,9 +331,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 319.0,
+    "price": 349.0,
     "list_price": 349.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
+    "reference": "1830009871",
+    "brand": "T-fal",
+    "category": "Vaporizadores de mano",
+    "description": "* SOLUCIÓN 3 EN 1: Vaporiza, plancha y elimina pelusa con un solo equipo, cambiando fácilmente entre uso horizontal y vertical.<br>* VAPOR EXTRA POTENTE: Hasta 300% más vapor en modo Boost y calentamiento en solo 25 segundos para eliminar arrugas rápidamente.<br>* CUIDADO COMPLETO: Incluye 2 almohadillas reversibles para remover pelusa, cabello y micro-polvo, incluso en telas delicadas.<br>* MAYOR AUTONOMÍA: Tanque removible de 180 ml que brinda hasta 12 minutos de vapor continuo para cuidar varias prendas sin recargar.<br>* REFRESCA Y SANITIZA: El poder natural del vapor ayuda a eliminar hasta 99.99% de virus, bacterias y gérmenes, además de reducir olores.",
+    "url": "https://www.t-fal.com.mx/vaporizador-pure-force-3-en-1-vapor-planchado-y-eliminacion-de-pelusa-dt8765x1/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159886/1830009871_DT8765X1_T-FAL-Pure-Force-3-en-1-01-.webp?v=639193013818070000",
+    "skus": [
+      {
+        "sku_id": "1132",
+        "sku_name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159886/1830009871_DT8765X1_T-FAL-Pure-Force-3-en-1-01-.webp?v=639193013818070000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2039.0,
+    "list_price": 2039.0,
+    "on_sale": false
   },
   {
     "name": "Set de sartenes de 20, 24 y 26cm Easy cook negro",
@@ -331,9 +373,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 629.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire 6 L Infrared",
@@ -352,9 +394,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1949.35,
+    "price": 2999.0,
     "list_price": 2999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 20 piezas Refresh Ceramic Eucalyptus",
@@ -373,9 +415,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3329.0,
+    "price": 3699.0,
     "list_price": 3699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Crepera Excellence+ 25cm Fusion Core",
@@ -394,9 +436,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1099.45,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 12 piezas Refresh Ceramic Warm Beige",
@@ -415,9 +457,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2429.0,
+    "price": 2699.0,
     "list_price": 2699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de control para ollas a presión de alumino de 4, 6, 8, 12 y 16 litros.",
@@ -457,9 +499,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 199.0,
+    "price": 279.0,
     "list_price": 279.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Parrilla Panini 2 en 1",
+    "reference": "8010000457",
+    "brand": "T-fal",
+    "category": "Sandwicheras y Parillas",
+    "description": "* POTENCIA Y CONTROL PRECISO: La Parrilla Panini T-Fal 2 en 1 ofrece 850W de potencia y control de temperatura para lograr el dorado perfecto en cada alimento, haciendo de la cocción una experiencia única y eficiente.\n* COCCIÓN SALUDABLE: Con placas antiadherentes y apertura de 180°, cocina sin aceite y mantén el sabor, asegurando que tus comidas sean saludables y deliciosas sin renunciar a la calidad.\n* ADAPTABILIDAD Y UNIFORMIDAD: Su placa superior flotante ajusta al grosor de los alimentos, garantizando una cocción uniforme en sándwiches, carnes, pescados y verduras para resultados consistentes.\n* LIMPIEZA SENCILLA: Diseñada con canales que recogen la grasa natural, facilita la limpieza, mientras su asa de tacto frío ofrece confort y seguridad durante el uso.\n* ALMACENAMIENTO PRÁCTICO: Con un cierre que permite guardarla verticalmente, esta parrilla ahorra espacio en tu cocina, combinando practicidad y estilo en un solo producto.",
+    "url": "https://www.t-fal.com.mx/parrilla-panini-2-en-1/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159647/8010000457_SW332DMX_PARRILLA PANINI 2EN1_00.webp?v=639144642392100000",
+    "skus": [
+      {
+        "sku_id": "1025",
+        "sku_name": "Parrilla Panini 2 en 1",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159647/8010000457_SW332DMX_PARRILLA PANINI 2EN1_00.webp?v=639144642392100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 909.3,
+    "list_price": 909.3,
+    "on_sale": false
   },
   {
     "name": "Procesador de Alimentos Choppeo",
@@ -478,9 +541,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 844.35,
+    "price": 1299.0,
     "list_price": 1299.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Procesador de Alimentos Blend Up",
@@ -499,9 +562,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1819.35,
+    "price": 2799.0,
     "list_price": 2799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire 8 L Easy Fry & Grill Dual",
@@ -520,9 +583,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2699.0,
+    "price": 3989.0,
     "list_price": 3989.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Freidora de Aceite 3.5 L Oleo Clean Pro",
+    "reference": "7211001726",
+    "brand": "T-fal",
+    "category": "Freidoras de aire y aceite",
+    "description": "* Disfruta de una experiencia de fritura revolucionaria con la Freidora de Aceite Oleo Clean Pro. Con tecnología avanzada y un diseño intuitivo, esta freidora garantiza resultados perfectos cada vez, haciendo la limpieza y el uso fáciles y sin esfuerzo. Ideal para familias y amantes de la cocina que buscan calidad y practicidad. * Tecnología patentada de filtración de aceite: Filtra y almacena automáticamente el aceite usado en la caja proporcionada, manteniendo tu cocina libre de olores intensos y cochambre, y asegurando una fácil limpieza. * Control preciso de temperatura: Ajusta la temperatura de 135 °C a 190 °C para resultados de fritura óptimos, garantizando que tu comida se fríe a la perfección y conserva los sabores auténticos. * Capacidad generosa: Con capacidad de aceite de 3.5 litros y comida de 2.5 libras, esta freidora ofrece calentamiento uniforme y resultados dorados, ideal para preparar alimentos para hasta 6 personas. * Fritura segura y sin esfuerzo: Incluye tapa de bloqueo, ventana de visualización, asas de tacto frío y apagado automático, proporcionando tranquilidad y seguridad durante la fritura. * Limpieza ultra fácil: Componentes aptos para lavaplatos, incluyendo cesta de cocina, tazón, tapa y caja de aceite. Disfruta de la comodidad de una fritura profesional en casa sin complicaciones",
+    "url": "https://www.t-fal.com.mx/freidora-de-aceite-3-5-l-oleo-clean-pro/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158562/7211001726_FR800050_FREIDORA_OLEOCLEANPRO-1-.jpg?v=638950331678630000",
+    "skus": [
+      {
+        "sku_id": "991",
+        "sku_name": "Freidora de Aceite 3.5 L Oleo Clean Pro",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158562/7211001726_FR800050_FREIDORA_OLEOCLEANPRO-1-.jpg?v=638950331678630000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2309.0,
+    "list_price": 2309.0,
+    "on_sale": false
   },
   {
     "name": "Batería Opti’Space 6 pzas acero inoxidable, antiadherente",
@@ -541,30 +625,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2199.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
-  },
-  {
-    "name": "Milkpot Opti’Space 16 cm de acero con tapa",
-    "reference": "2100130060",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "* Acero inoxidable resistente. \n* Diseño apilable Opti’Space. \n* Incluye tapa de vidrio. \n* Compatible con todas las fuentes e inducción. \n* Apto lavavajillas.",
-    "url": "https://www.t-fal.com.mx/milkpot-opti-space-16-cm-de-acero-con-tapa/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158059/2100130060_G7371795_Lechero_CT_16cm_Opti_Space-1-.jpg?v=638932150358900000",
-    "skus": [
-      {
-        "sku_id": "970",
-        "sku_name": "Milkpot Opti’Space 16 cm de acero con tapa",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158059/2100130060_G7371795_Lechero_CT_16cm_Opti_Space-1-.jpg?v=638932150358900000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 659.45,
-    "list_price": 1199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Pure Pop Azul, con estilo en cualquier lugar",
@@ -583,9 +646,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 549.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Ultragliss Anti-calc Plus blue, máximo vapor",
@@ -604,51 +667,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.36,
+    "price": 2199.01,
     "list_price": 2199.01,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a presión 16L aluminio, segura y versátil",
-    "reference": "7114900080",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* La olla a presión de 16 litros. \n* Hecha de aluminio. \n* Garantiza seguridad y facilidad de uso para grandes preparaciones. \n* Equipada con 5 sistemas de seguridad. \n* Esta olla proporciona una experiencia de cocina sin riesgos. \n* Es ideal para cocinar grandes volúmenes de comida. \n* Ofreciendo versatilidad para una amplia variedad de recetas. \n* La construcción en aluminio asegura una estructura ligera y fácil manejo. \n* Permitiéndote cocinar eficientemente en cualquier ocasión. \n* Con esta olla a presión. \n* Podrás realizar grandes preparaciones de manera segura y rápida. \n* Manteniendo la frescura y calidad de tus alimentos.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-16l-aluminio-segura-y-versatil-943/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157973/YL307LA10_7114900080_OLLADEPRESION16QTDEALUMINIO_3168430228085-1-.jpg?v=638930556369500000",
-    "skus": [
-      {
-        "sku_id": "943",
-        "sku_name": "Olla a presión 16L aluminio, segura y versátil",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157973/YL307LA10_7114900080_OLLADEPRESION16QTDEALUMINIO_3168430228085-1-.jpg?v=638930556369500000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1599.0,
-    "list_price": 2519.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a presión Compact Easy 8L inox., compacta y segura",
-    "reference": "7114000623",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* La olla a presión Compact Easy de 8 litros es la solución perfecta para una cocina segura y eficiente. \n* Fabricada en acero inoxidable. \n* Ofrece una resistencia excepcional y cuenta con 5 sistemas de seguridad que garantizan un uso sin riesgos. \n* Además. \n* Es compatible con todas las fuentes de calor hasta inducción. \n* Lo que la hace extremadamente versátil. \n* Su diseño compacto facilita su almacenamiento y manejo. \n* Permitiendo que prepares tus comidas con facilidad. \n* Gracias a su durabilidad y seguridad. \n* La Compact Easy se convierte en una herramienta indispensable para cualquier cocina.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-compact-easy-8l-inox-compacta-y-segura-944/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157979/7114000623_P3534447_OLLAPRESIONCOMPACTEASY8LT-FAL1-1-.jpg?v=638930557128870000",
-    "skus": [
-      {
-        "sku_id": "944",
-        "sku_name": "Olla a presión Compact Easy 8L inox., compacta y segura",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157979/7114000623_P3534447_OLLAPRESIONCOMPACTEASY8LT-FAL1-1-.jpg?v=638930557128870000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2199.45,
-    "list_price": 3999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Ingenio XL Force 12 pzas, antiadherente, apilable",
@@ -667,9 +688,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3799.0,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Generador de vapor Express Anti-calcio, resultados perfectos",
@@ -688,9 +709,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4549.3,
+    "price": 6998.92,
     "list_price": 6998.92,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Aspiradora Vertical 6 en 1 Inalámbrica X-Pert 9.60 + Plumero",
@@ -709,9 +730,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3699.0,
+    "price": 5899.0,
     "list_price": 5899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sahan 28 cm + LID excellence fusion black",
@@ -730,9 +751,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2249.0,
+    "price": 2499.0,
     "list_price": 2499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tapa para cafetera compatible de repuesto universal",
@@ -772,9 +793,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 629.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes Delight 20 y 24 cm Mineralia+ y Termo-Señal",
@@ -793,9 +814,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1519.0,
+    "price": 1679.0,
     "list_price": 1679.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaso de vidrio de 1.75Lts para licuadoras del rango Optimix, Powermix e Infinyforce",
@@ -882,25 +903,25 @@
     "on_sale": false
   },
   {
-    "name": "Sartén Renew On 20 cm cerámico, base de inducción y diseño ecológico",
-    "reference": "2100128297",
+    "name": "One pick pot pan 24cm Lichen",
+    "reference": "2100136980",
     "brand": "T-fal",
     "category": "Sartenes y ollas individuales",
-    "description": "* Revestimiento cerámico Inoceram antiadherente * Base difusora para calor uniforme * Compatible con todas las fuentes incluida inducción * Apto para lavavajillas * Fabricado en Francia con diseño ecológico",
-    "url": "https://www.t-fal.com.mx/sarten-renew-on-20-cm-ceramico-base-de-induccion-y-diseno-ecologico/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158325/2100128297_C4270232_Sarten_Renew_On_20cm-1-.jpg?v=638944268375270000",
+    "description": "* Aluminio resistente, con diseño elegante y práctico.\n* Revestimiento antiadherente Titanium duradero, menos grasa y fácil limpieza.\n* Base de inducción compatible con todas las fuentes de calor, calentamiento rápido.\n* Apto para lavavajillas, para mantenimiento sencillo y prolongación de la vida útil.\n* Versatilidad en recetas cotidianas y platos abundantes, fácil de usar.",
+    "url": "https://www.t-fal.com.mx/one-pick-pot-pan-24cm-amarillo/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158331/2100136980_G1748704_24cm_Green_Lichen_One_Pick_Pot_Pan-1-.jpg?v=638944268765070000",
     "skus": [
       {
-        "sku_id": "1039",
-        "sku_name": "Sartén Renew On 20 cm cerámico, base de inducción y diseño ecológico",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158325/2100128297_C4270232_Sarten_Renew_On_20cm-1-.jpg?v=638944268375270000"
+        "sku_id": "1038",
+        "sku_name": "One pick pot pan 24cm Amarillo",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158331/2100136980_G1748704_24cm_Green_Lichen_One_Pick_Pot_Pan-1-.jpg?v=638944268765070000"
       }
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 769.0,
-    "list_price": 849.0,
-    "on_sale": true
+    "price": 1399.0,
+    "list_price": 1399.0,
+    "on_sale": false
   },
   {
     "name": "Procesador de Alimentos Chopper Power Max",
@@ -919,9 +940,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 399.0,
+    "price": 569.0,
     "list_price": 569.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Olla a presión Compact Easy de 4L de acero inoxidable",
+    "reference": "7114000653",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* Con una capacidad de 4 litros hecha de acero inoxidable, esta olla proporciona la máxima seguridad y eficiencia en la cocina para recetas rápidas y deliciosas.\n* Dotada de 5 sistemas de seguridad, está especialmente diseñada para prever accidentes y garantizar la seguridad total durante cada uso y preparación.\n* Su compatibilidad con todas las fuentes de calor, incluida la indución, la hace extremadamente versátil, permitiendo que adaptes tu cocina a distintos métodos de cocción.\n* El diseño compacto facilita tanto el almacenamiento como el manejo, siendo perfecta para espacios reducidos y asegurando que cada uso sea sencillo y rápido.\n* Gracias a su construcción robusta y segura, la Compact Easy es una herramienta indispensable en cualquier hogar, favoreciendo la calidad y seguridad en todas tus cocinas.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-compact-easy-de-4l-de-acero-inoxidable/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158702/7114000653_P3534236_OLLAPRESIONCOMPACTEASY4LT-FAL-1-.jpg?v=638950359214900000",
+    "skus": [
+      {
+        "sku_id": "1018",
+        "sku_name": "Olla a presión Compact Easy de 4L de acero inoxidable",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158702/7114000653_P3534236_OLLAPRESIONCOMPACTEASY4LT-FAL-1-.jpg?v=638950359214900000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2699.0,
+    "list_price": 2699.0,
+    "on_sale": false
   },
   {
     "name": "Olla a presión Clipso Minut ECO de 6L de acero inoxidable",
@@ -940,9 +982,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3299.45,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Vaso Vidrio Ultraforce Cook",
@@ -961,30 +1003,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3249.35,
+    "price": 4999.0,
     "list_price": 4999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Freidora de Aceite 3.5 L Oleo Clean Pro",
-    "reference": "7211001726",
-    "brand": "T-fal",
-    "category": "Freidoras de aire y aceite",
-    "description": "* Disfruta de una experiencia de fritura revolucionaria con la Freidora de Aceite Oleo Clean Pro. Con tecnología avanzada y un diseño intuitivo, esta freidora garantiza resultados perfectos cada vez, haciendo la limpieza y el uso fáciles y sin esfuerzo. Ideal para familias y amantes de la cocina que buscan calidad y practicidad. * Tecnología patentada de filtración de aceite: Filtra y almacena automáticamente el aceite usado en la caja proporcionada, manteniendo tu cocina libre de olores intensos y cochambre, y asegurando una fácil limpieza. * Control preciso de temperatura: Ajusta la temperatura de 135 °C a 190 °C para resultados de fritura óptimos, garantizando que tu comida se fríe a la perfección y conserva los sabores auténticos. * Capacidad generosa: Con capacidad de aceite de 3.5 litros y comida de 2.5 libras, esta freidora ofrece calentamiento uniforme y resultados dorados, ideal para preparar alimentos para hasta 6 personas. * Fritura segura y sin esfuerzo: Incluye tapa de bloqueo, ventana de visualización, asas de tacto frío y apagado automático, proporcionando tranquilidad y seguridad durante la fritura. * Limpieza ultra fácil: Componentes aptos para lavaplatos, incluyendo cesta de cocina, tazón, tapa y caja de aceite. Disfruta de la comodidad de una fritura profesional en casa sin complicaciones",
-    "url": "https://www.t-fal.com.mx/freidora-de-aceite-3-5-l-oleo-clean-pro/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158562/7211001726_FR800050_FREIDORA_OLEOCLEANPRO-1-.jpg?v=638950331678630000",
-    "skus": [
-      {
-        "sku_id": "991",
-        "sku_name": "Freidora de Aceite 3.5 L Oleo Clean Pro",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158562/7211001726_FR800050_FREIDORA_OLEOCLEANPRO-1-.jpg?v=638950331678630000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1449.0,
-    "list_price": 2309.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 3 contenedores de vidrio Master Seal Glass",
@@ -1003,9 +1024,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 649.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Set de 4 cuchillos Ice Force de acero inoxidable",
+    "reference": "2100119885",
+    "brand": "T-fal",
+    "category": "Sets de cuchillos",
+    "description": "* El set de 4 cuchillos Ice Force incluye un pelador de 9 cm. \n* Un utilitario de 12 cm. \n* Un chef de 20 cm y un rebanador de 20 cm. \n* Todos fabricados en acero inoxidable alemán y forjados a temperaturas extremas para garantizar su durabilidad y resistencia. \n* Las hojas muy afiladas facilitan los cortes precisos. \n* Mientras que el diseño ergonómico asegura un agarre cómodo y seguro. \n* Este set es ideal para todo tipo de preparaciones. \n* Proporcionando herramientas de alta calidad para mejorar la eficiencia en la cocina. \n* Con tecnología Ice Force. \n* los cuchillos mantienen una larga vida útil. \n* Siendo una opción superior para cualquier cocina.",
+    "url": "https://www.t-fal.com.mx/set-de-4-cuchillos-ice-force-de-acero-inoxidable/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158077/2100119885_K2324S74_SET_4_PIEZAS_ICE_FORCE_-1-.jpg?v=638932151519100000",
+    "skus": [
+      {
+        "sku_id": "973",
+        "sku_name": "Set de 4 cuchillos Ice Force de acero inoxidable",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158077/2100119885_K2324S74_SET_4_PIEZAS_ICE_FORCE_-1-.jpg?v=638932151519100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 999.0,
+    "list_price": 999.0,
+    "on_sale": false
   },
   {
     "name": "Ventilador de Pedestal  Air Pro con mallas metálicas de 22\"",
@@ -1024,9 +1066,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1249.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 20cm Daily expert rojo",
@@ -1045,9 +1087,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 466.95,
+    "price": 849.0,
     "list_price": 849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Ultragliss Plus Autoclean, resultados impecables",
@@ -1066,30 +1108,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1559.35,
+    "price": 2399.0,
     "list_price": 2399.0,
-    "on_sale": true
-  },
-  {
-    "name": "Plancha Puregliss Black and Gold, planchado impecable",
-    "reference": "1830008915",
-    "brand": "T-fal",
-    "category": "Planchas de vapor",
-    "description": "* TRIPLE PROTECCIÓN CONTRA MANCHAS: El sistema exclusivo anti-sarro evita manchas y conserva el rendimiento de vapor por más tiempo, cuidando cada tejido de manera eficaz.\n* SUELA DURILIUM AIRGLIDE AUTOCLEAN: La suela Durilium Airglide ofrece un deslizamiento superior, amplia difusión de vapor y resistencia a rayaduras para un planchado sin esfuerzo. Además,  la tecnología Autoclean mantiene la suela siempre limpia, libre de pelusas y bolitas de la ropa. \n* ELIMINA TODAS LAS ARRUGAS: Con un golpe de vapor de 190 g/min, hasta las arrugas más rebeldes desaparecen, dejando tu ropa impecable y lista en segundos.\n* SEGURIDAD GARANTIZADA: La función Auto off apaga automáticamente la plancha cuando queda desatendida, brindándote tranquilidad en cada uso.\n* HIGIENE PERFECTA: Su poder de vapor no solo elimina arrugas, también ayuda a eliminar hasta el 99.99% de bacterias en las telas, para un cuidado más saludable.",
-    "url": "https://www.t-fal.com.mx/plancha-puregliss-black-and-gold-planchado-impecable-937/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157879/1830008915_FV8064X0_PUREGLISSBLACKANDGOLD-1-.jpg?v=638930443743100000",
-    "skus": [
-      {
-        "sku_id": "937",
-        "sku_name": "Plancha Puregliss Black and Gold, planchado impecable",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157879/1830008915_FV8064X0_PUREGLISSBLACKANDGOLD-1-.jpg?v=638930443743100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1939.0,
-    "list_price": 2149.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Virtuo Auto Off, resultados impecables",
@@ -1108,9 +1129,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 449.0,
+    "price": 599.0,
     "list_price": 599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Cafetera Filtro Elegance 7 tazas",
@@ -1129,9 +1150,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 551.85,
+    "price": 849.0,
     "list_price": 849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sandwichera Ultracompact Inox",
@@ -1150,9 +1171,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 324.35,
+    "price": 499.0,
     "list_price": 499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Olla a Presión Clipso América de 8L + 2 cuchillos con funda protectora Chef de 15 cm y pelador de 9 cm Comfort, P4500937M",
@@ -1381,30 +1402,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1099.45,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
-    "reference": "1830009871",
-    "brand": "T-fal",
-    "category": "Vaporizadores de mano",
-    "description": "* SOLUCIÓN 3 EN 1: Vaporiza, plancha y elimina pelusa con un solo equipo, cambiando fácilmente entre uso horizontal y vertical.<br>* VAPOR EXTRA POTENTE: Hasta 300% más vapor en modo Boost y calentamiento en solo 25 segundos para eliminar arrugas rápidamente.<br>* CUIDADO COMPLETO: Incluye 2 almohadillas reversibles para remover pelusa, cabello y micro-polvo, incluso en telas delicadas.<br>* MAYOR AUTONOMÍA: Tanque removible de 180 ml que brinda hasta 12 minutos de vapor continuo para cuidar varias prendas sin recargar.<br>* REFRESCA Y SANITIZA: El poder natural del vapor ayuda a eliminar hasta 99.99% de virus, bacterias y gérmenes, además de reducir olores.",
-    "url": "https://www.t-fal.com.mx/vaporizador-pure-force-3-en-1-vapor-planchado-y-eliminacion-de-pelusa-dt8765x1/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159886/1830009871_DT8765X1_T-FAL-Pure-Force-3-en-1-01-.webp?v=639193013818070000",
-    "skus": [
-      {
-        "sku_id": "1132",
-        "sku_name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159886/1830009871_DT8765X1_T-FAL-Pure-Force-3-en-1-01-.webp?v=639193013818070000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1325.35,
-    "list_price": 2039.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 10 pzas Excellence inducción",
@@ -1423,9 +1423,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 9599.2,
+    "price": 11999.0,
     "list_price": 11999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Serenity 7 piezas Pink Clay",
@@ -1444,9 +1444,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3299.45,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 10 piezas Sensation Force Red",
@@ -1465,9 +1465,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3299.45,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 26/30 cm Hybrid Mesh",
@@ -1486,9 +1486,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 4999.0,
     "list_price": 4999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
@@ -1507,9 +1507,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 989.45,
+    "price": 1799.0,
     "list_price": 1799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire 6L Infrared XXL, Calentamiento Dual",
@@ -1528,9 +1528,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3149.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Mini Procesador de Alimentos Actimix",
@@ -1549,9 +1549,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1259.0,
+    "price": 1399.0,
     "list_price": 1399.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batidora Bake Easy, Compacta y Fácil de Usar",
@@ -1570,9 +1570,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1799.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 10 pzas Pro Tri-Ply Acero inoxidable",
@@ -1591,9 +1591,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 10799.0,
+    "price": 11999.0,
     "list_price": 11999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 26cm Tri-ply Mesh",
@@ -1612,9 +1612,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2699.0,
+    "price": 2999.0,
     "list_price": 2999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 12 y 16 litros.",
@@ -1654,9 +1654,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2249.0,
+    "price": 2499.0,
     "list_price": 2499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes Stone Force 20 y 26 cm Platinum non-stick y Termo-Señal",
@@ -1675,9 +1675,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1374.45,
+    "price": 2499.0,
     "list_price": 2499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Cronometro para ollas a presión de la gama Clipso.",
@@ -1696,9 +1696,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 519.0,
+    "price": 569.0,
     "list_price": 569.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de control para ollas de presión de aluminio de 12 y 16 litros.",
@@ -1780,9 +1780,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2599.35,
+    "price": 3999.0,
     "list_price": 3999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tapa de vidrio templado de 30 cm con válvula de liberación de presión",
@@ -1822,9 +1822,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3149.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Powermax XXL 1100W",
@@ -1843,9 +1843,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1199.0,
+    "price": 1699.0,
     "list_price": 1699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Powermax Autolock 850W",
@@ -1864,9 +1864,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1049.0,
+    "price": 1599.0,
     "list_price": 1599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 2v vaso vidrio Ultraforce+",
@@ -1885,9 +1885,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 989.0,
+    "price": 1099.0,
     "list_price": 1099.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
@@ -1906,9 +1906,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 769.0,
+    "price": 849.0,
     "list_price": 849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 2 V Vaso Vidrio Power Mix",
@@ -1927,9 +1927,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 449.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire 7L Infrared, Calentamiento Dual, Doble Ventana",
@@ -1948,9 +1948,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2699.0,
+    "price": 4299.0,
     "list_price": 4299.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador vertical Origin Home, prendas siempre listas",
@@ -1969,9 +1969,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1799.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 2 piezas de termos de 0.700 L  Bludrop",
@@ -1990,9 +1990,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 999.0,
+    "price": 1599.0,
     "list_price": 1599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 2 piezas de termos de 0.500 L Classic Mug",
@@ -2011,9 +2011,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 949.0,
+    "price": 1499.0,
     "list_price": 1499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Renew On 20, 24 y 28 cm cerámico Inoceram y base inducción",
@@ -2032,9 +2032,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1849.0,
+    "price": 2899.0,
     "list_price": 2899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Renew On 24 y 28 cm cerámico Inoceram y base de inducción",
@@ -2053,9 +2053,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1249.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de sartenes Delight 20, 24 y 28 cm Mineralia+ saludable",
@@ -2074,9 +2074,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3149.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Bloque de 5 cuchillos de titanio con antiadherente Fresh Kitchen",
@@ -2095,9 +2095,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1709.0,
+    "price": 1899.0,
     "list_price": 1899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Bloque de 5 cuchillos Ice Force de acero inoxidable",
@@ -2116,9 +2116,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1199.0,
+    "price": 1899.0,
     "list_price": 1899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Bloque 6 cuchillos Eversharp Pro afilador incluido color negro",
@@ -2137,9 +2137,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1759.45,
+    "price": 3199.0,
     "list_price": 3199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Cuchillo Eversharp Pro chef con bloque afilador color negro",
@@ -2158,30 +2158,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 949.0,
+    "price": 1499.0,
     "list_price": 1499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
-    "name": "One pick pot pan 24cm Lichen",
-    "reference": "2100136980",
+    "name": "Sartén Renew On 20 cm cerámico, base de inducción y diseño ecológico",
+    "reference": "2100128297",
     "brand": "T-fal",
     "category": "Sartenes y ollas individuales",
-    "description": "* Aluminio resistente, con diseño elegante y práctico.\n* Revestimiento antiadherente Titanium duradero, menos grasa y fácil limpieza.\n* Base de inducción compatible con todas las fuentes de calor, calentamiento rápido.\n* Apto para lavavajillas, para mantenimiento sencillo y prolongación de la vida útil.\n* Versatilidad en recetas cotidianas y platos abundantes, fácil de usar.",
-    "url": "https://www.t-fal.com.mx/one-pick-pot-pan-24cm-amarillo/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158331/2100136980_G1748704_24cm_Green_Lichen_One_Pick_Pot_Pan-1-.jpg?v=638944268765070000",
+    "description": "* Revestimiento cerámico Inoceram antiadherente * Base difusora para calor uniforme * Compatible con todas las fuentes incluida inducción * Apto para lavavajillas * Fabricado en Francia con diseño ecológico",
+    "url": "https://www.t-fal.com.mx/sarten-renew-on-20-cm-ceramico-base-de-induccion-y-diseno-ecologico/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158325/2100128297_C4270232_Sarten_Renew_On_20cm-1-.jpg?v=638944268375270000",
     "skus": [
       {
-        "sku_id": "1038",
-        "sku_name": "One pick pot pan 24cm Amarillo",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158331/2100136980_G1748704_24cm_Green_Lichen_One_Pick_Pot_Pan-1-.jpg?v=638944268765070000"
+        "sku_id": "1039",
+        "sku_name": "Sartén Renew On 20 cm cerámico, base de inducción y diseño ecológico",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158325/2100128297_C4270232_Sarten_Renew_On_20cm-1-.jpg?v=638944268375270000"
       }
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 899.0,
-    "list_price": 1399.0,
-    "on_sale": true
+    "price": 849.0,
+    "list_price": 849.0,
+    "on_sale": false
   },
   {
     "name": "One pick pot pan 22cm Amarillo",
@@ -2200,9 +2200,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 799.0,
+    "price": 1299.0,
     "list_price": 1299.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Delight 28 cm Mineralia+ con inducción",
@@ -2221,9 +2221,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 906.95,
+    "price": 1649.0,
     "list_price": 1649.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Delight 24 cm Mineralia+ con inducción",
@@ -2242,9 +2242,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 686.95,
+    "price": 1249.0,
     "list_price": 1249.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Renew+ 30 cm cerámico eco inducción",
@@ -2263,9 +2263,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1519.0,
+    "price": 1679.0,
     "list_price": 1679.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Renew+ 28 cm cerámico eco inducción",
@@ -2284,9 +2284,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1449.0,
+    "price": 1609.0,
     "list_price": 1609.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Renew+ 24 cm cerámico eco e inducción",
@@ -2305,9 +2305,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1079.0,
+    "price": 1189.0,
     "list_price": 1189.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Wok Delight 28 cm Mineralia+",
@@ -2326,9 +2326,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1249.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Wok Renew+ 28 cm cerámico eco con inducción",
@@ -2347,9 +2347,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1579.0,
+    "price": 1749.0,
     "list_price": 1749.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Parrilla gigante giant Plancha",
@@ -2368,30 +2368,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1559.35,
+    "price": 2399.0,
     "list_price": 2399.0,
-    "on_sale": true
-  },
-  {
-    "name": "Parrilla Panini 2 en 1",
-    "reference": "8010000457",
-    "brand": "T-fal",
-    "category": "Sandwicheras y Parillas",
-    "description": "* POTENCIA Y CONTROL PRECISO: La Parrilla Panini T-Fal 2 en 1 ofrece 850W de potencia y control de temperatura para lograr el dorado perfecto en cada alimento, haciendo de la cocción una experiencia única y eficiente.\n* COCCIÓN SALUDABLE: Con placas antiadherentes y apertura de 180°, cocina sin aceite y mantén el sabor, asegurando que tus comidas sean saludables y deliciosas sin renunciar a la calidad.\n* ADAPTABILIDAD Y UNIFORMIDAD: Su placa superior flotante ajusta al grosor de los alimentos, garantizando una cocción uniforme en sándwiches, carnes, pescados y verduras para resultados consistentes.\n* LIMPIEZA SENCILLA: Diseñada con canales que recogen la grasa natural, facilita la limpieza, mientras su asa de tacto frío ofrece confort y seguridad durante el uso.\n* ALMACENAMIENTO PRÁCTICO: Con un cierre que permite guardarla verticalmente, esta parrilla ahorra espacio en tu cocina, combinando practicidad y estilo en un solo producto.",
-    "url": "https://www.t-fal.com.mx/parrilla-panini-2-en-1/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159647/8010000457_SW332DMX_PARRILLA PANINI 2EN1_00.webp?v=639144642392100000",
-    "skus": [
-      {
-        "sku_id": "1025",
-        "sku_name": "Parrilla Panini 2 en 1",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159647/8010000457_SW332DMX_PARRILLA PANINI 2EN1_00.webp?v=639144642392100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 591.04,
-    "list_price": 909.3,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Parrilla Compact Panini",
@@ -2410,9 +2389,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 449.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sandwichera 3 en 1 Ultracompact",
@@ -2431,9 +2410,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1104.35,
+    "price": 1699.0,
     "list_price": 1699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Crepera Crepparty",
@@ -2452,30 +2431,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1299.35,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a presión Compact Easy de 4L de acero inoxidable",
-    "reference": "7114000653",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* Con una capacidad de 4 litros hecha de acero inoxidable, esta olla proporciona la máxima seguridad y eficiencia en la cocina para recetas rápidas y deliciosas.\n* Dotada de 5 sistemas de seguridad, está especialmente diseñada para prever accidentes y garantizar la seguridad total durante cada uso y preparación.\n* Su compatibilidad con todas las fuentes de calor, incluida la indución, la hace extremadamente versátil, permitiendo que adaptes tu cocina a distintos métodos de cocción.\n* El diseño compacto facilita tanto el almacenamiento como el manejo, siendo perfecta para espacios reducidos y asegurando que cada uso sea sencillo y rápido.\n* Gracias a su construcción robusta y segura, la Compact Easy es una herramienta indispensable en cualquier hogar, favoreciendo la calidad y seguridad en todas tus cocinas.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-compact-easy-de-4l-de-acero-inoxidable/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158702/7114000653_P3534236_OLLAPRESIONCOMPACTEASY4LT-FAL-1-.jpg?v=638950359214900000",
-    "skus": [
-      {
-        "sku_id": "1018",
-        "sku_name": "Olla a presión Compact Easy de 4L de acero inoxidable",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158702/7114000653_P3534236_OLLAPRESIONCOMPACTEASY4LT-FAL-1-.jpg?v=638950359214900000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1484.45,
-    "list_price": 2699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Olla a presión Clipso Tempo de aluminio antiadherente color negro",
@@ -2494,9 +2452,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 5649.0,
+    "price": 7199.0,
     "list_price": 7199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Personal Lightmix",
@@ -2515,9 +2473,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 649.0,
+    "price": 999.0,
     "list_price": 999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Procesador de Alimentos Fresh Express",
@@ -2536,9 +2494,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1299.35,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Personal Lightmix",
@@ -2557,9 +2515,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 649.35,
+    "price": 999.0,
     "list_price": 999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Mini Procesador de Alimentos Actimix",
@@ -2578,9 +2536,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1299.35,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Vaso Vidrio Ultraforce Auto",
@@ -2599,9 +2557,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1689.35,
+    "price": 2599.0,
     "list_price": 2599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
@@ -2620,9 +2578,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 809.0,
+    "price": 899.0,
     "list_price": 899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Vaso Tritán Infinymix",
@@ -2641,9 +2599,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3249.35,
+    "price": 4999.0,
     "list_price": 4999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 8 V Vaso Vidrio Ultraforce",
@@ -2662,9 +2620,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1071.85,
+    "price": 1649.0,
     "list_price": 1649.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 12 V Vaso Vidrio Infinyforce XL",
@@ -2683,9 +2641,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 779.35,
+    "price": 1199.0,
     "list_price": 1199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 14 V Vaso Vidrio Infinyforce XL",
@@ -2704,9 +2662,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 909.35,
+    "price": 1399.0,
     "list_price": 1399.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora 2 V Vaso Vidrio Power Mix",
@@ -2725,9 +2683,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 449.0,
+    "price": 649.0,
     "list_price": 649.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Vaso Vidrio Ultraforce Pro Inox",
@@ -2746,9 +2704,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1689.35,
+    "price": 2599.0,
     "list_price": 2599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Ingenio Preference 12 pzas acero inoxidable e inducción",
@@ -2767,9 +2725,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 6119.0,
+    "price": 6789.0,
     "list_price": 6789.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Ingenio Delight sartén 28 cm + cazo 18 cm",
@@ -2788,9 +2746,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1249.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Horno Eléctrico 40 L",
@@ -2809,9 +2767,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2879.0,
+    "price": 3199.0,
     "list_price": 3199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Horno Tostador 9 L",
@@ -2830,9 +2788,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1039.35,
+    "price": 1599.0,
     "list_price": 1599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire XL Surface",
@@ -2851,9 +2809,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2599.35,
+    "price": 3999.0,
     "list_price": 3999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aceite 1.8 L Oleo Clean Compact",
@@ -2872,9 +2830,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1754.35,
+    "price": 2699.0,
     "list_price": 2699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Extractor de Jugo Frutelia",
@@ -2893,9 +2851,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1201.85,
+    "price": 1849.0,
     "list_price": 1849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Exprimidor de jugo Citrus Press Pro",
@@ -2914,9 +2872,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 811.85,
+    "price": 1249.0,
     "list_price": 1249.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 3 contenedores 0.75/1.50/3 L one click",
@@ -2935,9 +2893,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 649.0,
+    "price": 719.0,
     "list_price": 719.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 3 contenedores de plástico de 1L Master Seal Fresh",
@@ -2956,9 +2914,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 609.0,
+    "price": 669.0,
     "list_price": 669.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 3 contenedores de vidrio 0.450 L Master Seal Glass",
@@ -2977,9 +2935,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 399.0,
+    "price": 669.0,
     "list_price": 669.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batidora de Inmersión Daily Chef",
@@ -2998,9 +2956,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 749.0,
+    "price": 1199.0,
     "list_price": 1199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batidora de Inmersión Turbomix",
@@ -3019,9 +2977,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 349.0,
+    "price": 499.0,
     "list_price": 499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador vertical Pro Style, vapor profesional en casa",
@@ -3040,9 +2998,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2599.39,
+    "price": 3999.06,
     "list_price": 3999.06,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 2 termos de 0.350 L Essential Mug para bebidas",
@@ -3061,30 +3019,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 799.0,
+    "price": 1299.0,
     "list_price": 1299.0,
-    "on_sale": true
-  },
-  {
-    "name": "Set de 4 cuchillos Ice Force de acero inoxidable",
-    "reference": "2100119885",
-    "brand": "T-fal",
-    "category": "Sets de cuchillos",
-    "description": "* El set de 4 cuchillos Ice Force incluye un pelador de 9 cm. \n* Un utilitario de 12 cm. \n* Un chef de 20 cm y un rebanador de 20 cm. \n* Todos fabricados en acero inoxidable alemán y forjados a temperaturas extremas para garantizar su durabilidad y resistencia. \n* Las hojas muy afiladas facilitan los cortes precisos. \n* Mientras que el diseño ergonómico asegura un agarre cómodo y seguro. \n* Este set es ideal para todo tipo de preparaciones. \n* Proporcionando herramientas de alta calidad para mejorar la eficiencia en la cocina. \n* Con tecnología Ice Force. \n* los cuchillos mantienen una larga vida útil. \n* Siendo una opción superior para cualquier cocina.",
-    "url": "https://www.t-fal.com.mx/set-de-4-cuchillos-ice-force-de-acero-inoxidable/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158077/2100119885_K2324S74_SET_4_PIEZAS_ICE_FORCE_-1-.jpg?v=638932151519100000",
-    "skus": [
-      {
-        "sku_id": "973",
-        "sku_name": "Set de 4 cuchillos Ice Force de acero inoxidable",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158077/2100119885_K2324S74_SET_4_PIEZAS_ICE_FORCE_-1-.jpg?v=638932151519100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 649.0,
-    "list_price": 999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Exprimidor de Jugo Basic Citrus Press",
@@ -3103,9 +3040,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 454.35,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Natural Force 9 pzas Mineralia+",
@@ -3124,9 +3061,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4949.45,
+    "price": 8999.0,
     "list_price": 8999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Excite Bronze 14 pzas antiadherente",
@@ -3145,9 +3082,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1249.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Ventilador de Pedestal Silence Force 18\" anti mosquitos",
@@ -3166,9 +3103,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1149.0,
+    "price": 1799.0,
     "list_price": 1799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Ventilador 3 en 1  Compact Force de 8\"",
@@ -3187,9 +3124,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 449.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador vertical con back Origin Home, prendas siempre listas",
@@ -3208,9 +3145,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2079.35,
+    "price": 3199.0,
     "list_price": 3199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Origin Travel, plegable y portátil",
@@ -3229,9 +3166,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 499.0,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Pure Pop Verde, con estilo en cualquier lugar",
@@ -3250,9 +3187,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 719.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador X-cel Steam Force, el vapor más poderoso",
@@ -3271,9 +3208,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1234.35,
+    "price": 1899.0,
     "list_price": 1899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Pure Pop Naranja, con estilo en cualquier lugar",
@@ -3292,9 +3229,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 549.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 32cm Daily expert rojo",
@@ -3313,9 +3250,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1149.0,
+    "price": 1499.0,
     "list_price": 1499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 28cm Daily expert rojo",
@@ -3334,9 +3271,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1009.0,
+    "price": 1299.0,
     "list_price": 1299.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 24cm Daily expert rojo",
@@ -3355,9 +3292,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 839.0,
+    "price": 1099.0,
     "list_price": 1099.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha de vapor Express Steam Turkitch, planchado rápido",
@@ -3376,9 +3313,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1079.0,
+    "price": 1199.0,
     "list_price": 1199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha de vapor Express Steam Blue Salt, planchado rápido",
@@ -3397,9 +3334,30 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 989.0,
+    "price": 1099.0,
     "list_price": 1099.0,
-    "on_sale": true
+    "on_sale": false
+  },
+  {
+    "name": "Plancha Puregliss Black and Gold, planchado impecable",
+    "reference": "1830008915",
+    "brand": "T-fal",
+    "category": "Planchas de vapor",
+    "description": "* TRIPLE PROTECCIÓN CONTRA MANCHAS: El sistema exclusivo anti-sarro evita manchas y conserva el rendimiento de vapor por más tiempo, cuidando cada tejido de manera eficaz.\n* SUELA DURILIUM AIRGLIDE AUTOCLEAN: La suela Durilium Airglide ofrece un deslizamiento superior, amplia difusión de vapor y resistencia a rayaduras para un planchado sin esfuerzo. Además,  la tecnología Autoclean mantiene la suela siempre limpia, libre de pelusas y bolitas de la ropa. \n* ELIMINA TODAS LAS ARRUGAS: Con un golpe de vapor de 190 g/min, hasta las arrugas más rebeldes desaparecen, dejando tu ropa impecable y lista en segundos.\n* SEGURIDAD GARANTIZADA: La función Auto off apaga automáticamente la plancha cuando queda desatendida, brindándote tranquilidad en cada uso.\n* HIGIENE PERFECTA: Su poder de vapor no solo elimina arrugas, también ayuda a eliminar hasta el 99.99% de bacterias en las telas, para un cuidado más saludable.",
+    "url": "https://www.t-fal.com.mx/plancha-puregliss-black-and-gold-planchado-impecable-937/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157879/1830008915_FV8064X0_PUREGLISSBLACKANDGOLD-1-.jpg?v=638930443743100000",
+    "skus": [
+      {
+        "sku_id": "937",
+        "sku_name": "Plancha Puregliss Black and Gold, planchado impecable",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157879/1830008915_FV8064X0_PUREGLISSBLACKANDGOLD-1-.jpg?v=638930443743100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2149.0,
+    "list_price": 2149.0,
+    "on_sale": false
   },
   {
     "name": "Plancha de vapor Ultragliss Plus Wine Gray, máximo vapor",
@@ -3418,9 +3376,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1234.29,
+    "price": 1898.91,
     "list_price": 1898.91,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Virtuo Cable retráctil, resultados impecables",
@@ -3439,9 +3397,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 809.0,
+    "price": 899.0,
     "list_price": 899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Olla a presión Compact Easy 6L inox., compacta y segura",
@@ -3460,9 +3418,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1979.45,
+    "price": 3599.0,
     "list_price": 3599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego Ingenio Delight sartenes 24 y 28 cm",
@@ -3481,9 +3439,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1399.0,
+    "price": 2199.0,
     "list_price": 2199.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Ingenio XL Force 5 piezas con inducción",
@@ -3502,9 +3460,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2049.0,
+    "price": 2269.0,
     "list_price": 2269.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Mango Ingenio Basic desmontable ultra seguro",
@@ -3523,9 +3481,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 299.0,
+    "price": 449.0,
     "list_price": 449.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 5 contenedores de plástico  Master Seal Fresh",
@@ -3544,9 +3502,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 349.0,
+    "price": 549.0,
     "list_price": 549.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Delight 10 pzas Mineralia+ inducción",
@@ -3565,9 +3523,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4999.0,
+    "price": 7999.0,
     "list_price": 7999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tostador Ultra Toaster 2 ranuras",
@@ -3586,9 +3544,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 454.35,
+    "price": 699.0,
     "list_price": 699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Espresseria Manual Máquina de Café",
@@ -3607,9 +3565,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 949.0,
+    "price": 1499.0,
     "list_price": 1499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Espresseria Manual LA-T",
@@ -3628,9 +3586,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3899.35,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén 20cm Delight",
@@ -3649,9 +3607,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 494.45,
+    "price": 899.0,
     "list_price": 899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de cuchillas para licuadoras vaso vidrio del rango Optimix, Powermix e Infinyforce",
@@ -3693,6 +3651,27 @@
     "country": "México",
     "price": 34.0,
     "list_price": 34.0,
+    "on_sale": false
+  },
+  {
+    "name": "Sartén Excellence+ 24cm Fusion Core",
+    "reference": "2100139011",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
+    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
+    "skus": [
+      {
+        "sku_id": "1088",
+        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1699.0,
+    "list_price": 1699.0,
     "on_sale": false
   },
   {
@@ -3840,6 +3819,27 @@
     "country": "México",
     "price": 2399.0,
     "list_price": 2399.0,
+    "on_sale": false
+  },
+  {
+    "name": "Olla a presión Compact Easy 8L inox., compacta y segura",
+    "reference": "7114000623",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* La olla a presión Compact Easy de 8 litros es la solución perfecta para una cocina segura y eficiente. \n* Fabricada en acero inoxidable. \n* Ofrece una resistencia excepcional y cuenta con 5 sistemas de seguridad que garantizan un uso sin riesgos. \n* Además. \n* Es compatible con todas las fuentes de calor hasta inducción. \n* Lo que la hace extremadamente versátil. \n* Su diseño compacto facilita su almacenamiento y manejo. \n* Permitiendo que prepares tus comidas con facilidad. \n* Gracias a su durabilidad y seguridad. \n* La Compact Easy se convierte en una herramienta indispensable para cualquier cocina.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-compact-easy-8l-inox-compacta-y-segura-944/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157979/7114000623_P3534447_OLLAPRESIONCOMPACTEASY8LT-FAL1-1-.jpg?v=638930557128870000",
+    "skus": [
+      {
+        "sku_id": "944",
+        "sku_name": "Olla a presión Compact Easy 8L inox., compacta y segura",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157979/7114000623_P3534447_OLLAPRESIONCOMPACTEASY8LT-FAL1-1-.jpg?v=638930557128870000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 3999.0,
+    "list_price": 3999.0,
     "on_sale": false
   },
   {
@@ -4053,6 +4053,27 @@
     "on_sale": false
   },
   {
+    "name": "Batería Hard Titanium Pro 12 pzas inducción",
+    "reference": "2100119393",
+    "brand": "T-fal",
+    "category": "Baterías de cocina",
+    "description": "* Antiadherente Titanium anti-rayaduras extra resistente.\n* Diseñado para soportar el uso diario y utensilios metálicos sin dañarse.\n* Base Thermo-Fusion+ que ofrece un calentamiento rápido y homogéneo.\n* Optimizando los tiempos de cocción en todas las recetas.\n* Tecnología Thermo-Signal en sartenes.\n* Que indica el momento ideal para iniciar la cocción y obtener un sellado perfecto.\n* Set completo con sartenes.\n* Ollas.\n* Cazo.\n* Cacerola.\n* Evaporera y utensilios robustos.\n* Perfecto para la cocina intensiva en casa.\n* Compatible con todas las cocinas.\n* Incluida inducción.\n* Apta para lavavajillas y fabricada en Francia en elegante color negro.",
+    "url": "https://www.t-fal.com.mx/bateria-hard-titanium-pro-12-pzas-induccion-953/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158033/2100119393_G2699082_SETBAT12PCSHARDTITANIUMPROIND-1-.jpg?v=638930564573700000",
+    "skus": [
+      {
+        "sku_id": "953",
+        "sku_name": "Batería Hard Titanium Pro 12 pzas inducción",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158033/2100119393_G2699082_SETBAT12PCSHARDTITANIUMPROIND-1-.jpg?v=638930564573700000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 11999.0,
+    "list_price": 11999.0,
+    "on_sale": false
+  },
+  {
     "name": "Juego de 3 Utensilios Proflex Rojos",
     "reference": "9100034882",
     "brand": "T-fal",
@@ -4069,8 +4090,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": null,
-    "list_price": null,
+    "price": 999.0,
+    "list_price": 999.0,
     "on_sale": false
   },
   {
@@ -4239,27 +4260,6 @@
     "country": "México",
     "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": false
-  },
-  {
-    "name": "Batería Hard Titanium Pro 12 pzas inducción",
-    "reference": "2100119393",
-    "brand": "T-fal",
-    "category": "Baterías de cocina",
-    "description": "* Antiadherente Titanium anti-rayaduras extra resistente.\n* Diseñado para soportar el uso diario y utensilios metálicos sin dañarse.\n* Base Thermo-Fusion+ que ofrece un calentamiento rápido y homogéneo.\n* Optimizando los tiempos de cocción en todas las recetas.\n* Tecnología Thermo-Signal en sartenes.\n* Que indica el momento ideal para iniciar la cocción y obtener un sellado perfecto.\n* Set completo con sartenes.\n* Ollas.\n* Cazo.\n* Cacerola.\n* Evaporera y utensilios robustos.\n* Perfecto para la cocina intensiva en casa.\n* Compatible con todas las cocinas.\n* Incluida inducción.\n* Apta para lavavajillas y fabricada en Francia en elegante color negro.",
-    "url": "https://www.t-fal.com.mx/bateria-hard-titanium-pro-12-pzas-induccion-953/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158033/2100119393_G2699082_SETBAT12PCSHARDTITANIUMPROIND-1-.jpg?v=638930564573700000",
-    "skus": [
-      {
-        "sku_id": "953",
-        "sku_name": "Batería Hard Titanium Pro 12 pzas inducción",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158033/2100119393_G2699082_SETBAT12PCSHARDTITANIUMPROIND-1-.jpg?v=638930564573700000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 11999.0,
-    "list_price": 11999.0,
     "on_sale": false
   }
 ]
