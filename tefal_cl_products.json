@@ -294,6 +294,48 @@
     "on_sale": true
   },
   {
+    "name": "Wok 28 cm + Tapa Super Cook",
+    "reference": "2100123989",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras. | Posee una base difusora que permite una conducción perfecta de calor. | No solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. | Compatible con todo tipo de cocinas, excepto inducción.",
+    "url": "https://www.tefalstore.cl/tefal-wok-28-cm---tapa-super-cook/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000",
+    "skus": [
+      {
+        "sku_id": "207",
+        "sku_name": "Wok 28 cm + Tapa Super Cook",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 24990.0,
+    "list_price": 31990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Picadora Manual 5-Second Chopper",
+    "reference": "2100105212",
+    "brand": "Tefal",
+    "category": "Contenedores de Alimentos y Bebidas",
+    "description": "5-Second Chopper: La revolución del corte para picar de forma perfecta en un abrir y cerrar de ojos. |  La tecnología inteligente y el diseño de esta picadora manual de alimentos garantizan resultados eficientes en todo tipo de ingredientes. | Simplemente coloca la base para picar, agrega los ingredientes, cierra la tapa y tire del asa. | Esta picadora manual ecológica está equipada con cuchillas independientes de acero inoxidable ultrarresistentes que pueden hacer frente a cualquier tipo de alimento, así como un sistema de bloqueo seguro que promete total tranquilidad. |Recipiente cristalino, con una generosa capacidad de 900 ml, permite controlar fácilmente el progreso del corte, con una base antideslizante para una total comodidad y estabilidad.",
+    "url": "https://www.tefalstore.cl/moulinex-picadora-manual-5-second-chopper/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000",
+    "skus": [
+      {
+        "sku_id": "194",
+        "sku_name": "Picadora Manual 5-Second Chopper",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 14990.0,
+    "list_price": 21990.0,
+    "on_sale": true
+  },
+  {
     "name": "Eversharp Cuchillo con Afilador",
     "reference": "2100119195",
     "brand": "Tefal",
@@ -585,27 +627,6 @@
     "country": "Chile",
     "price": 34990.0,
     "list_price": 42990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Wok 28cm Excellence Cerámica FusionCore Tefal",
-    "reference": "2100137571",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
-    "url": "https://www.tefalstore.cl/wok-28cm-excellence-ceramica-fusioncore-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000",
-    "skus": [
-      {
-        "sku_id": "389",
-        "sku_name": "Wok 28 cm Excellence Cerámica FusionCore Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 43990.0,
-    "list_price": 54990.0,
     "on_sale": true
   },
   {
@@ -903,6 +924,27 @@
     "on_sale": true
   },
   {
+    "name": "Vaporizador de Prendas Pure Pop Verde Rowenta",
+    "reference": "1830008857",
+    "brand": "Rowenta",
+    "category": "Planchas Verticales",
+    "description": "CUIDADO EFICIENTE DE PRENDAS: Emisión de vapor de hasta 20 g/min,  para un planchado y purificación eficaz.|\nSISTEMA DE CABEZAL REVERSIBLE : El Iinnovador cabezal reversible permite cambiar fácilmente entre el lado quita pelusas y el lado de terciopelo para vaporizar telas delicadas, gruesas o quitar pelitos.|\nVAPOR DESINFECTANTE: El poder natural del vapor reduce olores, refresca y elimina hasta el 99,9% de virus, bacterias y gérmenes* de tu ropa.|\nCALENTAMIENTO RÁPIDO: Siempre listo en solo 15 segundos. Ideal para usos frecuentes y retoques de último minuto—tu solución de vapor lista al instante.|                                                                                                                                                                                                       ULTRA COMPACTO Y PRACTICO : Con menos de 1kg de peso y un deposito de agua extraible de 77ml  Pure Pop es  ideal para viajes y uso en el dia a dia. Su cable mide 2 mts para mayor comodidad.|\nMODERNO Y CON ESTILO: Estética única con cuatro colores vibrantes a elección. Aparato elegante con una estructura bien equilibrada (menos de 1 kg) y cómodo de sostener.|                                                                                                                                                        REPARABILIDAD DE 15 AÑOS: Entrega rápida y piezas de bajo costo disponibles en 6200 centros de reparación en todo el mundo, como parte de nuestro compromiso con el medio ambiente y la reducción de residuos |\n¿QUÉ INCLUYE LA CAJA?: Vaporizador Rowenta Pure POP, cabezal reversible, bolsa de viaje/almacenamiento.|                                                                                                                                                         *Virus: pruebas externas, 20 sept. en BCoV-1 y Norovirus murino en algodón.|\nBacterias y gérmenes: pruebas externas en Staphylococcus aureus y Klebsiella.",
+    "url": "https://www.tefalstore.cl/vaporizador-de-prendas-pure-pop-verde-rowenta/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205732/1-digital-rwt-dr2024d1-pop-h1-2326b276-d582-45e6-bf12-d8d6a7b2aa87.png?v=639090072993530000",
+    "skus": [
+      {
+        "sku_id": "332",
+        "sku_name": "Vaporizador de Prendas Pure Pop Verde Rowenta",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205732/1-digital-rwt-dr2024d1-pop-h1-2326b276-d582-45e6-bf12-d8d6a7b2aa87.png?v=639090072993530000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 34990.0,
+    "list_price": 49990.0,
+    "on_sale": true
+  },
+  {
     "name": "Tapa de Cristal 26 cm Ingenio Tefal",
     "reference": "2100127841",
     "brand": "Tefal",
@@ -1092,48 +1134,6 @@
     "on_sale": true
   },
   {
-    "name": "Wok 28 cm + Tapa Super Cook",
-    "reference": "2100123989",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras. | Posee una base difusora que permite una conducción perfecta de calor. | No solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. | Compatible con todo tipo de cocinas, excepto inducción.",
-    "url": "https://www.tefalstore.cl/tefal-wok-28-cm---tapa-super-cook/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000",
-    "skus": [
-      {
-        "sku_id": "207",
-        "sku_name": "Wok 28 cm + Tapa Super Cook",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 24990.0,
-    "list_price": 31990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Picadora Manual 5-Second Chopper",
-    "reference": "2100105212",
-    "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "5-Second Chopper: La revolución del corte para picar de forma perfecta en un abrir y cerrar de ojos. |  La tecnología inteligente y el diseño de esta picadora manual de alimentos garantizan resultados eficientes en todo tipo de ingredientes. | Simplemente coloca la base para picar, agrega los ingredientes, cierra la tapa y tire del asa. | Esta picadora manual ecológica está equipada con cuchillas independientes de acero inoxidable ultrarresistentes que pueden hacer frente a cualquier tipo de alimento, así como un sistema de bloqueo seguro que promete total tranquilidad. |Recipiente cristalino, con una generosa capacidad de 900 ml, permite controlar fácilmente el progreso del corte, con una base antideslizante para una total comodidad y estabilidad.",
-    "url": "https://www.tefalstore.cl/moulinex-picadora-manual-5-second-chopper/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000",
-    "skus": [
-      {
-        "sku_id": "194",
-        "sku_name": "Picadora Manual 5-Second Chopper",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 14990.0,
-    "list_price": 21990.0,
-    "on_sale": true
-  },
-  {
     "name": "Cafetera Espresso Full Auto Display Roja + Lechero",
     "reference": "8000035487",
     "brand": "Krups",
@@ -1152,6 +1152,27 @@
     "country": "Chile",
     "price": 359990.0,
     "list_price": 599990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla a Presión Secure Compact Acero Inoxidable 6L Tefal",
+    "reference": "7114000624",
+    "brand": "Tefal",
+    "category": "Ollas a Presión",
+    "description": "¡Máxima Seguridad! Satisface todas tus necesidades culinarias con la olla a presión Secure Compact de 6L Disfruta de una cocina saludable que conserva las vitaminas y los nutrientes de tus alimentos, todo en un diseño fácil de usar que hace de la seguridad una prioridad (5 niveles de seguridad).| Con  dos niveles de presión, cocina alimentos duros o blandos en su punto.|  Sistema seguro de cierre de Tapa que permite bloquear de manera óptima la olla a presión durante el proceso de cocción.|  Compatible con todas las cocinas, incluida inducción.|  Capacidad: 6L hasta 4 personas",
+    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-secure-compact-6l/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000",
+    "skus": [
+      {
+        "sku_id": "157",
+        "sku_name": "Olla a Presión Secure Compact 6L Acero Inoxidable",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 44990.0,
+    "list_price": 59990.0,
     "on_sale": true
   },
   {
@@ -1428,6 +1449,27 @@
     "on_sale": true
   },
   {
+    "name": "Wok 28cm Excellence Cerámica FusionCore Tefal",
+    "reference": "2100137571",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
+    "url": "https://www.tefalstore.cl/wok-28cm-excellence-ceramica-fusioncore-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000",
+    "skus": [
+      {
+        "sku_id": "389",
+        "sku_name": "Wok 28 cm Excellence Cerámica FusionCore Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 43990.0,
+    "list_price": 54990.0,
+    "on_sale": true
+  },
+  {
     "name": "Cafetera Espresso Authentic Black Krups",
     "reference": "8010001295",
     "brand": "Krups",
@@ -1551,27 +1593,6 @@
     "country": "Chile",
     "price": 99990.0,
     "list_price": 169990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Vaporizador de Prendas Pure Pop Verde Rowenta",
-    "reference": "1830008857",
-    "brand": "Rowenta",
-    "category": "Planchas Verticales",
-    "description": "CUIDADO EFICIENTE DE PRENDAS: Emisión de vapor de hasta 20 g/min,  para un planchado y purificación eficaz.|\nSISTEMA DE CABEZAL REVERSIBLE : El Iinnovador cabezal reversible permite cambiar fácilmente entre el lado quita pelusas y el lado de terciopelo para vaporizar telas delicadas, gruesas o quitar pelitos.|\nVAPOR DESINFECTANTE: El poder natural del vapor reduce olores, refresca y elimina hasta el 99,9% de virus, bacterias y gérmenes* de tu ropa.|\nCALENTAMIENTO RÁPIDO: Siempre listo en solo 15 segundos. Ideal para usos frecuentes y retoques de último minuto—tu solución de vapor lista al instante.|                                                                                                                                                                                                       ULTRA COMPACTO Y PRACTICO : Con menos de 1kg de peso y un deposito de agua extraible de 77ml  Pure Pop es  ideal para viajes y uso en el dia a dia. Su cable mide 2 mts para mayor comodidad.|\nMODERNO Y CON ESTILO: Estética única con cuatro colores vibrantes a elección. Aparato elegante con una estructura bien equilibrada (menos de 1 kg) y cómodo de sostener.|                                                                                                                                                        REPARABILIDAD DE 15 AÑOS: Entrega rápida y piezas de bajo costo disponibles en 6200 centros de reparación en todo el mundo, como parte de nuestro compromiso con el medio ambiente y la reducción de residuos |\n¿QUÉ INCLUYE LA CAJA?: Vaporizador Rowenta Pure POP, cabezal reversible, bolsa de viaje/almacenamiento.|                                                                                                                                                         *Virus: pruebas externas, 20 sept. en BCoV-1 y Norovirus murino en algodón.|\nBacterias y gérmenes: pruebas externas en Staphylococcus aureus y Klebsiella.",
-    "url": "https://www.tefalstore.cl/vaporizador-de-prendas-pure-pop-verde-rowenta/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205732/1-digital-rwt-dr2024d1-pop-h1-2326b276-d582-45e6-bf12-d8d6a7b2aa87.png?v=639090072993530000",
-    "skus": [
-      {
-        "sku_id": "332",
-        "sku_name": "Vaporizador de Prendas Pure Pop Verde Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205732/1-digital-rwt-dr2024d1-pop-h1-2326b276-d582-45e6-bf12-d8d6a7b2aa87.png?v=639090072993530000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 34990.0,
-    "list_price": 49990.0,
     "on_sale": true
   },
   {
@@ -2016,27 +2037,6 @@
     "on_sale": true
   },
   {
-    "name": "Máquina de Pan Baguette Moulinex",
-    "reference": "7211001300",
-    "brand": "Moulinex",
-    "category": "Máquinas de Pan",
-    "description": "Gran molde para pan antiadherente, permite preparar pan de hasta 1,5 kg.| Sus dos paletas giran en direcciones opuestas para mezclar y amasar de manera homogénea. |Prepara hasta 8 mini baguettes perfectamente doradas en dos tandas, con los platos para baguette y los accesorios de panadería.| Versátil: Los 16 programas de horno de pan baguette cubren todas tus necesidades de horneado, desde baguettes hasta pan básico, pan francés, pan sin gluten, pan sin sal, masa, pasteles, mermelada y pasta.|Prepara 3 tamaños de pan: 750gr, 1K y 1,5K de pan recién horneado. |Fácil de usar: simplemente agrega tus ingredientes, selecciona el programa y el horno de pan baguette hará el resto, desde amasar hasta hornear.",
-    "url": "https://www.tefalstore.cl/moulinex-maquina-de-pan-baguette/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205517/7211001300.jpg?v=639035775537870000",
-    "skus": [
-      {
-        "sku_id": "229",
-        "sku_name": "Máquina de Pan Baguette Moulinex",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205517/7211001300.jpg?v=639035775537870000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 129990.0,
-    "list_price": 169990.0,
-    "on_sale": true
-  },
-  {
     "name": "Olla Cocotte Air 24 cm",
     "reference": "2100127041",
     "brand": "Tefal",
@@ -2076,48 +2076,6 @@
     "country": "Chile",
     "price": 54990.0,
     "list_price": 69990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla Multifunción Turbo Cuisine 5L",
-    "reference": "7211004600",
-    "brand": "Moulinex",
-    "category": "Robot de Cocina",
-    "description": "¡Disfruta de todas tus comidas favoritas en poco tiempo!| Moulinex TURBO CUISINE es una olla multifunción que produce deliciosos resultados hasta 3 veces más rápido*, con un diseño especial para que todas tus comidas siempre salgan perfectas.| Cuenta con un bol esférico que ofrece una superficie de calentamiento más grande con una difusión y circulación de calor óptimas.| Consigue resultados tiernos y jugosos día tras día, con todo el placer de cocinar en casa sin complicaciones.| Cocina desde un plato principal hasta el postre, con un electrodoméstico que sirve como olla a presión, olla a vapor, sopera y más.| Todo al alcance de tu mano y sin esfuerzo gracias a una sola perilla de control intuitiva.| Elige entre 10 programas de cocción automáticos, más control manual y experimente la diferencia con Turbo Cuisine.| Fácil de usar y diseñada para satisfacer todas tus necesidades culinarias.",
-    "url": "https://www.tefalstore.cl/moulinex-olla-a-presion-electrica-turbo-cuisine-5l/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204914/7211004600.jpg?v=638913884176570000",
-    "skus": [
-      {
-        "sku_id": "160",
-        "sku_name": "Olla Multifunción Turbo Cuisine 5L",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204914/7211004600.jpg?v=638913884176570000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 84990.0,
-    "list_price": 129990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a Presión Secure Compact Acero Inoxidable 6L Tefal",
-    "reference": "7114000624",
-    "brand": "Tefal",
-    "category": "Ollas a Presión",
-    "description": "¡Máxima Seguridad! Satisface todas tus necesidades culinarias con la olla a presión Secure Compact de 6L Disfruta de una cocina saludable que conserva las vitaminas y los nutrientes de tus alimentos, todo en un diseño fácil de usar que hace de la seguridad una prioridad (5 niveles de seguridad).| Con  dos niveles de presión, cocina alimentos duros o blandos en su punto.|  Sistema seguro de cierre de Tapa que permite bloquear de manera óptima la olla a presión durante el proceso de cocción.|  Compatible con todas las cocinas, incluida inducción.|  Capacidad: 6L hasta 4 personas",
-    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-secure-compact-6l/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000",
-    "skus": [
-      {
-        "sku_id": "157",
-        "sku_name": "Olla a Presión Secure Compact 6L Acero Inoxidable",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 44990.0,
-    "list_price": 59990.0,
     "on_sale": true
   },
   {
@@ -2247,27 +2205,6 @@
     "on_sale": true
   },
   {
-    "name": "Jarra Térmica Ponza 1,9L Blanco Tefal",
-    "reference": "3100518605",
-    "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "Termo de aire ultra moderno y elegante para servir café a grandes grupos|\nTecnología Comfort Press que permite un servicio sin esfuerzo con un volumen generoso por bombeo, brindando control total sobre la cantidad|\nEstética versátil y estilizada que se integra perfectamente en cualquier entorno|\nCaracterísticas prácticas para facilitar la limpieza, el llenado, el transporte y el almacenamiento, incluyendo bandeja antigoteo removible y asa de fácil transporte|\nMantiene las bebidas a la temperatura perfecta: líquidos calientes hasta por 12 horas y fríos hasta por 24 horas|\nCapacidad ideal de 1,9 litros, perfecta para una amplia variedad de ocasiones\"",
-    "url": "https://www.tefalstore.cl/jarra-termica-ponza-1-9l-blanco-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000",
-    "skus": [
-      {
-        "sku_id": "362",
-        "sku_name": "Termo Sifón Ponza 1,9L Blanco Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 24990.0,
-    "list_price": 33490.0,
-    "on_sale": true
-  },
-  {
     "name": "Jarra Térmica Ponza 1,9L Gris Tefal",
     "reference": "3100518604",
     "brand": "Tefal",
@@ -2394,24 +2331,45 @@
     "on_sale": true
   },
   {
-    "name": "Tostador Soleil Moulinex",
-    "reference": "7211003349",
+    "name": "Máquina de Pan Baguette Moulinex",
+    "reference": "7211001300",
     "brand": "Moulinex",
-    "category": "Tostadores",
-    "description": "La tostadora Soleil presenta líneas sencillas y una estética vintage que aporta un estilo retro en tu cocina. | Con sus 7 niveles de tostado, garantiza tostadas de acabado perfecto, adaptadas a todos los gustos. | Al mismo tiempo, sus dos ranuras de ancho variable se adaptan tanto a rebanadas gruesas como finas, mientras que sus tres diferentes funciones con indicadores luminosos hacen que sea muy fácil de usar. | La función Stop cancela de inmediato el ciclo de tostado. | La función Descongelar descongela el pan.| La función Recalentar recalienta los alimentos previamente tostados. | Además, cuenta con una palanca de extracción para extraer hasta el trozo de pan más pequeño, una bandeja extraíble para migas que facilita la limpieza.",
-    "url": "https://www.tefalstore.cl/tostador-soleil-moulinex/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/197944/label-1.jpg?v=638887333264730000",
+    "category": "Máquinas de Pan",
+    "description": "Gran molde para pan antiadherente, permite preparar pan de hasta 1,5 kg.| Sus dos paletas giran en direcciones opuestas para mezclar y amasar de manera homogénea. |Prepara hasta 8 mini baguettes perfectamente doradas en dos tandas, con los platos para baguette y los accesorios de panadería.| Versátil: Los 16 programas de horno de pan baguette cubren todas tus necesidades de horneado, desde baguettes hasta pan básico, pan francés, pan sin gluten, pan sin sal, masa, pasteles, mermelada y pasta.|Prepara 3 tamaños de pan: 750gr, 1K y 1,5K de pan recién horneado. |Fácil de usar: simplemente agrega tus ingredientes, selecciona el programa y el horno de pan baguette hará el resto, desde amasar hasta hornear.",
+    "url": "https://www.tefalstore.cl/moulinex-maquina-de-pan-baguette/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205517/7211001300.jpg?v=639035775537870000",
     "skus": [
       {
-        "sku_id": "193",
-        "sku_name": "Tostador Soleil Moulinex",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/197944/label-1.jpg?v=638887333264730000"
+        "sku_id": "229",
+        "sku_name": "Máquina de Pan Baguette Moulinex",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205517/7211001300.jpg?v=639035775537870000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 24990.0,
-    "list_price": 32990.0,
+    "price": 129990.0,
+    "list_price": 169990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla Multifunción Turbo Cuisine 5L",
+    "reference": "7211004600",
+    "brand": "Moulinex",
+    "category": "Robot de Cocina",
+    "description": "¡Disfruta de todas tus comidas favoritas en poco tiempo!| Moulinex TURBO CUISINE es una olla multifunción que produce deliciosos resultados hasta 3 veces más rápido*, con un diseño especial para que todas tus comidas siempre salgan perfectas.| Cuenta con un bol esférico que ofrece una superficie de calentamiento más grande con una difusión y circulación de calor óptimas.| Consigue resultados tiernos y jugosos día tras día, con todo el placer de cocinar en casa sin complicaciones.| Cocina desde un plato principal hasta el postre, con un electrodoméstico que sirve como olla a presión, olla a vapor, sopera y más.| Todo al alcance de tu mano y sin esfuerzo gracias a una sola perilla de control intuitiva.| Elige entre 10 programas de cocción automáticos, más control manual y experimente la diferencia con Turbo Cuisine.| Fácil de usar y diseñada para satisfacer todas tus necesidades culinarias.",
+    "url": "https://www.tefalstore.cl/moulinex-olla-a-presion-electrica-turbo-cuisine-5l/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204914/7211004600.jpg?v=638913884176570000",
+    "skus": [
+      {
+        "sku_id": "160",
+        "sku_name": "Olla Multifunción Turbo Cuisine 5L",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204914/7211004600.jpg?v=638913884176570000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 84990.0,
+    "list_price": 129990.0,
     "on_sale": true
   },
   {
@@ -2517,27 +2475,6 @@
     "country": "Chile",
     "price": 79990.0,
     "list_price": 124990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a Presión Easy Aluminio 6L Tefal",
-    "reference": "7114900067",
-    "brand": "Tefal",
-    "category": "Ollas a Presión",
-    "description": "Olla a Presión de aluminio pulido que se abre y cierra con un solo click. | Cuenta con 5 sistemas de seguridad. | Cocina hasta 2 veces más rápido versus una olla convencional. | Compatible con todo tipo de cocinas, menos inducción. | Capacidad de 6L (4 a 6 personas).",
-    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-6-lts/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205773/7114900067.png?v=639094426366400000",
-    "skus": [
-      {
-        "sku_id": "44",
-        "sku_name": "Olla a Presión de Aluminio 6 Lts Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205773/7114900067.png?v=639094426366400000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 34990.0,
-    "list_price": 49990.0,
     "on_sale": true
   },
   {
@@ -2874,6 +2811,27 @@
     "country": "Chile",
     "price": 26990.0,
     "list_price": 39990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Jarra Térmica Ponza 1,9L Blanco Tefal",
+    "reference": "3100518605",
+    "brand": "Tefal",
+    "category": "Contenedores de Alimentos y Bebidas",
+    "description": "Termo de aire ultra moderno y elegante para servir café a grandes grupos|\nTecnología Comfort Press que permite un servicio sin esfuerzo con un volumen generoso por bombeo, brindando control total sobre la cantidad|\nEstética versátil y estilizada que se integra perfectamente en cualquier entorno|\nCaracterísticas prácticas para facilitar la limpieza, el llenado, el transporte y el almacenamiento, incluyendo bandeja antigoteo removible y asa de fácil transporte|\nMantiene las bebidas a la temperatura perfecta: líquidos calientes hasta por 12 horas y fríos hasta por 24 horas|\nCapacidad ideal de 1,9 litros, perfecta para una amplia variedad de ocasiones\"",
+    "url": "https://www.tefalstore.cl/jarra-termica-ponza-1-9l-blanco-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000",
+    "skus": [
+      {
+        "sku_id": "362",
+        "sku_name": "Termo Sifón Ponza 1,9L Blanco Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 24990.0,
+    "list_price": 33490.0,
     "on_sale": true
   },
   {
@@ -3507,6 +3465,27 @@
     "on_sale": true
   },
   {
+    "name": "Tostador Soleil Moulinex",
+    "reference": "7211003349",
+    "brand": "Moulinex",
+    "category": "Tostadores",
+    "description": "La tostadora Soleil presenta líneas sencillas y una estética vintage que aporta un estilo retro en tu cocina. | Con sus 7 niveles de tostado, garantiza tostadas de acabado perfecto, adaptadas a todos los gustos. | Al mismo tiempo, sus dos ranuras de ancho variable se adaptan tanto a rebanadas gruesas como finas, mientras que sus tres diferentes funciones con indicadores luminosos hacen que sea muy fácil de usar. | La función Stop cancela de inmediato el ciclo de tostado. | La función Descongelar descongela el pan.| La función Recalentar recalienta los alimentos previamente tostados. | Además, cuenta con una palanca de extracción para extraer hasta el trozo de pan más pequeño, una bandeja extraíble para migas que facilita la limpieza.",
+    "url": "https://www.tefalstore.cl/tostador-soleil-moulinex/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/197944/label-1.jpg?v=638887333264730000",
+    "skus": [
+      {
+        "sku_id": "193",
+        "sku_name": "Tostador Soleil Moulinex",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/197944/label-1.jpg?v=638887333264730000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 24990.0,
+    "list_price": 32990.0,
+    "on_sale": true
+  },
+  {
     "name": "Cafetera Espresso Full Auto Display Blanca + Lechero",
     "reference": "8000035488",
     "brand": "Krups",
@@ -3693,6 +3672,27 @@
     "country": "Chile",
     "price": 69990.0,
     "list_price": 104990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla a Presión Easy Aluminio 6L Tefal",
+    "reference": "7114900067",
+    "brand": "Tefal",
+    "category": "Ollas a Presión",
+    "description": "Olla a Presión de aluminio pulido que se abre y cierra con un solo click. | Cuenta con 5 sistemas de seguridad. | Cocina hasta 2 veces más rápido versus una olla convencional. | Compatible con todo tipo de cocinas, menos inducción. | Capacidad de 6L (4 a 6 personas).",
+    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-6-lts/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205773/7114900067.png?v=639094426366400000",
+    "skus": [
+      {
+        "sku_id": "44",
+        "sku_name": "Olla a Presión de Aluminio 6 Lts Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205773/7114900067.png?v=639094426366400000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 34990.0,
+    "list_price": 49990.0,
     "on_sale": true
   },
   {
@@ -3927,27 +3927,6 @@
     "on_sale": false
   },
   {
-    "name": "Plancha de Vapor Expertis Anti Calc Rowenta",
-    "reference": "1830031506",
-    "brand": "Rowenta",
-    "category": "Planchas a Vapor",
-    "description": "Con la plancha de vapor Rowenta Expertis Anticalc, disfrute de un rendimiento de vapor duradero para un planchado exitoso día tras día. Sus características principales son:| • Colector de cal extraíble patentado: para un fácil mantenimiento y una eficiencia óptima.| • Planchado ultrarrápido: gracias a la alta distribución de vapor de la suela Microsteam 400HD. |• Excelentes resultados: lo mejor en salida de vapor para sesiones de planchado efectivas incluso en las arrugas más difíciles.| • Punta de precisión: para abordar los detalles más pequeños.| • Fácil recarga: gracias a la ventana transparente del depósito de agua.| • Largas sesiones: gracias a un gran depósito de agua.|• Mango ergonómico: para un uso cómodo.| • Aerosol: para eliminar las arrugas difíciles con facilidad.",
-    "url": "https://www.tefalstore.cl/rowenta-plancha-de-vapor-expertis-anti-calc/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205453/1830031506.jpg?v=639035774838430000",
-    "skus": [
-      {
-        "sku_id": "236",
-        "sku_name": "Plancha de Vapor EXPERTIS ANTI CALC",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205453/1830031506.jpg?v=639035774838430000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 109990.0,
-    "list_price": 109990.0,
-    "on_sale": false
-  },
-  {
     "name": "Cafetera Espresso Intuition Preference Touch + Lechero",
     "reference": "8010000990",
     "brand": "Krups",
@@ -4029,6 +4008,27 @@
     "country": "Chile",
     "price": 219990.0,
     "list_price": 219990.0,
+    "on_sale": false
+  },
+  {
+    "name": "Plancha de Vapor Expertis Anti Calc Rowenta",
+    "reference": "1830031506",
+    "brand": "Rowenta",
+    "category": "Planchas a Vapor",
+    "description": "Con la plancha de vapor Rowenta Expertis Anticalc, disfrute de un rendimiento de vapor duradero para un planchado exitoso día tras día. Sus características principales son:| • Colector de cal extraíble patentado: para un fácil mantenimiento y una eficiencia óptima.| • Planchado ultrarrápido: gracias a la alta distribución de vapor de la suela Microsteam 400HD. |• Excelentes resultados: lo mejor en salida de vapor para sesiones de planchado efectivas incluso en las arrugas más difíciles.| • Punta de precisión: para abordar los detalles más pequeños.| • Fácil recarga: gracias a la ventana transparente del depósito de agua.| • Largas sesiones: gracias a un gran depósito de agua.|• Mango ergonómico: para un uso cómodo.| • Aerosol: para eliminar las arrugas difíciles con facilidad.",
+    "url": "https://www.tefalstore.cl/rowenta-plancha-de-vapor-expertis-anti-calc/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205453/1830031506.jpg?v=639035774838430000",
+    "skus": [
+      {
+        "sku_id": "236",
+        "sku_name": "Plancha de Vapor EXPERTIS ANTI CALC",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205453/1830031506.jpg?v=639035774838430000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 109990.0,
+    "list_price": 109990.0,
     "on_sale": false
   },
   {
