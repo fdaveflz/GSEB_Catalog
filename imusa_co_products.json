@@ -21,6 +21,27 @@
     "on_sale": true
   },
   {
+    "name": "Picador Imusa Power Max",
+    "reference": "8010001235",
+    "brand": "IMUSA",
+    "category": "Picatodo",
+    "description": "El sistema de un pulso del Picador Power Max permite procesar los alimentos de una manera fácil y rápida.|El Picador Power Max cuenta con dos (2) Velocidades que garantizan un corte y un triturado más fino de los alimentos. |El Picador Power Max cuenta con un sistema de seguridad que bloquea el funcionamiento del producto, si su recipiente no se encuentra asegurado a la base el motor. |Las cuchillas de acero inoxidable del Picador Power Max son altamente resistentes a la corrosión. Aptas para picar y moler múltiples alimentos.",
+    "url": "https://www.imusa.com.co/picador-imusa-power-max/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168243/8010001235-1.jpg?v=638355097383030000",
+    "skus": [
+      {
+        "sku_id": "920",
+        "sku_name": "Picador Imusa Power Max",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168243/8010001235-1.jpg?v=638355097383030000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 129903.0,
+    "list_price": 159900.0,
+    "on_sale": true
+  },
+  {
     "name": "Sartén Para Arepas IMUSA Smart Antiadherente",
     "reference": "5861031141",
     "brand": "IMUSA",
@@ -126,24 +147,66 @@
     "on_sale": true
   },
   {
-    "name": "Olla a Presión TEFAL Clipso de 6Litros con Vaporera",
-    "reference": "7114000652",
-    "brand": "TEFAL",
-    "category": "Ollas a presión",
-    "description": "Capacidad de 6 Litros, amplia para realizar preparaciones familiares en el día a día o para eventos especiales.| Cuenta con un sistema de apertura único que te permite abrir y cerrar la olla con una sola mano| Cuenta con 5 sistemas de seguridad para cuidar tu integridad mientras haces uso de ella| Elaborada en Acero Inoxidable, material ideal para ser duradero y preparar sin complicaciones a lo largo del tiempo.| Producto apto para uso en cualquier tipo de estufa (eléctrica, gas, vitro cerámica e inducción)",
-    "url": "https://www.imusa.com.co/olla-presion-tefal-clipso-6-litros-vaporera/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159223/3045384362365-1.jpg?v=637866227357600000",
+    "name": "Set de sartenes IMUSA  12, 18 y 20 cm Talent",
+    "reference": "5861029420",
+    "brand": "IMUSA",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Sartén de 12cm, 18cm y 20cm de diámetro con revestimiento Antiadherente Triforce, 3 veces más durable.| Espesor de 1,7mm, grosor ideal para obetener resultados perfectos.| Cuentan con Termo Señal que indica el momento ideal para iniciar tu preparación.| Base difusora especial para distribuir de manera uniforme el calor.",
+    "url": "https://www.imusa.com.co/set-de-sartenes-imusa-12-18-20-cm-talent/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163083/5861029420-1.jpg?v=637907661155000000",
     "skus": [
       {
-        "sku_id": "313",
-        "sku_name": "Olla a Presión TEFAL Clipso de 6Litros con Vaporera",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159223/3045384362365-1.jpg?v=637866227357600000"
+        "sku_id": "584",
+        "sku_name": "Set de sartenes IMUSA  12, 18 y 20 cm Talent",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163083/5861029420-1.jpg?v=637907661155000000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 389900.0,
-    "list_price": 519900.0,
+    "price": 76900.0,
+    "list_price": 159900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla Multifuncional IMUSA SPEEDY COOK 5 Litros",
+    "reference": "7211004418",
+    "brand": "IMUSA",
+    "category": "Multichef",
+    "description": "Cuenta con 10 programas preestablecidos, para preparar esas recetas que tanto te gustan. | Incluye tazón esférico, vaso dosificador, cuchara y vaporera. | Preestablece la Speedy Cook para que comience a funcionar en el momento que lo necesites.",
+    "url": "https://www.imusa.com.co/olla-multifuncional-imusa-speedy-cook-5-litros/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165295/7211004418-1.jpg?v=638001471612700000",
+    "skus": [
+      {
+        "sku_id": "506",
+        "sku_name": "Olla Multifuncional IMUSA SPEEDY COOK 5 Litros",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165295/7211004418-1.jpg?v=638001471612700000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 429900.0,
+    "list_price": 654899.0,
+    "on_sale": true
+  },
+  {
+    "name": "Licuadora IMUSA InfinyForce 10 Velocidades gris",
+    "reference": "5861031311",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Vaso de Vidrio con capacidad de 1,2Litros, gran capacidad para licuar y preparar deliciosas bebidas.| 10 Funciones + Pulso garantizando un control total de tus recetas.| Potencia de 600 Watts, ahorrando tiempo y permitiendo mejores resultados. | 6 Cuchillas en acero inoxidable altamente resistentes, óptimo rendimiento de corte para conseguir unos resultados increíblemente suaves",
+    "url": "https://www.imusa.com.co/licuadora-imusa-infinyforce-10-velocidades-gris/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169787/7702073810564-3.jpg?v=638755799694270000",
+    "skus": [
+      {
+        "sku_id": "358",
+        "sku_name": "Licuadora IMUSA InfinyForce 10 Velocidades gris",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169787/7702073810564-3.jpg?v=638755799694270000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 119900.0,
+    "list_price": 215900.0,
     "on_sale": true
   },
   {
@@ -210,6 +273,48 @@
     "on_sale": true
   },
   {
+    "name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
+    "reference": "C0060",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Motor Potente: 1100W para triturar ingredientes duros con toda la potencia. |Capacidad Generosa: Vaso de 2L, ideal para familias colombianas. |Vaso Duradero: En vidrio resistente, perfecto para uso diario. |Cuchillas PODEROSAS: 6 Cuchillas con tecnología POWELIX y recubrimiento en titania para mayor durabilidad. |Fácil de Usar: 3 programas (Licuado, Auto-limpieza, Hielo). |Diseño elegante y moderno:  Cuerpo en acero inoxidable totalmente resistente. |Confianza IMUSA: 2 años de garantía y 15 años de reparabilidad. |Antiadherente Triforce. |Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar. |Antiadherente seguro y de calidad. |Hecho sin PFOA, plomo ni cadmio. |Base difusora especial para distribuir de manera uniforme el calor. |Antiadherente exterior para mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/combo-licuadora-imusa-ultraforce-2x-1100w-con-vaso-de-vidrio-y-picatodo--juego-de-3-sartenes-antiadherentes/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000",
+    "skus": [
+      {
+        "sku_id": "1700",
+        "sku_name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 349900.0,
+    "list_price": 657800.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
+    "reference": "5861027846",
+    "brand": "IMUSA",
+    "category": "Ollas a presión",
+    "description": "Capacidad de 6 litros, ideal para preparar tus recetas para toda la familia.| Cuenta con 2 sistemas de seguridad para cocinar de manera segura.| Válvula controladora de presión de 76KPa, libera de forma constante la presión dentro de la olla. | Válvula seguridad de una posicion.",
+    "url": "https://www.imusa.com.co/olla-a-presion-imusa-maxi-6-litros-cierre-interno/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000",
+    "skus": [
+      {
+        "sku_id": "1675",
+        "sku_name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 104899.0,
+    "list_price": 104899.0,
+    "on_sale": false
+  },
+  {
     "name": "Ventilador SAMURAI ULTRA SILENCE FORCE 5 Velocidades, 2 En 1: Pedestal o Pared, Negro",
     "reference": "5861036309",
     "brand": "SAMURAI",
@@ -228,6 +333,27 @@
     "country": "Colombia",
     "price": 299900.0,
     "list_price": 369899.0,
+    "on_sale": true
+  },
+  {
+    "name": "Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable",
+    "reference": "2100137799",
+    "brand": "IMUSA",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
+    "url": "https://www.imusa.com.co/bateria-cocina-imusa-maestro-7-piezas-acero-inoxidable/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172401/2100137799-1.jpg?v=639112720160270000",
+    "skus": [
+      {
+        "sku_id": "1467",
+        "sku_name": "Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172401/2100137799-1.jpg?v=639112720160270000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 499900.0,
+    "list_price": 619899.0,
     "on_sale": true
   },
   {
@@ -250,6 +376,27 @@
     "price": 119899.0,
     "list_price": 119899.0,
     "on_sale": false
+  },
+  {
+    "name": "Freidora de aire IMUSA Max 5L Digital Inox",
+    "reference": "5861035467",
+    "brand": "IMUSA",
+    "category": "Freidoras de aire",
+    "description": "10 programas automáticos para una cocina fácil y práctica. |Capacidad de 5 litros ideal para preparar recetas familiares. |Hecha en Colombia, calidad y diseño confiable. |Cocina saludable con aire caliente y menos aceite",
+    "url": "https://www.imusa.com.co/freidora-aire-imusa-max-5-l-digital-inox/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170448/5861035467-1.jpg?v=638791151642230000",
+    "skus": [
+      {
+        "sku_id": "1459",
+        "sku_name": "Freidora de aire IMUSA Max 5L Digital Inox",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170448/5861035467-1.jpg?v=638791151642230000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 279900.0,
+    "list_price": 529900.0,
+    "on_sale": true
   },
   {
     "name": "Ventilador SAMURAI Compact Force 3 en 1 Negro",
@@ -378,27 +525,6 @@
     "on_sale": false
   },
   {
-    "name": "Vaso de Vidrio IMUSA para Licuadora InfinyForce",
-    "reference": "5861024153",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Vaso de Vidrio con capacidad de 1,25Litros. | Resiste a temperaturas hata de 80°C. | Accesorio compatible con Licuadoras Infiny Force",
-    "url": "https://www.imusa.com.co/vaso-de-vidrio-imusa-para-licuadora-infinyforce/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160079/7702073264152-1.jpg?v=637866619866630000",
-    "skus": [
-      {
-        "sku_id": "190",
-        "sku_name": "Vaso de Vidrio IMUSA para Licuadora InfinyForce",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160079/7702073264152-1.jpg?v=637866619866630000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 39999.0,
-    "list_price": 39999.0,
-    "on_sale": false
-  },
-  {
     "name": "Picatodo Manual TEFAL 5 Segundos Blanco con Verde",
     "reference": "2100105213",
     "brand": "TEFAL",
@@ -460,6 +586,27 @@
     "price": 239900.0,
     "list_price": 239900.0,
     "on_sale": false
+  },
+  {
+    "name": "T-FAL X-FORCE FLEX 10.80, Aspiradora inalámbrica, Aspirado Profundo",
+    "reference": "7211005515",
+    "brand": "TEFAL",
+    "category": "Aspiradoras",
+    "description": "Aspirado profundo: aspiradora inalámbrica con motor de 300 Watts* y cepillo multisuperficie con luces LED azules. | *en modo turbo en modo mano. | Limpieza inteligente: ajuste automático de potencia según el tipo de piso para un resultado óptimo. | Batería removible de larga duración con hasta 60 minutos** de autonomía para limpiar toda tu casa con una sola carga. | **Al usar la aspiradora de mano en modo eco, Extremadamente liviana (solo 1.1 kg en modo de mano) con Flex Technology para limpiar sin agacharte, en cualquier rincón. | Reparabilidad de 15 años a precio justo: repara tu producto en nuestra red mundial de 6.200 centros de servicio técnico. |Monitoreo fácil con el sistema Smart Control Display: nivel de batería, modo de potencia y alertas de limpieza de filtro, Di adiós al pelo en pisos, muebles y alfombras. | El cepillo turbo lo retira fácilmente de todas las superficies y deja tu casa libre de pelos, aún en los lugares más difíciles. | Alta filtración: captura hasta el 99.9% del polvo y las partículas.",
+    "url": "https://www.imusa.com.co/t-fal-x-force-flex-10-80-aspiradora-inalambrica-aspirado-profundo/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173541/7211005515_1.jpg?v=639228509317870000",
+    "skus": [
+      {
+        "sku_id": "1760",
+        "sku_name": "T-FAL X-FORCE FLEX 10.80, Aspiradora inalámbrica, Aspirado Profundo",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173541/7211005515_1.jpg?v=639228509317870000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 999900.0,
+    "list_price": 1299900.0,
+    "on_sale": true
   },
   {
     "name": "Easy Fry Mega Compact, Freidora de Aire 7.5L, Panel y Tapa Desmontables",
@@ -735,6 +882,27 @@
     "on_sale": false
   },
   {
+    "name": "Freidora de aire IMUSA Max 5L digital negra",
+    "reference": "5861035468",
+    "brand": "IMUSA",
+    "category": "Freidoras de aire",
+    "description": "10 programas automáticos para una cocina fácil y práctica.| Capacidad de 5 litros ideal para preparar recetas familiares.| Hecha en Colombia, calidad y diseño confiable.| Cocina saludable con aire caliente y menos aceite.",
+    "url": "https://www.imusa.com.co/freidora-aire-imusa-max-5-l-digital/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169863/5861035468-1.jpg?v=638780416482400000",
+    "skus": [
+      {
+        "sku_id": "1458",
+        "sku_name": "Freidora de aire IMUSA Max 5L digital negra",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169863/5861035468-1.jpg?v=638780416482400000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 279900.0,
+    "list_price": 479899.0,
+    "on_sale": true
+  },
+  {
     "name": "Licuadora IMUSA Ultraforce Auto, con Panel Táctil, 5 Programas Automáticos, Motor de 1100W, Vaso de Vidrio 2.2L y Tecnología POWELIX PRO",
     "reference": "5861035293",
     "brand": "IMUSA",
@@ -882,25 +1050,25 @@
     "on_sale": false
   },
   {
-    "name": "Cuchillo Rebanador IMUSA Talent Madera de 19,6cm",
-    "reference": "5861032488",
-    "brand": "IMUSA",
-    "category": "Cuchillos",
-    "description": "Mango efecto madera|Mayor seguridad|Cuchilla de alta calidad en acero inoxidable|Excelente rendimiento|Garantía de tres meses",
-    "url": "https://www.imusa.com.co/cuchillo-rebanador-imusa-talent-madera-19cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/167953/5861032488-1.jpg?v=638319402288470000",
+    "name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
+    "reference": "2100123264",
+    "brand": "TEFAL",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Tecnología Techno Release ™ en el interior de los cuerpos para facilitar la liberación de los alimentos y una limpieza más fácil. |Disco de Inducción con difusión completa que ayuda a una distribución homogénea del calor. |Apto para todo tipo de estufas, incluyendo estufas de inducción. |Mangos en acero inoxidable envueltos en silicona para mayor seguridad y comodidad. |Apto para lavavajillas.<br/>",
+    "url": "https://www.imusa.com.co/bateria-cocina-12piezas-tefal-expert-pro-acero-inoxidable/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000",
     "skus": [
       {
-        "sku_id": "857",
-        "sku_name": "Cuchillo Rebanador IMUSA Talent Madera de 19,6cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/167953/5861032488-1.jpg?v=638319402288470000"
+        "sku_id": "840",
+        "sku_name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 29899.0,
-    "list_price": 29899.0,
-    "on_sale": false
+    "price": 849900.0,
+    "list_price": 1249900.0,
+    "on_sale": true
   },
   {
     "name": "Freidora de Aire IMUSA Airfryer Esencial 3,2 Litros gris",
@@ -1071,6 +1239,27 @@
     "on_sale": false
   },
   {
+    "name": "Ventilador SAMURAI Ultra Silence Force 2en1 control remoto",
+    "reference": "5861030799",
+    "brand": "SAMURAI",
+    "category": "Ventiladores multiples",
+    "description": "Ventilador 2 en 1 ¡hasta 3 veces más silencioso! | Ventilador cuenta con Control Remoto y 4 Funciones: Fuerza Máxima, Comfort, Eco Fresh y Ultra Silencioso.| Función Eco Fresh es ideal para largas sesiones de uso, debido a que permite el ahorro de energía.| Optimiza hasta un 20% del consumo de energía.",
+    "url": "https://www.imusa.com.co/ventilador-samurai-ultra-silence-force-2en1-control-remoto/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169654/5861030799-1.jpg.jpg?v=638751382654800000",
+    "skus": [
+      {
+        "sku_id": "372",
+        "sku_name": "Ventilador SAMURAI Ultra Silence Force 2en1 control remoto",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169654/5861030799-1.jpg.jpg?v=638751382654800000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 334900.0,
+    "list_price": 437899.0,
+    "on_sale": true
+  },
+  {
     "name": "Olla a Presión IMUSA Smart Cierre Interno 6L",
     "reference": "5861027393",
     "brand": "IMUSA",
@@ -1174,6 +1363,90 @@
     "price": 39899.0,
     "list_price": 39899.0,
     "on_sale": false
+  },
+  {
+    "name": "Vaso de Vidrio IMUSA para Licuadora InfinyForce",
+    "reference": "5861024153",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Vaso de Vidrio con capacidad de 1,25Litros. | Resiste a temperaturas hata de 80°C. | Accesorio compatible con Licuadoras Infiny Force",
+    "url": "https://www.imusa.com.co/vaso-de-vidrio-imusa-para-licuadora-infinyforce/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160079/7702073264152-1.jpg?v=637866619866630000",
+    "skus": [
+      {
+        "sku_id": "190",
+        "sku_name": "Vaso de Vidrio IMUSA para Licuadora InfinyForce",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160079/7702073264152-1.jpg?v=637866619866630000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 39999.0,
+    "list_price": 39999.0,
+    "on_sale": false
+  },
+  {
+    "name": "Cafetera IMUSA Cafe City 6 Tazas",
+    "reference": "8000035657",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Capacidad de 6 Tazas ideal para la preparación de café como tu bebida favorita. | Cuenta con sistema antigoteo que permite retirar la jarra mientras el café se prepara evitando derrames. | El porta filtro es de fácil acceso y extraíble para facilitar su limpieza | Cuenta con indicador de nivel de agua para que tengas presente cuanta agua debe llevar tu café.",
+    "url": "https://www.imusa.com.co/cafetera-imusa-cafe-city-6-tazas/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162688/8000035657-1.jpg?v=637890245842130000",
+    "skus": [
+      {
+        "sku_id": "166",
+        "sku_name": "Cafetera IMUSA Cafe City 6 Tazas",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162688/8000035657-1.jpg?v=637890245842130000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 89900.0,
+    "list_price": 144900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Set de 4 Utensilios IMUSA Talent Master",
+    "reference": "5861029228",
+    "brand": "IMUSA",
+    "category": "Utensilios de cocina",
+    "description": "Elaborados en Nylon. | Alta resistencia al calor, hasta 200°C | No raya el recubrimiento antiadherente de los utensilios de cocina | Fácil de limpiar y tiene alta resistencia a manchas | Mangos suave al tacto para mayor seguridad y comodidad.",
+    "url": "https://www.imusa.com.co/set-de-4-utensilios-imusa-talent-master/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165363/160039_2-7702073610980-7.jpg?v=638011583636700000",
+    "skus": [
+      {
+        "sku_id": "134",
+        "sku_name": "Set de 4 Utensilios IMUSA Talent Master",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165363/160039_2-7702073610980-7.jpg?v=638011583636700000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 49900.0,
+    "list_price": 109600.0,
+    "on_sale": true
+  },
+  {
+    "name": "Licuadora IMUSA Infiny Force 10 Velocidades Negro",
+    "reference": "5861031313",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Vaso de Vidrio con capacidad de 1,2Litros para que licúes tus deliciosas bebidas para tu familia, a tu gusto y velocidad. | 10 Funciones + Pulso garantizando un control total de tus preparaciones. | Potencia de 600 Watts, ahorrando tiempo y permitiendo mejores resultados. | 6 Cuchillas en acero inoxidable con tecnología powerlix",
+    "url": "https://www.imusa.com.co/licuadora-imusa-infiny-force-10-velocidades-negro/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/158305/7702073108562-1.jpg?v=637866220048030000",
+    "skus": [
+      {
+        "sku_id": "26",
+        "sku_name": "Licuadora IMUSA Infiny Force 10 Velocidades Negro",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/158305/7702073108562-1.jpg?v=637866220048030000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 119900.0,
+    "list_price": 219900.0,
+    "on_sale": true
   },
   {
     "name": "Juego de tres sartenes IMUSA Zen Beige 20cm, 24cm y 26cm",
@@ -1362,6 +1635,27 @@
     "country": "Colombia",
     "price": 799900.0,
     "list_price": 899900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Set x3 Cuchillos Perfect Resist",
+    "reference": "2100138394",
+    "brand": "IMUSA",
+    "category": "Cuchillos",
+    "description": "Cortes perfectos por más tiempo gracias a su hoja 2 veces más afilada y duradera*​. |Hoja completa visible en acero inoxidable para mayor robustez y duración en el tiempo . |Mango ergonómico con protector de dedos para mayor seguridad y comodidad en el agarre. |Diseño moderno y elegante ​que perdura en el tiempo. |Garantía de 10 años.",
+    "url": "https://www.imusa.com.co/set-x3-cuchillos-perfect-resist/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172612/2100138394-1.jpg?v=639141131196030000",
+    "skus": [
+      {
+        "sku_id": "1701",
+        "sku_name": "Set x3 Cuchillos Perfect Resist",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172612/2100138394-1.jpg?v=639141131196030000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 99900.0,
+    "list_price": 138900.0,
     "on_sale": true
   },
   {
@@ -1614,6 +1908,27 @@
     "country": "Colombia",
     "price": 129900.0,
     "list_price": 129900.0,
+    "on_sale": false
+  },
+  {
+    "name": "Olla IMUSA Maestro 20cm Acero Inoxidable Tapa de Vidrio",
+    "reference": "2100137803",
+    "brand": "IMUSA",
+    "category": "Ollas, Calderos y Peroles",
+    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
+    "url": "https://www.imusa.com.co/olla-imusa-maestro-2-0-cm-acero-inoxidable-tapa-vidrio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170498/2100137803-1.jpg?v=638791364098900000",
+    "skus": [
+      {
+        "sku_id": "1462",
+        "sku_name": "Olla IMUSA Maestro 20cm Acero Inoxidable Tapa de Vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170498/2100137803-1.jpg?v=638791364098900000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 159899.0,
+    "list_price": 159899.0,
     "on_sale": false
   },
   {
@@ -2100,6 +2415,27 @@
     "on_sale": false
   },
   {
+    "name": "Accesorios para Freidora IMUSA Easy Fry",
+    "reference": "1510001776",
+    "brand": "IMUSA",
+    "category": "Accesorios",
+    "description": "Accesorios para Easy Fry| Compatible con marca: IMUSA| Compatible con: Freidora IMUSA Easy Fry 4.2 litros, Freidora IMUSA Easy Fry Digital, Freidora IMUSA Quick Fry 3.5 litros",
+    "url": "https://www.imusa.com.co/accesorios-para-freidora-imusa-easy-fry/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165107/1510001776-1.jpg?v=637975932622070000",
+    "skus": [
+      {
+        "sku_id": "432",
+        "sku_name": "Accesorios para Freidora IMUSA Easy Fry",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165107/1510001776-1.jpg?v=637975932622070000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 49900.0,
+    "list_price": 129900.0,
+    "on_sale": true
+  },
+  {
     "name": "Set 3 Cuchillos (Pelar, Multiusos, Chef) IMUSA Talent Master",
     "reference": "5861030379",
     "brand": "IMUSA",
@@ -2205,25 +2541,25 @@
     "on_sale": false
   },
   {
-    "name": "Cuchillo Santoku IMUSA Talent Master 13cm",
-    "reference": "5861030375",
+    "name": "Set de 2 Calderos IMUSA Natural 22- 24 cm Tapa de Vidrio",
+    "reference": "5861024594",
     "brand": "IMUSA",
-    "category": "Cuchillos",
-    "description": "¡CORTES PRECISOS POR MÁS TIEMPO! | Elaborado en Acero Inoxidable de clase \"3CR13\" de la mejor calidad.| Resistentes a la corrosión, lo que hará que la hoja brinde cortes de calidad por más tiempo| Mango elaborado en ABS o acrilonitrilo butadieno estireno | Mangos resistentes, antiadeslizantes y ergonómicos.",
-    "url": "https://www.imusa.com.co/cuchillo-santoku-imusa-talent-master-13cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163456/5861030375-1.jpg?v=637908327094530000",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Calderos de 22cm y 24cm de diámetro| Capacidad de 2.5 Litros y 3.5 Litros| Aluminio fundido que permite excelente difusión| Acabado poroso para generar mayor distribución del calor y la conservación de nutrientes y un sabor excepcional| Cuenta con tapa de vidrio con válvula de salida de vapor",
+    "url": "https://www.imusa.com.co/set-de-2-calderos-imusa-natural-22--24-cm-tapa-de-vidrio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162286/5861024594-2.jpg?v=637890189638900000",
     "skus": [
       {
-        "sku_id": "220",
-        "sku_name": "Cuchillo Santoku IMUSA Talent Master 13cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163456/5861030375-1.jpg?v=637908327094530000"
+        "sku_id": "299",
+        "sku_name": "Set de 2 Calderos IMUSA Natural 22- 24 cm Tapa de Vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162286/5861024594-2.jpg?v=637890189638900000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 54899.0,
-    "list_price": 54899.0,
-    "on_sale": false
+    "price": 119900.0,
+    "list_price": 175699.0,
+    "on_sale": true
   },
   {
     "name": "Cafetera IMUSA Perfecta Inox 6 Tazas Negro",
@@ -2266,6 +2602,27 @@
     "price": 89900.0,
     "list_price": 124900.0,
     "on_sale": true
+  },
+  {
+    "name": "Cacerola IMUSA Talent antiadherente con tapa de vidrio 12cm",
+    "reference": "5861029284",
+    "brand": "IMUSA",
+    "category": "Cacerolas",
+    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/cacerola-imusa-talent-antiadherente-con-tapa-de-vidrio-12cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173332/5861029284-1.jpg?v=639227661350470000",
+    "skus": [
+      {
+        "sku_id": "29",
+        "sku_name": "Cacerola IMUSA Talent antiadherente con tapa de vidrio 12cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173332/5861029284-1.jpg?v=639227661350470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 50899.0,
+    "list_price": 50899.0,
+    "on_sale": false
   },
   {
     "name": "Sartén IMUSA Zen Beige 24cm Antiadherente Tapa de Vidrio",
@@ -2394,6 +2751,27 @@
     "on_sale": true
   },
   {
+    "name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
+    "reference": "C0067",
+    "brand": "TEFAL",
+    "category": "Aspiradoras",
+    "description": "LIMPIEZA 2 EN 1: Aspira y trapea al mismo tiempo, ideal para pisos duros como baldosa, mármol o madera.| DETECCIÓN INTELIGENTE DE SUCIEDAD: LED rojo para sucio, azul para limpio y ajuste automático de potencia según necesidad.| GRAN AUTONOMÍA: Hasta 50 minutos de uso sin cables para limpiar hasta 350 m² con una sola carga*. Ideal para todos los hogares.| LIMPIEZA SIN ESFUERZO: Rodillos autopropulsados y diseño ergonómico que reduce el esfuerzo físico hasta en un 25%.| REPARABILIDAD POR 15 AÑOS: Repara tu equipo en nuestros centros autorizados y prolonga su vida útil.| SISTEMA DE AUTOLIMPIEZA: Presiona un botón para lavar y secar el rodillo sin usar las manos. Además, el sistema separa el agua limpia y sucia para mejores resultados.| LIMPIEZA DE ESQUINAS: Cepillo lateral que limpia bordes y rincones difíciles de alcanzar con gran precisión.| COMPATIBLE CON DETERGENTES: Potencia tu limpieza usando detergentes comunes aprobados. Ideal para eliminar suciedad difícil.| Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado.| Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar.| Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento.| Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
+    "url": "https://www.imusa.com.co/combo-aspiradora-trapeadora-t-fal-x-clean-4-inalambrica-2-en-1-kit-accesorios/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000",
+    "skus": [
+      {
+        "sku_id": "1741",
+        "sku_name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 1599900.0,
+    "list_price": 2149799.0,
+    "on_sale": true
+  },
+  {
     "name": "Máquina Espresso KRUPS Sensation semiautomática",
     "reference": "8010001495",
     "brand": "KRUPS",
@@ -2415,24 +2793,24 @@
     "on_sale": true
   },
   {
-    "name": "Set x3 Cuchillos Perfect Resist",
-    "reference": "2100138394",
-    "brand": "IMUSA",
+    "name": "Cuchillos de Chef EverSharp 6 piezas con Base de Afilador Integrado",
+    "reference": "2100139801",
+    "brand": "TEFAL",
     "category": "Cuchillos",
-    "description": "Cortes perfectos por más tiempo gracias a su hoja 2 veces más afilada y duradera*​. |Hoja completa visible en acero inoxidable para mayor robustez y duración en el tiempo . |Mango ergonómico con protector de dedos para mayor seguridad y comodidad en el agarre. |Diseño moderno y elegante ​que perdura en el tiempo. |Garantía de 10 años.",
-    "url": "https://www.imusa.com.co/set-x3-cuchillos-perfect-resist/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172612/2100138394-1.jpg?v=639141131196030000",
+    "description": "AFILADO HOY Y SIEMPRE: redescubre el placer de un corte idóneo día tras día y año tras año, gracias a un sistema de afilado automático que mantiene tus cuchillos siempre listos sin esfuerzo. |TECNOLOGÍA DE AFILADO: oculto dentro del bloque, el sistema de afilado patentado guía la cuchilla óptimamente y la afila completamente con la presión adecuada. |RESULTADOS ÓPTIMOS DE CORTE: disfruta siempre del corte idóneo, ya se trate de un cuchillo de chef para cortar un carpaccio de piña o de un cuchillo santoku para preparar un delicado sashimi de salmón. |CUCHILLAS ALEMANAS AFILADAS DE ACERO INOXIDABLE: las cuchillas de acero inoxidable alemán de alta calidad aportan una durabilidad superior, resistencia a la oxidación y un afilado duradero. |CONTROL TOTAL PARA UN CORTE AFILADO: con un diseño equilibrado, protector de dedos para mayor seguridad y mango ergonómico, cortar nunca ha sido tan agradable.",
+    "url": "https://www.imusa.com.co/cuchillos-de-chef-eversharp-6-piezas-con-base-de-afilador-integrado/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172455/Mesa-de-trabajo-8.jpg?v=639120403236400000",
     "skus": [
       {
-        "sku_id": "1701",
-        "sku_name": "Set x3 Cuchillos Perfect Resist",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172612/2100138394-1.jpg?v=639141131196030000"
+        "sku_id": "1694",
+        "sku_name": "Cuchillos de Chef EverSharp 6 piezas con Base de Afilador Integrado",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172455/Mesa-de-trabajo-8.jpg?v=639120403236400000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 99900.0,
-    "list_price": 138900.0,
+    "price": 399900.0,
+    "list_price": 499899.0,
     "on_sale": true
   },
   {
@@ -2730,24 +3108,45 @@
     "on_sale": true
   },
   {
-    "name": "Olla IMUSA Maestro 20cm Acero Inoxidable Tapa de Vidrio",
-    "reference": "2100137803",
+    "name": "Olla a presión IMUSA Talent Master 7L + Set x3 Cuchillos",
+    "reference": "5861035956",
     "brand": "IMUSA",
-    "category": "Ollas, Calderos y Peroles",
-    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
-    "url": "https://www.imusa.com.co/olla-imusa-maestro-2-0-cm-acero-inoxidable-tapa-vidrio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170498/2100137803-1.jpg?v=638791364098900000",
+    "category": "Ollas a presión",
+    "description": "Capacidad de 7 litros, ideal para preparar tus recetas para toda la familia. │Cuenta con 5 sistemas de seguridad para cocinar de manera segura. │Sistema de fácil apertura. │Indicador de presión. │Presión ajustable para alimentos blandos y duros. │Ventana de seguridad que libera el exceso de presión. │Cuchillos en acero inoxidable de alta calidad. │Cuchillos con mangos resistentes, antideslizantes y ergonómicos.",
+    "url": "https://www.imusa.com.co/olla-presion-imusa-talent-master-7-litros-set-3-cuchillos/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170736/5861035956-1.jpg?v=638834366803070000",
     "skus": [
       {
-        "sku_id": "1462",
-        "sku_name": "Olla IMUSA Maestro 20cm Acero Inoxidable Tapa de Vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170498/2100137803-1.jpg?v=638791364098900000"
+        "sku_id": "1485",
+        "sku_name": "Olla a presión IMUSA Talent Master 7L + Set x3 Cuchillos",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170736/5861035956-1.jpg?v=638834366803070000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 159899.0,
-    "list_price": 159899.0,
+    "price": 399900.0,
+    "list_price": 666499.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla IMUSA Maestro 24cm Acero Inoxidable Tapa de Vidrio",
+    "reference": "2100137804",
+    "brand": "IMUSA",
+    "category": "Ollas, Calderos y Peroles",
+    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
+    "url": "https://www.imusa.com.co/olla-imusa-maestro-2-4-cm-acero-inoxidable-tapa-vidrio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170490/2100137804-1.jpg?v=638791364052470000",
+    "skus": [
+      {
+        "sku_id": "1461",
+        "sku_name": "Olla IMUSA Maestro 24cm Acero Inoxidable Tapa de Vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170490/2100137804-1.jpg?v=638791364052470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 199900.0,
+    "list_price": 199900.0,
     "on_sale": false
   },
   {
@@ -2814,6 +3213,48 @@
     "on_sale": false
   },
   {
+    "name": "Sartén IMUSA Hard Titanium 30cm Antiadherente Tapa de Vidrio",
+    "reference": "5861034642",
+    "brand": "IMUSA",
+    "category": "Sartenes",
+    "description": "Antiadherente Titanium 7X, el antiadherente más durable de IMUSA, resiste hasta 35.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Hecho sin PFOA, Plomo ni Cadmio. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme el calor y resultados perfectos. |Antiadherente interior y exterior para una mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/sarten-imusa-hard-titanium-30-cm-antiadherente-tapa-vidrio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169142/5861034642-1.jpg?v=638609646639100000",
+    "skus": [
+      {
+        "sku_id": "997",
+        "sku_name": "Sartén IMUSA Hard Titanium 30cm Antiadherente Tapa de Vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169142/5861034642-1.jpg?v=638609646639100000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 129900.0,
+    "list_price": 129900.0,
+    "on_sale": false
+  },
+  {
+    "name": "Sartén IMUSA Hard Titanium 30cm Antiadherente",
+    "reference": "5861034639",
+    "brand": "IMUSA",
+    "category": "Sartenes",
+    "description": "Antiadherente Titanium 7X, el antiadherente más durable de IMUSA, resiste hasta 35.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Hecho sin PFOA, Plomo ni Cadmio. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme el calor y resultados perfectos. |Antiadherente interior y exterior para una mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/sarten-imusa-hard-titanium-30-cm-antiadherente/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169118/5861034639-1.jpg?v=638609646515430000",
+    "skus": [
+      {
+        "sku_id": "994",
+        "sku_name": "Sartén IMUSA Hard Titanium 30cm Antiadherente",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169118/5861034639-1.jpg?v=638609646515430000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 112900.0,
+    "list_price": 112900.0,
+    "on_sale": false
+  },
+  {
     "name": "Sartén IMUSA Hard Titanium 24cm Antiadherente",
     "reference": "5861034638",
     "brand": "IMUSA",
@@ -2877,25 +3318,67 @@
     "on_sale": true
   },
   {
-    "name": "Cafetera Italiana IMUSA ESPRESSO de 3 tazas Roja",
-    "reference": "5861033195",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Diferentes capacidades. |Componentes de Nylon que no calientan. | Fácil de lavar. |Calidad imusa y 3 meses de garantía.",
-    "url": "https://www.imusa.com.co/cafetera-italiana-imusa-espresso-3tazas-roja/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168626/5861033195-1.jpg?v=638475904292130000",
+    "name": "Plancha Vertical T-FAL Pure Pop Azul con Pad Reversible",
+    "reference": "1830009125",
+    "brand": "TEFAL",
+    "category": "Planchas verticales",
+    "description": "La plancha Pure Pop está lista para usarse en tan solo 15 segundos, dejando tus prendas impecables al instante. |Su salida de vapor de hasta 20g/min, te permite planchar y purificar tus prendas en tan solo una pasada. |La parte quita pelusas del cabezal reversible mantiene tu ropa libre de pelusas y pelos. |El lado de terciopelo del cabezal reversible, elimina arrugas de todo tipo de tejidos sin riesgo de dañarlos. |Su diseño liviano y ultra compacto, la convierte en la solución perfecta para lucir impecable en cualquier lugar. |Disponible en cuatro colores vibrantes y llamativos para agregar un toque de alegría a tu rutina de planchado.",
+    "url": "https://www.imusa.com.co/plancha-vertical-tefal-pure-pop-azul-pad-reversible/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168824/1830009125-1.jpg?v=638509540602830000",
     "skus": [
       {
-        "sku_id": "945",
-        "sku_name": "Cafetera Italiana IMUSA ESPRESSO de 3 tazas Roja",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168626/5861033195-1.jpg?v=638475904292130000"
+        "sku_id": "962",
+        "sku_name": "Plancha Vertical T-FAL Pure Pop Azul con Pad Reversible",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168824/1830009125-1.jpg?v=638509540602830000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 58900.0,
-    "list_price": 58900.0,
-    "on_sale": false
+    "price": 149900.0,
+    "list_price": 224900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Plancha Vertical T-FAL Pure Pop Verde con Pad Reversible",
+    "reference": "1830009127",
+    "brand": "TEFAL",
+    "category": "Planchas verticales",
+    "description": "La plancha Pure Pop está lista para usarse en tan solo 15 segundos, dejando tus prendas impecables al instante. |Su salida de vapor de hasta 20g/min, te permite planchar y purificar tus prendas en tan solo una pasada. |La parte quita pelusas del cabezal reversible mantiene tu ropa libre de pelusas y pelos. |El lado de terciopelo del cabezal reversible, elimina arrugas de todo tipo de tejidos sin riesgo de dañarlos. |Su diseño liviano y ultra compacto, la convierte en la solución perfecta para lucir impecable en cualquier lugar. |Disponible en cuatro colores vibrantes y llamativos para agregar un toque de alegría a tu rutina de planchado.",
+    "url": "https://www.imusa.com.co/plancha-vertical-tefal-pure-pop-verde-pad-reversible/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168806/1830009127-1.jpg?v=638509540520000000",
+    "skus": [
+      {
+        "sku_id": "960",
+        "sku_name": "Plancha Vertical T-FAL Pure Pop Verde con Pad Reversible",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168806/1830009127-1.jpg?v=638509540520000000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 149900.0,
+    "list_price": 224900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Licuadora IMUSA Ultraforce 2X, con control de perilla, 3 programas, motor de 1100W, Vaso de Vidrio 2L, Negra, con Picatodo",
+    "reference": "7211419261",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Gran capacidad 2L. |Vaso de vidrio resistente. |Práctica para el uso diario. |6 Cuchillas con tecnología POWELIX LIFE y recubrimiento de titanio. |3 programas automáticos: Licuado, auto-limpieza y hielo. |Segura. |Motor de alto desempeño de 1100W. |Cuerpo en acero inoxidable. |Garantía 2 años y respaldo marca IMUSA. |15 años de reparabilidad. |1 Accesorio en tritan de alta calidad: Picatodo.",
+    "url": "https://www.imusa.com.co/licuadora-profesional-imusa-ultraforce-2x-negra-picatodo-p/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000",
+    "skus": [
+      {
+        "sku_id": "958",
+        "sku_name": "Licuadora Profesional IMUSA Ultraforce 2X Negra + Picatodo",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 389900.0,
+    "list_price": 569900.0,
+    "on_sale": true
   },
   {
     "name": "Repuesto de Válvula Reguladora Olla a Presión IMUSA Secury Control / Secury Control Plus",
@@ -3129,6 +3612,27 @@
     "on_sale": false
   },
   {
+    "name": "Plancha de Ropa TEFAL Express Steam  +",
+    "reference": "1830007985",
+    "brand": "TEFAL",
+    "category": "Planchas de ropa",
+    "description": "Capacidad de tanque de agua 270 mililitros para que tus planchados sean fáciles, rápidos y versatiles| Cuenta con 5 niveles de temperatura, los cuales se controlan con solo girar una perilla, ideales para obtener excelentes resultados sin esfuerzo.| Suela Durilium Airglide con tecnología patentada de fácil deslizamiento pone el planchado sin esfuerzo al alcance de tus manos. Adicional es una suela resistente a rayaduras.| Potencia de 1600 Watts| Golpe de vapor de 150 g/minuto",
+    "url": "https://www.imusa.com.co/plancha-de-ropa-tefal-express-steam/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159826/23108798501-1.jpg?v=637866230499700000",
+    "skus": [
+      {
+        "sku_id": "529",
+        "sku_name": "Plancha de Ropa TEFAL Express Steam +",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159826/23108798501-1.jpg?v=637866230499700000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 169900.0,
+    "list_price": 299900.0,
+    "on_sale": true
+  },
+  {
     "name": "Plancha para Asar  IMUSA  Antiadherente Talent",
     "reference": "5861029294",
     "brand": "IMUSA",
@@ -3211,6 +3715,27 @@
     "price": 134899.0,
     "list_price": 134899.0,
     "on_sale": false
+  },
+  {
+    "name": "Licuadora IMUSA Powermix Glass 5 Velocidades Negra",
+    "reference": "5861032007",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "¡Resultados perfectos en tus preparaciones! Perfecta para triturar hielo y fruta. La licuadora vaso de vidrio 5 velocidades de Línea POWERMIX cuenta con una potencia de 550 watts, un vaso con una capacidad de 1.25 litros y 5 velocidades incluidas la función de pulso y auto limpieza, tiene cuchillas  ZLEKROM en acero inoxidable con refuerzo en cromo, lo que la hace potente para todo corte, cuenta con un motor de larga duración y sistema de seguridad guarda cable. ¡Llévala para Triturar todo lo que quieras!",
+    "url": "https://www.imusa.com.co/licuadora-imusa-powermix-glass-5-velocidades-negra/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174169/5861032007-IM-PMIX-Glass-5V-NG-VID-Benefit-Image-1.jpg?v=639284110720670000",
+    "skus": [
+      {
+        "sku_id": "625",
+        "sku_name": "Licuadora IMUSA Powermix Glass 5 Velocidades Negra",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174169/5861032007-IM-PMIX-Glass-5V-NG-VID-Benefit-Image-1.jpg?v=639284110720670000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 109900.0,
+    "list_price": 234900.0,
+    "on_sale": true
   },
   {
     "name": "Cuchillo IMUSA Chef  15cm Talent Acero Inoxidable",
@@ -3444,6 +3969,27 @@
     "on_sale": true
   },
   {
+    "name": "Cuchillo Santoku IMUSA Talent Master 13cm",
+    "reference": "5861030375",
+    "brand": "IMUSA",
+    "category": "Cuchillos",
+    "description": "¡CORTES PRECISOS POR MÁS TIEMPO! | Elaborado en Acero Inoxidable de clase \"3CR13\" de la mejor calidad.| Resistentes a la corrosión, lo que hará que la hoja brinde cortes de calidad por más tiempo| Mango elaborado en ABS o acrilonitrilo butadieno estireno | Mangos resistentes, antiadeslizantes y ergonómicos.",
+    "url": "https://www.imusa.com.co/cuchillo-santoku-imusa-talent-master-13cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163456/5861030375-1.jpg?v=637908327094530000",
+    "skus": [
+      {
+        "sku_id": "220",
+        "sku_name": "Cuchillo Santoku IMUSA Talent Master 13cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163456/5861030375-1.jpg?v=637908327094530000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 54899.0,
+    "list_price": 54899.0,
+    "on_sale": false
+  },
+  {
     "name": "Picatodo 123 IMUSA Negro",
     "reference": "5861027162",
     "brand": "IMUSA",
@@ -3504,6 +4050,27 @@
     "country": "Colombia",
     "price": 69899.0,
     "list_price": 69899.0,
+    "on_sale": false
+  },
+  {
+    "name": "Caldero IMUSA Natural original 20 cm con tapa de vidrio",
+    "reference": "5861021339",
+    "brand": "IMUSA",
+    "category": "Ollas, Calderos y Peroles",
+    "description": "Caldero 20cm de diámetro que permite uniformidad de cocción y conservación del sabor de los alimentos. | Fabricado en Aluminio Fundido, excelente conductor de calor que agiliza los procesos de cocción| Paredes extragruesos que evitan deformaciones al pasar el tiempo| Es de gran calidad por lo que ofrece una larga vida.",
+    "url": "https://www.imusa.com.co/caldero-imusa-natural-original-20-cm-con-tapa-de-vidrio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159929/7702073804228-1.jpg?v=637866618960800000",
+    "skus": [
+      {
+        "sku_id": "61",
+        "sku_name": "Caldero IMUSA Natural original 20 cm con tapa de vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159929/7702073804228-1.jpg?v=637866618960800000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 74899.0,
+    "list_price": 74899.0,
     "on_sale": false
   },
   {
@@ -3612,27 +4179,6 @@
     "on_sale": true
   },
   {
-    "name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
-    "reference": "C0067",
-    "brand": "TEFAL",
-    "category": "Aspiradoras",
-    "description": "LIMPIEZA 2 EN 1: Aspira y trapea al mismo tiempo, ideal para pisos duros como baldosa, mármol o madera.| DETECCIÓN INTELIGENTE DE SUCIEDAD: LED rojo para sucio, azul para limpio y ajuste automático de potencia según necesidad.| GRAN AUTONOMÍA: Hasta 50 minutos de uso sin cables para limpiar hasta 350 m² con una sola carga*. Ideal para todos los hogares.| LIMPIEZA SIN ESFUERZO: Rodillos autopropulsados y diseño ergonómico que reduce el esfuerzo físico hasta en un 25%.| REPARABILIDAD POR 15 AÑOS: Repara tu equipo en nuestros centros autorizados y prolonga su vida útil.| SISTEMA DE AUTOLIMPIEZA: Presiona un botón para lavar y secar el rodillo sin usar las manos. Además, el sistema separa el agua limpia y sucia para mejores resultados.| LIMPIEZA DE ESQUINAS: Cepillo lateral que limpia bordes y rincones difíciles de alcanzar con gran precisión.| COMPATIBLE CON DETERGENTES: Potencia tu limpieza usando detergentes comunes aprobados. Ideal para eliminar suciedad difícil.| Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado.| Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar.| Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento.| Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
-    "url": "https://www.imusa.com.co/combo-aspiradora-trapeadora-t-fal-x-clean-4-inalambrica-2-en-1-kit-accesorios/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000",
-    "skus": [
-      {
-        "sku_id": "1741",
-        "sku_name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 1599900.0,
-    "list_price": 2149799.0,
-    "on_sale": true
-  },
-  {
     "name": "Cabezal de aspiradora 2 en 1 Aerospin, Aspira y Trapea, Accesorio para X-Force 13.60",
     "reference": "2211401472",
     "brand": "TEFAL",
@@ -3652,6 +4198,27 @@
     "price": 349900.0,
     "list_price": 349900.0,
     "on_sale": false
+  },
+  {
+    "name": "Máquina de Espresso Manual con Molino KRUPS Precision, Espresso Perfecto, Interfaz Intuitiva, Aluminio",
+    "reference": "8010001454",
+    "brand": "KRUPS",
+    "category": "Espresseria",
+    "description": "ESPRESSO PERFECTO: Disfruta del sabor auténtico con una máquina manual con molino que resalta aromas y equilibrio únicos. |MOLIENDA DE ALTA PRECISIÓN: Molino con 30 ajustes según el tipo de grano, para café recién molido a tu gusto. |EXPERIENCIA ÚNICA: Diseño inteligente con acceso directo para controlar cada paso, de la molienda al espresso. |PERFECCIÓN EN CADA DETALLE: Ajustes de preinfusión y temperatura para extraer el mejor aroma y sabor. |REPARABILIDAD DE 15 AÑOS: Repuestos disponibles en 6200 centros de servicio a nivel mundial para una larga vida útil y menor impacto ambiental. |BOQUILLA DE VAPOR: Crea capuchinos y lattes con espuma fina y aireada gracias a la varilla de vapor, perfecta para arte latte. |RECETAS DE ACCESO DIRECTO: Accede fácilmente a recetas esenciales como espresso, lungo, americano y agua caliente. |CALENTAMIENTO RÁPIDO: Sistema Thermoblock de Krups que calienta el agua en menos de un minuto. |ACCESORIOS DE BARISTA: Herramientas indispensables para preparar espresso profesional en casa, con total comodidad.",
+    "url": "https://www.imusa.com.co/maquina-de-espresso-manual-con-molino-krups-precision-espresso-perfecto-interfaz-intuitiva-aluminio/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172832/KPS-XP801T-GO-BARISTA-H1.png?v=639159288775370000",
+    "skus": [
+      {
+        "sku_id": "1718",
+        "sku_name": "Máquina de Espresso Manual con Molino KRUPS Precision, Espresso Perfecto, Interfaz Intuitiva, Aluminio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172832/KPS-XP801T-GO-BARISTA-H1.png?v=639159288775370000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 2499900.0,
+    "list_price": 2999899.0,
+    "on_sale": true
   },
   {
     "name": "Sartén IMUSA Cambiatón 2026 24cm Antiadherente y  Tapa de Vidrio",
@@ -3735,27 +4302,6 @@
     "country": "Colombia",
     "price": 99900.0,
     "list_price": 99900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Separador de polvo Aspiradora X-FORCE 12.60",
-    "reference": "2230003289",
-    "brand": "TEFAL",
-    "category": "Repuestos y accesorios",
-    "description": "Pieza compatible con aspiradoras X-FORCE 12.60  | Mejora el flujo de aire y succión | Fácil mantenimiento | Compatibilidad específica",
-    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-12-60/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171479/2230003289.jpg?v=638938104132800000",
-    "skus": [
-      {
-        "sku_id": "1578",
-        "sku_name": "Separador de polvo Aspiradora X-FORCE 12.60",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171479/2230003289.jpg?v=638938104132800000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 24099.0,
-    "list_price": 24099.0,
     "on_sale": false
   },
   {
@@ -3927,27 +4473,6 @@
     "on_sale": false
   },
   {
-    "name": "Olla a presión IMUSA Talent Master 7L + Set x3 Cuchillos",
-    "reference": "5861035956",
-    "brand": "IMUSA",
-    "category": "Ollas a presión",
-    "description": "Capacidad de 7 litros, ideal para preparar tus recetas para toda la familia. │Cuenta con 5 sistemas de seguridad para cocinar de manera segura. │Sistema de fácil apertura. │Indicador de presión. │Presión ajustable para alimentos blandos y duros. │Ventana de seguridad que libera el exceso de presión. │Cuchillos en acero inoxidable de alta calidad. │Cuchillos con mangos resistentes, antideslizantes y ergonómicos.",
-    "url": "https://www.imusa.com.co/olla-presion-imusa-talent-master-7-litros-set-3-cuchillos/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170736/5861035956-1.jpg?v=638834366803070000",
-    "skus": [
-      {
-        "sku_id": "1485",
-        "sku_name": "Olla a presión IMUSA Talent Master 7L + Set x3 Cuchillos",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170736/5861035956-1.jpg?v=638834366803070000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 399900.0,
-    "list_price": 666499.0,
-    "on_sale": true
-  },
-  {
     "name": "Combo Aspiradora T-FAL X-FORCE FLEX 9.60 + Accesorio Aqua Slim + Batería",
     "reference": "C0039",
     "brand": "TEFAL",
@@ -4032,25 +4557,25 @@
     "on_sale": true
   },
   {
-    "name": "Plancha Vertical T-FAL Pure Pop Verde con Pad Reversible",
-    "reference": "1830009127",
-    "brand": "TEFAL",
-    "category": "Planchas verticales",
-    "description": "La plancha Pure Pop está lista para usarse en tan solo 15 segundos, dejando tus prendas impecables al instante. |Su salida de vapor de hasta 20g/min, te permite planchar y purificar tus prendas en tan solo una pasada. |La parte quita pelusas del cabezal reversible mantiene tu ropa libre de pelusas y pelos. |El lado de terciopelo del cabezal reversible, elimina arrugas de todo tipo de tejidos sin riesgo de dañarlos. |Su diseño liviano y ultra compacto, la convierte en la solución perfecta para lucir impecable en cualquier lugar. |Disponible en cuatro colores vibrantes y llamativos para agregar un toque de alegría a tu rutina de planchado.",
-    "url": "https://www.imusa.com.co/plancha-vertical-tefal-pure-pop-verde-pad-reversible/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168806/1830009127-1.jpg?v=638509540520000000",
+    "name": "Cafetera Italiana IMUSA ESPRESSO de 3 tazas Roja",
+    "reference": "5861033195",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Diferentes capacidades. |Componentes de Nylon que no calientan. | Fácil de lavar. |Calidad imusa y 3 meses de garantía.",
+    "url": "https://www.imusa.com.co/cafetera-italiana-imusa-espresso-3tazas-roja/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168626/5861033195-1.jpg?v=638475904292130000",
     "skus": [
       {
-        "sku_id": "960",
-        "sku_name": "Plancha Vertical T-FAL Pure Pop Verde con Pad Reversible",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168806/1830009127-1.jpg?v=638509540520000000"
+        "sku_id": "945",
+        "sku_name": "Cafetera Italiana IMUSA ESPRESSO de 3 tazas Roja",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168626/5861033195-1.jpg?v=638475904292130000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 149900.0,
-    "list_price": 224900.0,
-    "on_sale": true
+    "price": 58900.0,
+    "list_price": 58900.0,
+    "on_sale": false
   },
   {
     "name": "Repuesto de Jarra Termo para Cafetera KRUPS Simply Brew To Go INOX",
@@ -4135,6 +4660,27 @@
     "price": 63600.0,
     "list_price": 63600.0,
     "on_sale": false
+  },
+  {
+    "name": "Cafetera IMUSA Grand Café 1,8 Litros",
+    "reference": "1510002378",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "¡CAFETERA GRAND CAFÉ DE 1,8 LITROS!\n|La felicidad llega al hogar con la Cafetera IMUSA Grand Café, con una capacidad de 1,8 Litros  y su color negro con plateado es elegante y podrás tenerla con una vista inigualable, estética y con facilidad para servir tu café a la hora que quieras.\n|Es una opción perfecta para preparar tu delicioso café por medio de un tubo mexclador que te permitirá tener un sabor más equilibrado y tiene apagado automático, así que una vez el café esté listo para consumir, esta se apagará y no tendrás que hacerlo manualmente.\n|Además, podrás jugar con sus funciones, tal como la función SABOR, con ella podrás controlar la intensidad del café, de menos a mas fuerte, obteniendo una bebida exquisita y llevando a tu paladar el sabor deseado.\n|Tiene sistema antigoteo, incluye fultro y cuchara medidora.\n\n|Cuenta con garantía de 2 años bajo el respaldo y calidad de la marca IMUSA.",
+    "url": "https://www.imusa.com.co/cafetera-imusa-grand-cafe-1-8-litros/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165873/1510002378-1.jpg?v=638107158521630000",
+    "skus": [
+      {
+        "sku_id": "771",
+        "sku_name": "Cafetera IMUSA Grand Café 1,8 Litros",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165873/1510002378-1.jpg?v=638107158521630000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 249900.0,
+    "list_price": 364900.0,
+    "on_sale": true
   },
   {
     "name": "Ventilador SAMURAI Turbo Power Pedestal Negro",
@@ -4410,27 +4956,6 @@
     "on_sale": false
   },
   {
-    "name": "Recipiente IMUSA Master Fresh hermético rectangular 0-55 L",
-    "reference": "3100518589",
-    "brand": "IMUSA",
-    "category": "Recipientes",
-    "description": "Capacidad de 0,55 Litros | Es 100% hermético así que ¡Transporta tus preparaciones con seguridad! | Conserva por mayor tiempo el sabor y la calidad de tus alimentos. | Master Fresh es el único recipiente donde el 100% de las muestras resistente hasta 30.000 aperturas",
-    "url": "https://www.imusa.com.co/recipiente-imusa-master-fresh-hermetico-rectangular-0-55-l/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160183/4168430003957-1.jpg?v=637866627699330000",
-    "skus": [
-      {
-        "sku_id": "326",
-        "sku_name": "Recipiente IMUSA Master Fresh hermético rectangular 0-55 L",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160183/4168430003957-1.jpg?v=637866627699330000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 21899.0,
-    "list_price": 21899.0,
-    "on_sale": false
-  },
-  {
     "name": "Repuesto Válvula Controladora de Presión IMUSA",
     "reference": "5861024488",
     "brand": "IMUSA",
@@ -4512,6 +5037,27 @@
     "country": "Colombia",
     "price": 179900.0,
     "list_price": 256899.0,
+    "on_sale": true
+  },
+  {
+    "name": "Cuchillo para Pan TEFAL IceForce 20 cm",
+    "reference": "2100104351",
+    "brand": "TEFAL",
+    "category": "Cuchillos",
+    "description": "¡Seguridad y precisión en los cortes con alto desempeño!| Tecnología ICEFORCE, la cuchilla se pone bajo -120ºC de temperatura para un acabado perfecto y un rendimiento de Óptimo.| Elaborados en acero inoxidable Alemán, con acabado perfecto y mejor rendimiento| Máxima durabilidad para un corte perfecto.| Su mango brinda seguridad en el agarre y con remaches que combinan lo tradicional con el diseño.",
+    "url": "https://www.imusa.com.co/cuchillo-para-pan-tefal-iceforce-20-cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161933/2100104351-1.jpg?v=637889281818600000",
+    "skus": [
+      {
+        "sku_id": "232",
+        "sku_name": "Cuchillo para Pan TEFAL IceForce 20 cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161933/2100104351-1.jpg?v=637889281818600000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 59900.0,
+    "list_price": 99900.0,
     "on_sale": true
   },
   {
@@ -4638,6 +5184,27 @@
     "country": "Colombia",
     "price": 105902.0,
     "list_price": 159900.0,
+    "on_sale": true
+  },
+  {
+    "name": "Combo Cafetera KRUPS Coffee Crush Extra + Freidora de aire IMUSA Max 5L",
+    "reference": "C0078",
+    "brand": "KRUPS",
+    "category": "Espresseria",
+    "description": "PREPARACION EN 1 TOQUE: Prepara espresso o lungo al instante desde su pantalla táctil intuitiva. | CAFÉ EN GRANO Y MOLIDO: Disfruta café recién hecho con granos o café molido, según tu preferencia diaria. | DISEÑO COMPACTO (15 CM): Formato ultracompacto que ahorra espacio y encaja fácilmente en cualquier cocina. | MOLINILLO INTEGRADO AJUSTABLE: Ajusta 3 niveles de molienda para personalizar sabor y aroma en cada taza. | 15 BARES DE PRESION: Sistema de alta presión que logra café intenso, cremoso y con excelente extracción. | LIMPIEZA RAPIDA Y FACIL: Sistema práctico que facilita el mantenimiento y permite un uso diario sin complicaciones. | 10 programas automáticos para una cocina fácil y práctica. | Capacidad de 5 litros ideal para preparar recetas familiares. | Hecha en Colombia, calidad y diseño confiable. | Cocina saludable con aire caliente y menos aceite.",
+    "url": "https://www.imusa.com.co/combo-cafetera-krups-coffee-crush-extra-freidora-de-aire-imusa-max-5l/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174237/h1---1-.png?v=639300224813370000",
+    "skus": [
+      {
+        "sku_id": "1809",
+        "sku_name": "Combo Cafetera KRUPS Coffee Crush Extra + Freidora de aire IMUSA Max 5L",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174237/h1---1-.png?v=639300224813370000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 1399900.0,
+    "list_price": 2229799.0,
     "on_sale": true
   },
   {
@@ -4851,6 +5418,27 @@
     "on_sale": false
   },
   {
+    "name": "Separador de polvo Aspiradora X-FORCE 12.60",
+    "reference": "2230003289",
+    "brand": "TEFAL",
+    "category": "Repuestos y accesorios",
+    "description": "Pieza compatible con aspiradoras X-FORCE 12.60  | Mejora el flujo de aire y succión | Fácil mantenimiento | Compatibilidad específica",
+    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-12-60/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171479/2230003289.jpg?v=638938104132800000",
+    "skus": [
+      {
+        "sku_id": "1578",
+        "sku_name": "Separador de polvo Aspiradora X-FORCE 12.60",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171479/2230003289.jpg?v=638938104132800000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 24099.0,
+    "list_price": 24099.0,
+    "on_sale": false
+  },
+  {
     "name": "Cargador Aspiradora X-FORCE 12.60",
     "reference": "2230002750",
     "brand": "TEFAL",
@@ -5040,6 +5628,27 @@
     "on_sale": false
   },
   {
+    "name": "Máquina de Espresso IMUSA Súbito 4 Tz",
+    "reference": "8010001291",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Espresso ideal con su potente sistema de presión. |Variedad de bebidas gracias a su boquilla de vapor. |Capacidad ideal con su jarra hasta para 4 tazas de espresso. |Comodidad y facilidad en su uso por su selector manual.",
+    "url": "https://www.imusa.com.co/maquina-espresso-imusa-subito-4-tazas/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169742/8010001291-1.jpg?v=638755708840030000",
+    "skus": [
+      {
+        "sku_id": "1009",
+        "sku_name": "Máquina de Espresso IMUSA Súbito 4 Tz",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169742/8010001291-1.jpg?v=638755708840030000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 269900.0,
+    "list_price": 344900.0,
+    "on_sale": true
+  },
+  {
     "name": "Combo Aspiradora X-FORCE 12.60 + accesorio Aqua Head",
     "reference": "C0031",
     "brand": "TEFAL",
@@ -5208,6 +5817,27 @@
     "on_sale": false
   },
   {
+    "name": "Cafetera IMUSA Café City XL",
+    "reference": "1510002118",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Capacidad de 1,8 Litros, ideal para preparar café para varias personas y compartir de un momento agradable| La Cafetera Café City XL cuenta con un filtro permanente, el cual se puede extraer y facilita su limpieza. | Cuenta con un botón que indica si la cafetera esta encendida o apagada| Este sistema permite retirar la jarra mientras el café se prepara evitando derrames.",
+    "url": "https://www.imusa.com.co/cafetera-imusa-cafe-city-xl/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169749/1510002118-1.jpg?v=638755709697370000",
+    "skus": [
+      {
+        "sku_id": "720",
+        "sku_name": "Cafetera IMUSA Café City XL",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169749/1510002118-1.jpg?v=638755709697370000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 149900.0,
+    "list_price": 239900.0,
+    "on_sale": true
+  },
+  {
     "name": "Cocotte IMUSA 24cm Antiadherente Delicia",
     "reference": "5861030749",
     "brand": "IMUSA",
@@ -5289,27 +5919,6 @@
     "country": "Colombia",
     "price": 89900.0,
     "list_price": 115300.0,
-    "on_sale": true
-  },
-  {
-    "name": "Cuchillo para Pan TEFAL IceForce 20 cm",
-    "reference": "2100104351",
-    "brand": "TEFAL",
-    "category": "Cuchillos",
-    "description": "¡Seguridad y precisión en los cortes con alto desempeño!| Tecnología ICEFORCE, la cuchilla se pone bajo -120ºC de temperatura para un acabado perfecto y un rendimiento de Óptimo.| Elaborados en acero inoxidable Alemán, con acabado perfecto y mejor rendimiento| Máxima durabilidad para un corte perfecto.| Su mango brinda seguridad en el agarre y con remaches que combinan lo tradicional con el diseño.",
-    "url": "https://www.imusa.com.co/cuchillo-para-pan-tefal-iceforce-20-cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161933/2100104351-1.jpg?v=637889281818600000",
-    "skus": [
-      {
-        "sku_id": "232",
-        "sku_name": "Cuchillo para Pan TEFAL IceForce 20 cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161933/2100104351-1.jpg?v=637889281818600000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 59900.0,
-    "list_price": 99900.0,
     "on_sale": true
   },
   {
@@ -5418,24 +6027,24 @@
     "on_sale": false
   },
   {
-    "name": "Depósito de Agua espressería KRUPS Sensation",
-    "reference": "8030002284",
+    "name": "Filtro de dos Tazas cafetera Krups Divine",
+    "reference": "9100052760",
     "brand": "KRUPS",
     "category": "Repuestos y Accesorios",
-    "description": "Compatible con Espresseria Sensation EA910EMX | Control sencillo del agua: depósito transparente que facilita la supervisión del nivel | Practicidad diaria: fácil de llenar, retirar y limpiar | Durabilidad garantizada: fabricado en materiales resistentes para soportar el uso frecuente",
-    "url": "https://www.imusa.com.co/deposito-de-agua-espresseria-krups-sensation/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171463/8030002284.jpg?v=638938096809600000",
+    "description": "Preparación doble: permite elaborar dos espressos al mismo tiempo con la medida justa de café | Extracción equilibrada: asegura un flujo de agua uniforme para obtener un sabor intenso y aromático | Practicidad diaria: fácil de colocar, retirar y limpiar para un uso sin complicaciones | Compatibilidad exacta: repuesto original Krups diseñado específicamente para la cafetera XP444C50.",
+    "url": "https://www.imusa.com.co/filtro-de-dos-tazas-cafetera-krups-divine/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171448/9100052760-1.jpg?v=638938092900000000",
     "skus": [
       {
-        "sku_id": "1569",
-        "sku_name": "Depósito de Agua espressería KRUPS Sensation",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171463/8030002284.jpg?v=638938096809600000"
+        "sku_id": "1561",
+        "sku_name": "Filtro de dos Tazas cafetera Krups Divine",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171448/9100052760-1.jpg?v=638938092900000000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 96349.0,
-    "list_price": 96349.0,
+    "price": 31149.0,
+    "list_price": 31149.0,
     "on_sale": false
   },
   {
@@ -6531,6 +7140,27 @@
     "on_sale": false
   },
   {
+    "name": "Separador de polvo Aspiradora X-FORCE 9.60",
+    "reference": "7235007010",
+    "brand": "TEFAL",
+    "category": "Repuestos y accesorios",
+    "description": "Compatible con aspiradora tefal X-FORCE 9.60 | Filtración eficiente del polvo: | Fácil mantenimiento | Mejora del rendimiento a largo plazo | Diseñado para uso frecuente y prolongado",
+    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-9-60/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000",
+    "skus": [
+      {
+        "sku_id": "1574",
+        "sku_name": "Separador de polvo Aspiradora X-FORCE 9.60",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 16850.0,
+    "list_price": 16850.0,
+    "on_sale": false
+  },
+  {
     "name": "Cepillo mini Aspiradora X-PERT 7.60",
     "reference": "7222066720",
     "brand": "TEFAL",
@@ -6591,6 +7221,27 @@
     "country": "Colombia",
     "price": 60449.0,
     "list_price": 60449.0,
+    "on_sale": false
+  },
+  {
+    "name": "Depósito de Agua espressería KRUPS Sensation",
+    "reference": "8030002284",
+    "brand": "KRUPS",
+    "category": "Repuestos y Accesorios",
+    "description": "Compatible con Espresseria Sensation EA910EMX | Control sencillo del agua: depósito transparente que facilita la supervisión del nivel | Practicidad diaria: fácil de llenar, retirar y limpiar | Durabilidad garantizada: fabricado en materiales resistentes para soportar el uso frecuente",
+    "url": "https://www.imusa.com.co/deposito-de-agua-espresseria-krups-sensation/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171463/8030002284.jpg?v=638938096809600000",
+    "skus": [
+      {
+        "sku_id": "1569",
+        "sku_name": "Depósito de Agua espressería KRUPS Sensation",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171463/8030002284.jpg?v=638938096809600000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 96349.0,
+    "list_price": 96349.0,
     "on_sale": false
   },
   {
@@ -6696,27 +7347,6 @@
     "country": "Colombia",
     "price": 16850.0,
     "list_price": 16850.0,
-    "on_sale": false
-  },
-  {
-    "name": "Filtro de dos Tazas cafetera Krups Divine",
-    "reference": "9100052760",
-    "brand": "KRUPS",
-    "category": "Repuestos y Accesorios",
-    "description": "Preparación doble: permite elaborar dos espressos al mismo tiempo con la medida justa de café | Extracción equilibrada: asegura un flujo de agua uniforme para obtener un sabor intenso y aromático | Practicidad diaria: fácil de colocar, retirar y limpiar para un uso sin complicaciones | Compatibilidad exacta: repuesto original Krups diseñado específicamente para la cafetera XP444C50.",
-    "url": "https://www.imusa.com.co/filtro-de-dos-tazas-cafetera-krups-divine/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171448/9100052760-1.jpg?v=638938092900000000",
-    "skus": [
-      {
-        "sku_id": "1561",
-        "sku_name": "Filtro de dos Tazas cafetera Krups Divine",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171448/9100052760-1.jpg?v=638938092900000000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 31149.0,
-    "list_price": 31149.0,
     "on_sale": false
   },
   {
@@ -7035,6 +7665,27 @@
     "on_sale": false
   },
   {
+    "name": "Freidora de aire IMUSA Dual 8,3L doble canasta",
+    "reference": "1510002771",
+    "brand": "IMUSA",
+    "category": "Freidoras de aire",
+    "description": "Doble canasta para cocinar diferentes alimentos al mismo tiempo.|Ajusta temperaturas y tiempos para una comida completa.|Tecnología de aire caliente para platos más saludables.|Gran capacidad de 8,3 litros, ideal para familias y reuniones.|Versatilidad en la cocina: asa, hornea, gratina, y más, todo en un solo dispositivo. |Fácil limpieza con partes aptas para lavavajillas",
+    "url": "https://www.imusa.com.co/freidora-aire-imusa-dual-8-3-l-doble-canasta/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169853/1510002771-1.jpg?v=638780416423070000",
+    "skus": [
+      {
+        "sku_id": "1457",
+        "sku_name": "Freidora de aire IMUSA Dual 8,3L doble canasta",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169853/1510002771-1.jpg?v=638780416423070000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 699900.0,
+    "list_price": 899899.0,
+    "on_sale": true
+  },
+  {
     "name": "Perol Pastelero IMUSA Natural Stone de 20cm con Tapa de Vidrio + accesorio",
     "reference": "5861033027",
     "brand": "IMUSA",
@@ -7095,6 +7746,48 @@
     "country": "Colombia",
     "price": 184900.0,
     "list_price": 270003.0,
+    "on_sale": true
+  },
+  {
+    "name": "Ventilador SAMURAI Turbo Power Pared Negro",
+    "reference": "5861032310",
+    "brand": "SAMURAI",
+    "category": "Ventiladores de pared",
+    "description": "Ventilador con mayor desempeño y potente con exclusiva tecnología turbo power que proporciona más flujo de aire para mayor frescura en todo momento| 3 velocidades para regular la potencia del aire| Su combinación de de motor, hélice y mallas lo hace mas efectivo| Cuenta con un seguro sistema de inclinación vertical fácil de usar y un sistema de oscilación horizontal automática.",
+    "url": "https://www.imusa.com.co/ventilador-samurai-turbo-power-pared-negro/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163634/5861032310_1.jpg?v=637909859361230000",
+    "skus": [
+      {
+        "sku_id": "632",
+        "sku_name": "Ventilador SAMURAI Turbo Power Pared Negro",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163634/5861032310_1.jpg?v=637909859361230000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 174900.0,
+    "list_price": 232899.0,
+    "on_sale": true
+  },
+  {
+    "name": "Molino de Café IMUSA Coffee Grinder",
+    "reference": "5861032166",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Molino de Café eléctrico con capacidad para moler 85 gramos de Café, con esta cantidad podrás preparar hasta ¡12 Tazas!| Potencia de 200 Watts, garantizando un optimo rendimineto y resultados perfectos.| Práctico, versatil e ideal para tu rutina diaria",
+    "url": "https://www.imusa.com.co/molino-de-cafe-imusa-coffee-grinder/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165694/5861032166-1.jpg?v=638091502927230000",
+    "skus": [
+      {
+        "sku_id": "620",
+        "sku_name": "Molino de Café IMUSA Coffee Grinder",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165694/5861032166-1.jpg?v=638091502927230000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 119900.0,
+    "list_price": 154899.0,
     "on_sale": true
   },
   {
@@ -7245,6 +7938,48 @@
     "on_sale": false
   },
   {
+    "name": "Jarra para Cafetera IMUSA Timer 1,25 L",
+    "reference": "1600004962",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Jarra Vidrio para Cafetera IMUSA Subito Timer| Capacidad de 1,25 Litros| Sistema de apertura y fácil demonte para limpieza| Acabados en aceroinoxidable.",
+    "url": "https://www.imusa.com.co/jarra-para-cafetera-imusa-timer-1-25-l/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161682/1600004962-1.jpg?v=637889250019300000",
+    "skus": [
+      {
+        "sku_id": "414",
+        "sku_name": "Jarra para Cafetera IMUSA Timer 1,25 L",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161682/1600004962-1.jpg?v=637889250019300000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 60349.0,
+    "list_price": 60349.0,
+    "on_sale": false
+  },
+  {
+    "name": "Ventilador SAMURAI Tropical Plus Negro",
+    "reference": "5861031361",
+    "brand": "SAMURAI",
+    "category": "Ventiladores de piso",
+    "description": "¡Ventilador con fuerte flujo de aire! Con 3 velocidades con mayor flujo de aire y bajo nivel de ruido.| Potencia de 70 Watts| Su rejilla frontal es removible para lavar fácilmente y permite el contacto con la hélice.",
+    "url": "https://www.imusa.com.co/ventilador-samurai-tropical-plus-negro/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165081/5861031361-1.jpg?v=637975924953100000",
+    "skus": [
+      {
+        "sku_id": "371",
+        "sku_name": "Ventilador SAMURAI Tropical Plus Negro",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165081/5861031361-1.jpg?v=637975924953100000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 199900.0,
+    "list_price": 326500.0,
+    "on_sale": true
+  },
+  {
     "name": "Recipiente TEFAL MasterSeal to Go hermético para Yogurt 0-6L",
     "reference": "3100518277",
     "brand": "TEFAL",
@@ -7350,27 +8085,6 @@
     "on_sale": false
   },
   {
-    "name": "Picador Imusa Power Max",
-    "reference": "8010001235",
-    "brand": "IMUSA",
-    "category": "Picatodo",
-    "description": "El sistema de un pulso del Picador Power Max permite procesar los alimentos de una manera fácil y rápida.|El Picador Power Max cuenta con dos (2) Velocidades que garantizan un corte y un triturado más fino de los alimentos. |El Picador Power Max cuenta con un sistema de seguridad que bloquea el funcionamiento del producto, si su recipiente no se encuentra asegurado a la base el motor. |Las cuchillas de acero inoxidable del Picador Power Max son altamente resistentes a la corrosión. Aptas para picar y moler múltiples alimentos.",
-    "url": "https://www.imusa.com.co/picador-imusa-power-max/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168243/8010001235-1.jpg?v=638355097383030000",
-    "skus": [
-      {
-        "sku_id": "920",
-        "sku_name": "Picador Imusa Power Max",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168243/8010001235-1.jpg?v=638355097383030000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 159900.0,
-    "list_price": 159900.0,
-    "on_sale": false
-  },
-  {
     "name": "Batería de Cocina IMUSA Titanium Force 9 Piezas Antiadherente",
     "reference": "5861036687",
     "brand": "IMUSA",
@@ -7392,108 +8106,24 @@
     "on_sale": false
   },
   {
-    "name": "Set de sartenes IMUSA  12, 18 y 20 cm Talent",
-    "reference": "5861029420",
-    "brand": "IMUSA",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Sartén de 12cm, 18cm y 20cm de diámetro con revestimiento Antiadherente Triforce, 3 veces más durable.| Espesor de 1,7mm, grosor ideal para obetener resultados perfectos.| Cuentan con Termo Señal que indica el momento ideal para iniciar tu preparación.| Base difusora especial para distribuir de manera uniforme el calor.",
-    "url": "https://www.imusa.com.co/set-de-sartenes-imusa-12-18-20-cm-talent/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163083/5861029420-1.jpg?v=637907661155000000",
-    "skus": [
-      {
-        "sku_id": "584",
-        "sku_name": "Set de sartenes IMUSA  12, 18 y 20 cm Talent",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163083/5861029420-1.jpg?v=637907661155000000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 159900.0,
-    "list_price": 159900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Olla Multifuncional IMUSA SPEEDY COOK 5 Litros",
-    "reference": "7211004418",
-    "brand": "IMUSA",
-    "category": "Multichef",
-    "description": "Cuenta con 10 programas preestablecidos, para preparar esas recetas que tanto te gustan. | Incluye tazón esférico, vaso dosificador, cuchara y vaporera. | Preestablece la Speedy Cook para que comience a funcionar en el momento que lo necesites.",
-    "url": "https://www.imusa.com.co/olla-multifuncional-imusa-speedy-cook-5-litros/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165295/7211004418-1.jpg?v=638001471612700000",
-    "skus": [
-      {
-        "sku_id": "506",
-        "sku_name": "Olla Multifuncional IMUSA SPEEDY COOK 5 Litros",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165295/7211004418-1.jpg?v=638001471612700000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 654899.0,
-    "list_price": 654899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Licuadora IMUSA InfinyForce 10 Velocidades gris",
-    "reference": "5861031311",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Vaso de Vidrio con capacidad de 1,2Litros, gran capacidad para licuar y preparar deliciosas bebidas.| 10 Funciones + Pulso garantizando un control total de tus recetas.| Potencia de 600 Watts, ahorrando tiempo y permitiendo mejores resultados. | 6 Cuchillas en acero inoxidable altamente resistentes, óptimo rendimiento de corte para conseguir unos resultados increíblemente suaves",
-    "url": "https://www.imusa.com.co/licuadora-imusa-infinyforce-10-velocidades-gris/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169787/7702073810564-3.jpg?v=638755799694270000",
-    "skus": [
-      {
-        "sku_id": "358",
-        "sku_name": "Licuadora IMUSA InfinyForce 10 Velocidades gris",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169787/7702073810564-3.jpg?v=638755799694270000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 215900.0,
-    "list_price": 215900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
-    "reference": "C0060",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Motor Potente: 1100W para triturar ingredientes duros con toda la potencia. |Capacidad Generosa: Vaso de 2L, ideal para familias colombianas. |Vaso Duradero: En vidrio resistente, perfecto para uso diario. |Cuchillas PODEROSAS: 6 Cuchillas con tecnología POWELIX y recubrimiento en titania para mayor durabilidad. |Fácil de Usar: 3 programas (Licuado, Auto-limpieza, Hielo). |Diseño elegante y moderno:  Cuerpo en acero inoxidable totalmente resistente. |Confianza IMUSA: 2 años de garantía y 15 años de reparabilidad. |Antiadherente Triforce. |Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar. |Antiadherente seguro y de calidad. |Hecho sin PFOA, plomo ni cadmio. |Base difusora especial para distribuir de manera uniforme el calor. |Antiadherente exterior para mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/combo-licuadora-imusa-ultraforce-2x-1100w-con-vaso-de-vidrio-y-picatodo--juego-de-3-sartenes-antiadherentes/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000",
-    "skus": [
-      {
-        "sku_id": "1700",
-        "sku_name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 657800.0,
-    "list_price": 657800.0,
-    "on_sale": false
-  },
-  {
-    "name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
-    "reference": "5861027846",
-    "brand": "IMUSA",
+    "name": "Olla a Presión TEFAL Clipso de 6Litros con Vaporera",
+    "reference": "7114000652",
+    "brand": "TEFAL",
     "category": "Ollas a presión",
-    "description": "Capacidad de 6 litros, ideal para preparar tus recetas para toda la familia.| Cuenta con 2 sistemas de seguridad para cocinar de manera segura.| Válvula controladora de presión de 76KPa, libera de forma constante la presión dentro de la olla. | Válvula seguridad de una posicion.",
-    "url": "https://www.imusa.com.co/olla-a-presion-imusa-maxi-6-litros-cierre-interno/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000",
+    "description": "Capacidad de 6 Litros, amplia para realizar preparaciones familiares en el día a día o para eventos especiales.| Cuenta con un sistema de apertura único que te permite abrir y cerrar la olla con una sola mano| Cuenta con 5 sistemas de seguridad para cuidar tu integridad mientras haces uso de ella| Elaborada en Acero Inoxidable, material ideal para ser duradero y preparar sin complicaciones a lo largo del tiempo.| Producto apto para uso en cualquier tipo de estufa (eléctrica, gas, vitro cerámica e inducción)",
+    "url": "https://www.imusa.com.co/olla-presion-tefal-clipso-6-litros-vaporera/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159223/3045384362365-1.jpg?v=637866227357600000",
     "skus": [
       {
-        "sku_id": "1675",
-        "sku_name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000"
+        "sku_id": "313",
+        "sku_name": "Olla a Presión TEFAL Clipso de 6Litros con Vaporera",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159223/3045384362365-1.jpg?v=637866227357600000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 104899.0,
-    "list_price": 104899.0,
+    "price": 519900.0,
+    "list_price": 519900.0,
     "on_sale": false
   },
   {
@@ -7537,48 +8167,6 @@
     "price": 671939.0,
     "list_price": 1119899.0,
     "on_sale": true
-  },
-  {
-    "name": "Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable",
-    "reference": "2100137799",
-    "brand": "IMUSA",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
-    "url": "https://www.imusa.com.co/bateria-cocina-imusa-maestro-7-piezas-acero-inoxidable/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172401/2100137799-1.jpg?v=639112720160270000",
-    "skus": [
-      {
-        "sku_id": "1467",
-        "sku_name": "Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172401/2100137799-1.jpg?v=639112720160270000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 619899.0,
-    "list_price": 619899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Freidora de aire IMUSA Max 5L Digital Inox",
-    "reference": "5861035467",
-    "brand": "IMUSA",
-    "category": "Freidoras de aire",
-    "description": "10 programas automáticos para una cocina fácil y práctica. |Capacidad de 5 litros ideal para preparar recetas familiares. |Hecha en Colombia, calidad y diseño confiable. |Cocina saludable con aire caliente y menos aceite",
-    "url": "https://www.imusa.com.co/freidora-aire-imusa-max-5-l-digital-inox/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170448/5861035467-1.jpg?v=638791151642230000",
-    "skus": [
-      {
-        "sku_id": "1459",
-        "sku_name": "Freidora de aire IMUSA Max 5L Digital Inox",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170448/5861035467-1.jpg?v=638791151642230000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 529900.0,
-    "list_price": 529900.0,
-    "on_sale": false
   },
   {
     "name": "Aspiradora Inalámbrica T-FAL X-PERT 7.60, 140W, batería 45 min, accesorio mascota",
@@ -7642,27 +8230,6 @@
     "price": 259900.0,
     "list_price": 299900.0,
     "on_sale": true
-  },
-  {
-    "name": "T-FAL X-FORCE FLEX 10.80, Aspiradora inalámbrica, Aspirado Profundo",
-    "reference": "7211005515",
-    "brand": "TEFAL",
-    "category": "Aspiradoras",
-    "description": "Aspirado profundo: aspiradora inalámbrica con motor de 300 Watts* y cepillo multisuperficie con luces LED azules. | *en modo turbo en modo mano. | Limpieza inteligente: ajuste automático de potencia según el tipo de piso para un resultado óptimo. | Batería removible de larga duración con hasta 60 minutos** de autonomía para limpiar toda tu casa con una sola carga. | **Al usar la aspiradora de mano en modo eco, Extremadamente liviana (solo 1.1 kg en modo de mano) con Flex Technology para limpiar sin agacharte, en cualquier rincón. | Reparabilidad de 15 años a precio justo: repara tu producto en nuestra red mundial de 6.200 centros de servicio técnico. |Monitoreo fácil con el sistema Smart Control Display: nivel de batería, modo de potencia y alertas de limpieza de filtro, Di adiós al pelo en pisos, muebles y alfombras. | El cepillo turbo lo retira fácilmente de todas las superficies y deja tu casa libre de pelos, aún en los lugares más difíciles. | Alta filtración: captura hasta el 99.9% del polvo y las partículas.",
-    "url": "https://www.imusa.com.co/t-fal-x-force-flex-10-80-aspiradora-inalambrica-aspirado-profundo/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173541/7211005515_1.jpg?v=639228509317870000",
-    "skus": [
-      {
-        "sku_id": "1760",
-        "sku_name": "T-FAL X-FORCE FLEX 10.80, Aspiradora inalámbrica, Aspirado Profundo",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173541/7211005515_1.jpg?v=639228509317870000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 1299900.0,
-    "list_price": 1299900.0,
-    "on_sale": false
   },
   {
     "name": "Set Sartenes IMUSA 16-20-24 cm Fresh Blue Antiadherente",
@@ -7744,9 +8311,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 426125.0,
+    "price": 799900.0,
     "list_price": 799900.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Cacerola IMUSA Hard Titanium 16cm Antiadherente Tapa de Vidrio",
@@ -7770,108 +8337,24 @@
     "on_sale": false
   },
   {
-    "name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
-    "reference": "2100123264",
-    "brand": "TEFAL",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Tecnología Techno Release ™ en el interior de los cuerpos para facilitar la liberación de los alimentos y una limpieza más fácil. |Disco de Inducción con difusión completa que ayuda a una distribución homogénea del calor. |Apto para todo tipo de estufas, incluyendo estufas de inducción. |Mangos en acero inoxidable envueltos en silicona para mayor seguridad y comodidad. |Apto para lavavajillas.<br/>",
-    "url": "https://www.imusa.com.co/bateria-cocina-12piezas-tefal-expert-pro-acero-inoxidable/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000",
-    "skus": [
-      {
-        "sku_id": "840",
-        "sku_name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 549900.0,
-    "list_price": 1249900.0,
-    "on_sale": true
-  },
-  {
-    "name": "Ventilador SAMURAI Ultra Silence Force 2en1 control remoto",
-    "reference": "5861030799",
-    "brand": "SAMURAI",
-    "category": "Ventiladores multiples",
-    "description": "Ventilador 2 en 1 ¡hasta 3 veces más silencioso! | Ventilador cuenta con Control Remoto y 4 Funciones: Fuerza Máxima, Comfort, Eco Fresh y Ultra Silencioso.| Función Eco Fresh es ideal para largas sesiones de uso, debido a que permite el ahorro de energía.| Optimiza hasta un 20% del consumo de energía.",
-    "url": "https://www.imusa.com.co/ventilador-samurai-ultra-silence-force-2en1-control-remoto/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169654/5861030799-1.jpg.jpg?v=638751382654800000",
-    "skus": [
-      {
-        "sku_id": "372",
-        "sku_name": "Ventilador SAMURAI Ultra Silence Force 2en1 control remoto",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169654/5861030799-1.jpg.jpg?v=638751382654800000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 437899.0,
-    "list_price": 437899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Cafetera IMUSA Cafe City 6 Tazas",
-    "reference": "8000035657",
+    "name": "Cuchillo Rebanador IMUSA Talent Madera de 19,6cm",
+    "reference": "5861032488",
     "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Capacidad de 6 Tazas ideal para la preparación de café como tu bebida favorita. | Cuenta con sistema antigoteo que permite retirar la jarra mientras el café se prepara evitando derrames. | El porta filtro es de fácil acceso y extraíble para facilitar su limpieza | Cuenta con indicador de nivel de agua para que tengas presente cuanta agua debe llevar tu café.",
-    "url": "https://www.imusa.com.co/cafetera-imusa-cafe-city-6-tazas/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162688/8000035657-1.jpg?v=637890245842130000",
+    "category": "Cuchillos",
+    "description": "Mango efecto madera|Mayor seguridad|Cuchilla de alta calidad en acero inoxidable|Excelente rendimiento|Garantía de tres meses",
+    "url": "https://www.imusa.com.co/cuchillo-rebanador-imusa-talent-madera-19cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/167953/5861032488-1.jpg?v=638319402288470000",
     "skus": [
       {
-        "sku_id": "166",
-        "sku_name": "Cafetera IMUSA Cafe City 6 Tazas",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162688/8000035657-1.jpg?v=637890245842130000"
+        "sku_id": "857",
+        "sku_name": "Cuchillo Rebanador IMUSA Talent Madera de 19,6cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/167953/5861032488-1.jpg?v=638319402288470000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 144900.0,
-    "list_price": 144900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Set de 4 Utensilios IMUSA Talent Master",
-    "reference": "5861029228",
-    "brand": "IMUSA",
-    "category": "Utensilios de cocina",
-    "description": "Elaborados en Nylon. | Alta resistencia al calor, hasta 200°C | No raya el recubrimiento antiadherente de los utensilios de cocina | Fácil de limpiar y tiene alta resistencia a manchas | Mangos suave al tacto para mayor seguridad y comodidad.",
-    "url": "https://www.imusa.com.co/set-de-4-utensilios-imusa-talent-master/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165363/160039_2-7702073610980-7.jpg?v=638011583636700000",
-    "skus": [
-      {
-        "sku_id": "134",
-        "sku_name": "Set de 4 Utensilios IMUSA Talent Master",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165363/160039_2-7702073610980-7.jpg?v=638011583636700000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 109600.0,
-    "list_price": 109600.0,
-    "on_sale": false
-  },
-  {
-    "name": "Licuadora IMUSA Infiny Force 10 Velocidades Negro",
-    "reference": "5861031313",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Vaso de Vidrio con capacidad de 1,2Litros para que licúes tus deliciosas bebidas para tu familia, a tu gusto y velocidad. | 10 Funciones + Pulso garantizando un control total de tus preparaciones. | Potencia de 600 Watts, ahorrando tiempo y permitiendo mejores resultados. | 6 Cuchillas en acero inoxidable con tecnología powerlix",
-    "url": "https://www.imusa.com.co/licuadora-imusa-infiny-force-10-velocidades-negro/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/158305/7702073108562-1.jpg?v=637866220048030000",
-    "skus": [
-      {
-        "sku_id": "26",
-        "sku_name": "Licuadora IMUSA Infiny Force 10 Velocidades Negro",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/158305/7702073108562-1.jpg?v=637866220048030000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 219900.0,
-    "list_price": 219900.0,
+    "price": 29899.0,
+    "list_price": 29899.0,
     "on_sale": false
   },
   {
@@ -7891,9 +8374,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 259900.0,
+    "price": 299900.0,
     "list_price": 299900.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Olla Arrocera Multifuncional IMUSA Rice Pop 8 Programas Digital 2L Eucalipto",
@@ -7912,9 +8395,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 259900.0,
+    "price": 299900.0,
     "list_price": 299900.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Olla Arrocera Multifuncional IMUSA Rice Pop 8 Programas Digital 2L Amarilla",
@@ -7933,9 +8416,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 259900.0,
+    "price": 299900.0,
     "list_price": 299900.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Sartenes IMUSA 16-20-24 cm Fresh Green Antiadherente",
@@ -7977,27 +8460,6 @@
     "country": "Colombia",
     "price": 140499.0,
     "list_price": 140499.0,
-    "on_sale": false
-  },
-  {
-    "name": "Olla IMUSA Maestro 24cm Acero Inoxidable Tapa de Vidrio",
-    "reference": "2100137804",
-    "brand": "IMUSA",
-    "category": "Ollas, Calderos y Peroles",
-    "description": "Acero Inoxidable 18/10 de alta calidad: ideal para preparaciones en horno o estufa. |Diseño seguro y ergonómico. |Apto para todo tipo de estufas, incluyendo inducción. |Mangos robustos. |Base con tecnhologia thermofusion: distribución homogénea del calor y sellado de alimentos perfectos. |Vertederos: ideales para servir sin derrames. |Tapas con Drenaje: no hay necesidad de utilizar colador para tus preparaciones. |Sin recubrimiento antiadherente: cocina como un profesional.",
-    "url": "https://www.imusa.com.co/olla-imusa-maestro-2-4-cm-acero-inoxidable-tapa-vidrio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170490/2100137804-1.jpg?v=638791364052470000",
-    "skus": [
-      {
-        "sku_id": "1461",
-        "sku_name": "Olla IMUSA Maestro 24cm Acero Inoxidable Tapa de Vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170490/2100137804-1.jpg?v=638791364052470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 199900.0,
-    "list_price": 199900.0,
     "on_sale": false
   },
   {
@@ -8148,69 +8610,6 @@
     "on_sale": false
   },
   {
-    "name": "Accesorios para Freidora IMUSA Easy Fry",
-    "reference": "1510001776",
-    "brand": "IMUSA",
-    "category": "Accesorios",
-    "description": "Accesorios para Easy Fry| Compatible con marca: IMUSA| Compatible con: Freidora IMUSA Easy Fry 4.2 litros, Freidora IMUSA Easy Fry Digital, Freidora IMUSA Quick Fry 3.5 litros",
-    "url": "https://www.imusa.com.co/accesorios-para-freidora-imusa-easy-fry/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165107/1510001776-1.jpg?v=637975932622070000",
-    "skus": [
-      {
-        "sku_id": "432",
-        "sku_name": "Accesorios para Freidora IMUSA Easy Fry",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165107/1510001776-1.jpg?v=637975932622070000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 129900.0,
-    "list_price": 129900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Set de 2 Calderos IMUSA Natural 22- 24 cm Tapa de Vidrio",
-    "reference": "5861024594",
-    "brand": "IMUSA",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Calderos de 22cm y 24cm de diámetro| Capacidad de 2.5 Litros y 3.5 Litros| Aluminio fundido que permite excelente difusión| Acabado poroso para generar mayor distribución del calor y la conservación de nutrientes y un sabor excepcional| Cuenta con tapa de vidrio con válvula de salida de vapor",
-    "url": "https://www.imusa.com.co/set-de-2-calderos-imusa-natural-22--24-cm-tapa-de-vidrio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162286/5861024594-2.jpg?v=637890189638900000",
-    "skus": [
-      {
-        "sku_id": "299",
-        "sku_name": "Set de 2 Calderos IMUSA Natural 22- 24 cm Tapa de Vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/162286/5861024594-2.jpg?v=637890189638900000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 175699.0,
-    "list_price": 175699.0,
-    "on_sale": false
-  },
-  {
-    "name": "Cacerola IMUSA Talent antiadherente con tapa de vidrio 12cm",
-    "reference": "5861029284",
-    "brand": "IMUSA",
-    "category": "Cacerolas",
-    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/cacerola-imusa-talent-antiadherente-con-tapa-de-vidrio-12cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173332/5861029284-1.jpg?v=639227661350470000",
-    "skus": [
-      {
-        "sku_id": "29",
-        "sku_name": "Cacerola IMUSA Talent antiadherente con tapa de vidrio 12cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173332/5861029284-1.jpg?v=639227661350470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 50899.0,
-    "list_price": 50899.0,
-    "on_sale": false
-  },
-  {
     "name": "Olla Arrocera IMUSA 3 Tazas Gris",
     "reference": "8010001473",
     "brand": "IMUSA",
@@ -8229,27 +8628,6 @@
     "country": "Colombia",
     "price": 189900.0,
     "list_price": 189900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Cuchillos de Chef EverSharp 6 piezas con Base de Afilador Integrado",
-    "reference": "2100139801",
-    "brand": "TEFAL",
-    "category": "Cuchillos",
-    "description": "AFILADO HOY Y SIEMPRE: redescubre el placer de un corte idóneo día tras día y año tras año, gracias a un sistema de afilado automático que mantiene tus cuchillos siempre listos sin esfuerzo. |TECNOLOGÍA DE AFILADO: oculto dentro del bloque, el sistema de afilado patentado guía la cuchilla óptimamente y la afila completamente con la presión adecuada. |RESULTADOS ÓPTIMOS DE CORTE: disfruta siempre del corte idóneo, ya se trate de un cuchillo de chef para cortar un carpaccio de piña o de un cuchillo santoku para preparar un delicado sashimi de salmón. |CUCHILLAS ALEMANAS AFILADAS DE ACERO INOXIDABLE: las cuchillas de acero inoxidable alemán de alta calidad aportan una durabilidad superior, resistencia a la oxidación y un afilado duradero. |CONTROL TOTAL PARA UN CORTE AFILADO: con un diseño equilibrado, protector de dedos para mayor seguridad y mango ergonómico, cortar nunca ha sido tan agradable.",
-    "url": "https://www.imusa.com.co/cuchillos-de-chef-eversharp-6-piezas-con-base-de-afilador-integrado/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172455/Mesa-de-trabajo-8.jpg?v=639120403236400000",
-    "skus": [
-      {
-        "sku_id": "1694",
-        "sku_name": "Cuchillos de Chef EverSharp 6 piezas con Base de Afilador Integrado",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172455/Mesa-de-trabajo-8.jpg?v=639120403236400000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 499899.0,
-    "list_price": 499899.0,
     "on_sale": false
   },
   {
@@ -8337,90 +8715,6 @@
     "on_sale": false
   },
   {
-    "name": "Sartén IMUSA Hard Titanium 30cm Antiadherente Tapa de Vidrio",
-    "reference": "5861034642",
-    "brand": "IMUSA",
-    "category": "Sartenes",
-    "description": "Antiadherente Titanium 7X, el antiadherente más durable de IMUSA, resiste hasta 35.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Hecho sin PFOA, Plomo ni Cadmio. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme el calor y resultados perfectos. |Antiadherente interior y exterior para una mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/sarten-imusa-hard-titanium-30-cm-antiadherente-tapa-vidrio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169142/5861034642-1.jpg?v=638609646639100000",
-    "skus": [
-      {
-        "sku_id": "997",
-        "sku_name": "Sartén IMUSA Hard Titanium 30cm Antiadherente Tapa de Vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169142/5861034642-1.jpg?v=638609646639100000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 129900.0,
-    "list_price": 129900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén IMUSA Hard Titanium 30cm Antiadherente",
-    "reference": "5861034639",
-    "brand": "IMUSA",
-    "category": "Sartenes",
-    "description": "Antiadherente Titanium 7X, el antiadherente más durable de IMUSA, resiste hasta 35.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Hecho sin PFOA, Plomo ni Cadmio. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme el calor y resultados perfectos. |Antiadherente interior y exterior para una mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/sarten-imusa-hard-titanium-30-cm-antiadherente/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169118/5861034639-1.jpg?v=638609646515430000",
-    "skus": [
-      {
-        "sku_id": "994",
-        "sku_name": "Sartén IMUSA Hard Titanium 30cm Antiadherente",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169118/5861034639-1.jpg?v=638609646515430000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 112900.0,
-    "list_price": 112900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Plancha Vertical T-FAL Pure Pop Azul con Pad Reversible",
-    "reference": "1830009125",
-    "brand": "TEFAL",
-    "category": "Planchas verticales",
-    "description": "La plancha Pure Pop está lista para usarse en tan solo 15 segundos, dejando tus prendas impecables al instante. |Su salida de vapor de hasta 20g/min, te permite planchar y purificar tus prendas en tan solo una pasada. |La parte quita pelusas del cabezal reversible mantiene tu ropa libre de pelusas y pelos. |El lado de terciopelo del cabezal reversible, elimina arrugas de todo tipo de tejidos sin riesgo de dañarlos. |Su diseño liviano y ultra compacto, la convierte en la solución perfecta para lucir impecable en cualquier lugar. |Disponible en cuatro colores vibrantes y llamativos para agregar un toque de alegría a tu rutina de planchado.",
-    "url": "https://www.imusa.com.co/plancha-vertical-tefal-pure-pop-azul-pad-reversible/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168824/1830009125-1.jpg?v=638509540602830000",
-    "skus": [
-      {
-        "sku_id": "962",
-        "sku_name": "Plancha Vertical T-FAL Pure Pop Azul con Pad Reversible",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168824/1830009125-1.jpg?v=638509540602830000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 224900.0,
-    "list_price": 224900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Licuadora IMUSA Ultraforce 2X, con control de perilla, 3 programas, motor de 1100W, Vaso de Vidrio 2L, Negra, con Picatodo",
-    "reference": "7211419261",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Gran capacidad 2L. |Vaso de vidrio resistente. |Práctica para el uso diario. |6 Cuchillas con tecnología POWELIX LIFE y recubrimiento de titanio. |3 programas automáticos: Licuado, auto-limpieza y hielo. |Segura. |Motor de alto desempeño de 1100W. |Cuerpo en acero inoxidable. |Garantía 2 años y respaldo marca IMUSA. |15 años de reparabilidad. |1 Accesorio en tritan de alta calidad: Picatodo.",
-    "url": "https://www.imusa.com.co/licuadora-profesional-imusa-ultraforce-2x-negra-picatodo-p/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000",
-    "skus": [
-      {
-        "sku_id": "958",
-        "sku_name": "Licuadora Profesional IMUSA Ultraforce 2X Negra + Picatodo",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 569900.0,
-    "list_price": 569900.0,
-    "on_sale": false
-  },
-  {
     "name": "Cacerola IMUSA Natural Stone de 16cm con Tapa de Vidrio",
     "reference": "5861033021",
     "brand": "IMUSA",
@@ -8460,48 +8754,6 @@
     "country": "Colombia",
     "price": 259899.0,
     "list_price": 259899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Plancha de Ropa TEFAL Express Steam  +",
-    "reference": "1830007985",
-    "brand": "TEFAL",
-    "category": "Planchas de ropa",
-    "description": "Capacidad de tanque de agua 270 mililitros para que tus planchados sean fáciles, rápidos y versatiles| Cuenta con 5 niveles de temperatura, los cuales se controlan con solo girar una perilla, ideales para obtener excelentes resultados sin esfuerzo.| Suela Durilium Airglide con tecnología patentada de fácil deslizamiento pone el planchado sin esfuerzo al alcance de tus manos. Adicional es una suela resistente a rayaduras.| Potencia de 1600 Watts| Golpe de vapor de 150 g/minuto",
-    "url": "https://www.imusa.com.co/plancha-de-ropa-tefal-express-steam/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159826/23108798501-1.jpg?v=637866230499700000",
-    "skus": [
-      {
-        "sku_id": "529",
-        "sku_name": "Plancha de Ropa TEFAL Express Steam +",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159826/23108798501-1.jpg?v=637866230499700000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 299900.0,
-    "list_price": 299900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Licuadora IMUSA Powermix Glass 5 Velocidades Negra",
-    "reference": "5861032007",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "¡Resultados perfectos en tus preparaciones! Perfecta para triturar hielo y fruta. La licuadora vaso de vidrio 5 velocidades de Línea POWERMIX cuenta con una potencia de 550 watts, un vaso con una capacidad de 1.25 litros y 5 velocidades incluidas la función de pulso y auto limpieza, tiene cuchillas  ZLEKROM en acero inoxidable con refuerzo en cromo, lo que la hace potente para todo corte, cuenta con un motor de larga duración y sistema de seguridad guarda cable. ¡Llévala para Triturar todo lo que quieras!",
-    "url": "https://www.imusa.com.co/licuadora-imusa-powermix-glass-5-velocidades-negra/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174169/5861032007-IM-PMIX-Glass-5V-NG-VID-Benefit-Image-1.jpg?v=639284110720670000",
-    "skus": [
-      {
-        "sku_id": "625",
-        "sku_name": "Licuadora IMUSA Powermix Glass 5 Velocidades Negra",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174169/5861032007-IM-PMIX-Glass-5V-NG-VID-Benefit-Image-1.jpg?v=639284110720670000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 234900.0,
-    "list_price": 234900.0,
     "on_sale": false
   },
   {
@@ -8589,48 +8841,6 @@
     "on_sale": false
   },
   {
-    "name": "Caldero IMUSA Natural original 20 cm con tapa de vidrio",
-    "reference": "5861021339",
-    "brand": "IMUSA",
-    "category": "Ollas, Calderos y Peroles",
-    "description": "Caldero 20cm de diámetro que permite uniformidad de cocción y conservación del sabor de los alimentos. | Fabricado en Aluminio Fundido, excelente conductor de calor que agiliza los procesos de cocción| Paredes extragruesos que evitan deformaciones al pasar el tiempo| Es de gran calidad por lo que ofrece una larga vida.",
-    "url": "https://www.imusa.com.co/caldero-imusa-natural-original-20-cm-con-tapa-de-vidrio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159929/7702073804228-1.jpg?v=637866618960800000",
-    "skus": [
-      {
-        "sku_id": "61",
-        "sku_name": "Caldero IMUSA Natural original 20 cm con tapa de vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/159929/7702073804228-1.jpg?v=637866618960800000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 74899.0,
-    "list_price": 74899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Máquina de Espresso Manual con Molino KRUPS Precision, Espresso Perfecto, Interfaz Intuitiva, Aluminio",
-    "reference": "8010001454",
-    "brand": "KRUPS",
-    "category": "Espresseria",
-    "description": "ESPRESSO PERFECTO: Disfruta del sabor auténtico con una máquina manual con molino que resalta aromas y equilibrio únicos. |MOLIENDA DE ALTA PRECISIÓN: Molino con 30 ajustes según el tipo de grano, para café recién molido a tu gusto. |EXPERIENCIA ÚNICA: Diseño inteligente con acceso directo para controlar cada paso, de la molienda al espresso. |PERFECCIÓN EN CADA DETALLE: Ajustes de preinfusión y temperatura para extraer el mejor aroma y sabor. |REPARABILIDAD DE 15 AÑOS: Repuestos disponibles en 6200 centros de servicio a nivel mundial para una larga vida útil y menor impacto ambiental. |BOQUILLA DE VAPOR: Crea capuchinos y lattes con espuma fina y aireada gracias a la varilla de vapor, perfecta para arte latte. |RECETAS DE ACCESO DIRECTO: Accede fácilmente a recetas esenciales como espresso, lungo, americano y agua caliente. |CALENTAMIENTO RÁPIDO: Sistema Thermoblock de Krups que calienta el agua en menos de un minuto. |ACCESORIOS DE BARISTA: Herramientas indispensables para preparar espresso profesional en casa, con total comodidad.",
-    "url": "https://www.imusa.com.co/maquina-de-espresso-manual-con-molino-krups-precision-espresso-perfecto-interfaz-intuitiva-aluminio/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172832/KPS-XP801T-GO-BARISTA-H1.png?v=639159288775370000",
-    "skus": [
-      {
-        "sku_id": "1718",
-        "sku_name": "Máquina de Espresso Manual con Molino KRUPS Precision, Espresso Perfecto, Interfaz Intuitiva, Aluminio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172832/KPS-XP801T-GO-BARISTA-H1.png?v=639159288775370000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 2999899.0,
-    "list_price": 2999899.0,
-    "on_sale": false
-  },
-  {
     "name": "Batería de Cocina TEFAL Ultimate 12 Piezas Antiadherente",
     "reference": "2100122479",
     "brand": "TEFAL",
@@ -8647,9 +8857,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 599900.0,
+    "price": 999899.0,
     "list_price": 999899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería de Cocina IMUSA Hard Titanium 7 Piezas Antiadherente",
@@ -8778,27 +8988,6 @@
     "on_sale": false
   },
   {
-    "name": "Cafetera IMUSA Grand Café 1,8 Litros",
-    "reference": "1510002378",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "¡CAFETERA GRAND CAFÉ DE 1,8 LITROS!\n|La felicidad llega al hogar con la Cafetera IMUSA Grand Café, con una capacidad de 1,8 Litros  y su color negro con plateado es elegante y podrás tenerla con una vista inigualable, estética y con facilidad para servir tu café a la hora que quieras.\n|Es una opción perfecta para preparar tu delicioso café por medio de un tubo mexclador que te permitirá tener un sabor más equilibrado y tiene apagado automático, así que una vez el café esté listo para consumir, esta se apagará y no tendrás que hacerlo manualmente.\n|Además, podrás jugar con sus funciones, tal como la función SABOR, con ella podrás controlar la intensidad del café, de menos a mas fuerte, obteniendo una bebida exquisita y llevando a tu paladar el sabor deseado.\n|Tiene sistema antigoteo, incluye fultro y cuchara medidora.\n\n|Cuenta con garantía de 2 años bajo el respaldo y calidad de la marca IMUSA.",
-    "url": "https://www.imusa.com.co/cafetera-imusa-grand-cafe-1-8-litros/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165873/1510002378-1.jpg?v=638107158521630000",
-    "skus": [
-      {
-        "sku_id": "771",
-        "sku_name": "Cafetera IMUSA Grand Café 1,8 Litros",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165873/1510002378-1.jpg?v=638107158521630000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 364900.0,
-    "list_price": 364900.0,
-    "on_sale": false
-  },
-  {
     "name": "Caldero IMUSA 20cm Tapa Vidrio GUSTO",
     "reference": "5861030365",
     "brand": "IMUSA",
@@ -8841,6 +9030,27 @@
     "on_sale": false
   },
   {
+    "name": "Recipiente IMUSA Master Fresh hermético rectangular 0-55 L",
+    "reference": "3100518589",
+    "brand": "IMUSA",
+    "category": "Recipientes",
+    "description": "Capacidad de 0,55 Litros | Es 100% hermético así que ¡Transporta tus preparaciones con seguridad! | Conserva por mayor tiempo el sabor y la calidad de tus alimentos. | Master Fresh es el único recipiente donde el 100% de las muestras resistente hasta 30.000 aperturas",
+    "url": "https://www.imusa.com.co/recipiente-imusa-master-fresh-hermetico-rectangular-0-55-l/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160183/4168430003957-1.jpg?v=637866627699330000",
+    "skus": [
+      {
+        "sku_id": "326",
+        "sku_name": "Recipiente IMUSA Master Fresh hermético rectangular 0-55 L",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/160183/4168430003957-1.jpg?v=637866627699330000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 21899.0,
+    "list_price": 21899.0,
+    "on_sale": false
+  },
+  {
     "name": "Olla IMUSA Talent con tapa de vidrio 20 cm",
     "reference": "5861029276",
     "brand": "IMUSA",
@@ -8859,27 +9069,6 @@
     "country": "Colombia",
     "price": 89899.0,
     "list_price": 89899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Combo Cafetera KRUPS Coffee Crush Extra + Freidora de aire IMUSA Max 5L",
-    "reference": "C0078",
-    "brand": "KRUPS",
-    "category": "Espresseria",
-    "description": "PREPARACION EN 1 TOQUE: Prepara espresso o lungo al instante desde su pantalla táctil intuitiva. | CAFÉ EN GRANO Y MOLIDO: Disfruta café recién hecho con granos o café molido, según tu preferencia diaria. | DISEÑO COMPACTO (15 CM): Formato ultracompacto que ahorra espacio y encaja fácilmente en cualquier cocina. | MOLINILLO INTEGRADO AJUSTABLE: Ajusta 3 niveles de molienda para personalizar sabor y aroma en cada taza. | 15 BARES DE PRESION: Sistema de alta presión que logra café intenso, cremoso y con excelente extracción. | LIMPIEZA RAPIDA Y FACIL: Sistema práctico que facilita el mantenimiento y permite un uso diario sin complicaciones. | 10 programas automáticos para una cocina fácil y práctica. | Capacidad de 5 litros ideal para preparar recetas familiares. | Hecha en Colombia, calidad y diseño confiable. | Cocina saludable con aire caliente y menos aceite.",
-    "url": "https://www.imusa.com.co/combo-cafetera-krups-coffee-crush-extra-freidora-de-aire-imusa-max-5l/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174237/h1---1-.png?v=639300224813370000",
-    "skus": [
-      {
-        "sku_id": "1809",
-        "sku_name": "Combo Cafetera KRUPS Coffee Crush Extra + Freidora de aire IMUSA Max 5L",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174237/h1---1-.png?v=639300224813370000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 2229799.0,
-    "list_price": 2229799.0,
     "on_sale": false
   },
   {
@@ -8946,27 +9135,6 @@
     "on_sale": false
   },
   {
-    "name": "Máquina de Espresso IMUSA Súbito 4 Tz",
-    "reference": "8010001291",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Espresso ideal con su potente sistema de presión. |Variedad de bebidas gracias a su boquilla de vapor. |Capacidad ideal con su jarra hasta para 4 tazas de espresso. |Comodidad y facilidad en su uso por su selector manual.",
-    "url": "https://www.imusa.com.co/maquina-espresso-imusa-subito-4-tazas/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169742/8010001291-1.jpg?v=638755708840030000",
-    "skus": [
-      {
-        "sku_id": "1009",
-        "sku_name": "Máquina de Espresso IMUSA Súbito 4 Tz",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169742/8010001291-1.jpg?v=638755708840030000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 344900.0,
-    "list_price": 344900.0,
-    "on_sale": false
-  },
-  {
     "name": "Cafetera Italiana IMUSA ESPRESSO de 3 tazas Plateada",
     "reference": "5861033192",
     "brand": "IMUSA",
@@ -9027,27 +9195,6 @@
     "country": "Colombia",
     "price": 84900.0,
     "list_price": 84900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Cafetera IMUSA Café City XL",
-    "reference": "1510002118",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Capacidad de 1,8 Litros, ideal para preparar café para varias personas y compartir de un momento agradable| La Cafetera Café City XL cuenta con un filtro permanente, el cual se puede extraer y facilita su limpieza. | Cuenta con un botón que indica si la cafetera esta encendida o apagada| Este sistema permite retirar la jarra mientras el café se prepara evitando derrames.",
-    "url": "https://www.imusa.com.co/cafetera-imusa-cafe-city-xl/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169749/1510002118-1.jpg?v=638755709697370000",
-    "skus": [
-      {
-        "sku_id": "720",
-        "sku_name": "Cafetera IMUSA Café City XL",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169749/1510002118-1.jpg?v=638755709697370000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 239900.0,
-    "list_price": 239900.0,
     "on_sale": false
   },
   {
@@ -9237,27 +9384,6 @@
     "country": "Colombia",
     "price": 659900.0,
     "list_price": 659900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Horno Freidor IMUSA 19Litros Óptimo XL Negro",
-    "reference": "1510002336",
-    "brand": "IMUSA",
-    "category": "Horno-Tostador",
-    "description": "¡Horno Freidor IMUSA Óptimo XL!\n\n|El horno que más necesitas en tu hogar para preparar diversas recetas deliciosas y con gran capacidad, cuenta con diferentes modos de convección, tradicional, parrilla, horno, baño maría y descongelado, ¿para que más? Todo en un solo lugar, adicional, tiene su 2 modos de rostizado girador y podrás preparar tu pollo o carne al término deseado.\n|Su termostato ajustable hasta 240° y temporizador mecánico de hasta 120 minutos con apagado automático te permitirán preparar tus recetas y su con su tapa en vidrio podrás vigilar como va la cocción de tus alimentos, ¡es excepcional!\n|Incluye asador, bandeja para hornear y parrilla reversible, son piezas fáciles de desmontar y lavar cuidadosamente.\n\n|Tiene un diseño compacto, elegante y en el que podrás realizar recetas exquisitas para ti, tu familia y amigos. \n|¡No te quedes sin vivir la experiencia de preparar alimentos en el gran Horno Freidor de IMUSA Optimo XL.\n\n|Cuenta con garantía de 1 año bajo el respaldo y calidad IMUSA.",
-    "url": "https://www.imusa.com.co/horno-freidor-imusa-19-litros-optimo-xl-negro/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/166308/1510002336-1.jpg?v=638126063472270000",
-    "skus": [
-      {
-        "sku_id": "800",
-        "sku_name": "Horno Freidor IMUSA 19Litros Óptimo XL Negro",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/166308/1510002336-1.jpg?v=638126063472270000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 569900.0,
-    "list_price": 569900.0,
     "on_sale": false
   },
   {
@@ -9975,27 +10101,6 @@
     "on_sale": false
   },
   {
-    "name": "Separador de polvo Aspiradora X-FORCE 9.60",
-    "reference": "7235007010",
-    "brand": "TEFAL",
-    "category": "Repuestos y accesorios",
-    "description": "Compatible con aspiradora tefal X-FORCE 9.60 | Filtración eficiente del polvo: | Fácil mantenimiento | Mejora del rendimiento a largo plazo | Diseñado para uso frecuente y prolongado",
-    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-9-60/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000",
-    "skus": [
-      {
-        "sku_id": "1574",
-        "sku_name": "Separador de polvo Aspiradora X-FORCE 9.60",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 16850.0,
-    "list_price": 16850.0,
-    "on_sale": false
-  },
-  {
     "name": "Conducto con Racor espressería KRUPS Intuition",
     "reference": "8030001721",
     "brand": "KRUPS",
@@ -10350,27 +10455,6 @@
     "country": "Colombia",
     "price": 18949.0,
     "list_price": 18949.0,
-    "on_sale": false
-  },
-  {
-    "name": "Freidora de aire IMUSA Dual 8,3L doble canasta",
-    "reference": "1510002771",
-    "brand": "IMUSA",
-    "category": "Freidoras de aire",
-    "description": "Doble canasta para cocinar diferentes alimentos al mismo tiempo.|Ajusta temperaturas y tiempos para una comida completa.|Tecnología de aire caliente para platos más saludables.|Gran capacidad de 8,3 litros, ideal para familias y reuniones.|Versatilidad en la cocina: asa, hornea, gratina, y más, todo en un solo dispositivo. |Fácil limpieza con partes aptas para lavavajillas",
-    "url": "https://www.imusa.com.co/freidora-aire-imusa-dual-8-3-l-doble-canasta/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169853/1510002771-1.jpg?v=638780416423070000",
-    "skus": [
-      {
-        "sku_id": "1457",
-        "sku_name": "Freidora de aire IMUSA Dual 8,3L doble canasta",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169853/1510002771-1.jpg?v=638780416423070000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 899899.0,
-    "list_price": 899899.0,
     "on_sale": false
   },
   {
@@ -10857,6 +10941,27 @@
     "on_sale": false
   },
   {
+    "name": "Horno Freidor IMUSA 19Litros Óptimo XL Negro",
+    "reference": "1510002336",
+    "brand": "IMUSA",
+    "category": "Horno-Tostador",
+    "description": "¡Horno Freidor IMUSA Óptimo XL!\n\n|El horno que más necesitas en tu hogar para preparar diversas recetas deliciosas y con gran capacidad, cuenta con diferentes modos de convección, tradicional, parrilla, horno, baño maría y descongelado, ¿para que más? Todo en un solo lugar, adicional, tiene su 2 modos de rostizado girador y podrás preparar tu pollo o carne al término deseado.\n|Su termostato ajustable hasta 240° y temporizador mecánico de hasta 120 minutos con apagado automático te permitirán preparar tus recetas y su con su tapa en vidrio podrás vigilar como va la cocción de tus alimentos, ¡es excepcional!\n|Incluye asador, bandeja para hornear y parrilla reversible, son piezas fáciles de desmontar y lavar cuidadosamente.\n\n|Tiene un diseño compacto, elegante y en el que podrás realizar recetas exquisitas para ti, tu familia y amigos. \n|¡No te quedes sin vivir la experiencia de preparar alimentos en el gran Horno Freidor de IMUSA Optimo XL.\n\n|Cuenta con garantía de 1 año bajo el respaldo y calidad IMUSA.",
+    "url": "https://www.imusa.com.co/horno-freidor-imusa-19-litros-optimo-xl-negro/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/166308/1510002336-1.jpg?v=638126063472270000",
+    "skus": [
+      {
+        "sku_id": "800",
+        "sku_name": "Horno Freidor IMUSA 19Litros Óptimo XL Negro",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/166308/1510002336-1.jpg?v=638126063472270000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 569900.0,
+    "list_price": 569900.0,
+    "on_sale": false
+  },
+  {
     "name": "Pelapapas TEFAL Colorfood Negro",
     "reference": "2100128563",
     "brand": "TEFAL",
@@ -11298,48 +11403,6 @@
     "on_sale": false
   },
   {
-    "name": "Ventilador SAMURAI Turbo Power Pared Negro",
-    "reference": "5861032310",
-    "brand": "SAMURAI",
-    "category": "Ventiladores de pared",
-    "description": "Ventilador con mayor desempeño y potente con exclusiva tecnología turbo power que proporciona más flujo de aire para mayor frescura en todo momento| 3 velocidades para regular la potencia del aire| Su combinación de de motor, hélice y mallas lo hace mas efectivo| Cuenta con un seguro sistema de inclinación vertical fácil de usar y un sistema de oscilación horizontal automática.",
-    "url": "https://www.imusa.com.co/ventilador-samurai-turbo-power-pared-negro/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163634/5861032310_1.jpg?v=637909859361230000",
-    "skus": [
-      {
-        "sku_id": "632",
-        "sku_name": "Ventilador SAMURAI Turbo Power Pared Negro",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163634/5861032310_1.jpg?v=637909859361230000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 232899.0,
-    "list_price": 232899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Molino de Café IMUSA Coffee Grinder",
-    "reference": "5861032166",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Molino de Café eléctrico con capacidad para moler 85 gramos de Café, con esta cantidad podrás preparar hasta ¡12 Tazas!| Potencia de 200 Watts, garantizando un optimo rendimineto y resultados perfectos.| Práctico, versatil e ideal para tu rutina diaria",
-    "url": "https://www.imusa.com.co/molino-de-cafe-imusa-coffee-grinder/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165694/5861032166-1.jpg?v=638091502927230000",
-    "skus": [
-      {
-        "sku_id": "620",
-        "sku_name": "Molino de Café IMUSA Coffee Grinder",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165694/5861032166-1.jpg?v=638091502927230000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 154899.0,
-    "list_price": 154899.0,
-    "on_sale": false
-  },
-  {
     "name": "Sartén Imusa 30cm Antiadherente Tapa Vidrio Talent Pro",
     "reference": "5861031617",
     "brand": "IMUSA",
@@ -11676,27 +11739,6 @@
     "on_sale": false
   },
   {
-    "name": "Jarra para Cafetera IMUSA Timer 1,25 L",
-    "reference": "1600004962",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Jarra Vidrio para Cafetera IMUSA Subito Timer| Capacidad de 1,25 Litros| Sistema de apertura y fácil demonte para limpieza| Acabados en aceroinoxidable.",
-    "url": "https://www.imusa.com.co/jarra-para-cafetera-imusa-timer-1-25-l/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161682/1600004962-1.jpg?v=637889250019300000",
-    "skus": [
-      {
-        "sku_id": "414",
-        "sku_name": "Jarra para Cafetera IMUSA Timer 1,25 L",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/161682/1600004962-1.jpg?v=637889250019300000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 60349.0,
-    "list_price": 60349.0,
-    "on_sale": false
-  },
-  {
     "name": "Jarra para Cafetera IMUSA INOX de 750mL",
     "reference": "9100036277",
     "brand": "IMUSA",
@@ -11883,27 +11925,6 @@
     "country": "Colombia",
     "price": 401899.0,
     "list_price": 401899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Ventilador SAMURAI Tropical Plus Negro",
-    "reference": "5861031361",
-    "brand": "SAMURAI",
-    "category": "Ventiladores de piso",
-    "description": "¡Ventilador con fuerte flujo de aire! Con 3 velocidades con mayor flujo de aire y bajo nivel de ruido.| Potencia de 70 Watts| Su rejilla frontal es removible para lavar fácilmente y permite el contacto con la hélice.",
-    "url": "https://www.imusa.com.co/ventilador-samurai-tropical-plus-negro/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165081/5861031361-1.jpg?v=637975924953100000",
-    "skus": [
-      {
-        "sku_id": "371",
-        "sku_name": "Ventilador SAMURAI Tropical Plus Negro",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165081/5861031361-1.jpg?v=637975924953100000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 326500.0,
-    "list_price": 326500.0,
     "on_sale": false
   },
   {
