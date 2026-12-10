@@ -273,48 +273,6 @@
     "on_sale": true
   },
   {
-    "name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
-    "reference": "C0060",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Motor Potente: 1100W para triturar ingredientes duros con toda la potencia. |Capacidad Generosa: Vaso de 2L, ideal para familias colombianas. |Vaso Duradero: En vidrio resistente, perfecto para uso diario. |Cuchillas PODEROSAS: 6 Cuchillas con tecnología POWELIX y recubrimiento en titania para mayor durabilidad. |Fácil de Usar: 3 programas (Licuado, Auto-limpieza, Hielo). |Diseño elegante y moderno:  Cuerpo en acero inoxidable totalmente resistente. |Confianza IMUSA: 2 años de garantía y 15 años de reparabilidad. |Antiadherente Triforce. |Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar. |Antiadherente seguro y de calidad. |Hecho sin PFOA, plomo ni cadmio. |Base difusora especial para distribuir de manera uniforme el calor. |Antiadherente exterior para mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/combo-licuadora-imusa-ultraforce-2x-1100w-con-vaso-de-vidrio-y-picatodo--juego-de-3-sartenes-antiadherentes/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000",
-    "skus": [
-      {
-        "sku_id": "1700",
-        "sku_name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 349900.0,
-    "list_price": 657800.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
-    "reference": "5861027846",
-    "brand": "IMUSA",
-    "category": "Ollas a presión",
-    "description": "Capacidad de 6 litros, ideal para preparar tus recetas para toda la familia.| Cuenta con 2 sistemas de seguridad para cocinar de manera segura.| Válvula controladora de presión de 76KPa, libera de forma constante la presión dentro de la olla. | Válvula seguridad de una posicion.",
-    "url": "https://www.imusa.com.co/olla-a-presion-imusa-maxi-6-litros-cierre-interno/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000",
-    "skus": [
-      {
-        "sku_id": "1675",
-        "sku_name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 104899.0,
-    "list_price": 104899.0,
-    "on_sale": false
-  },
-  {
     "name": "Ventilador SAMURAI ULTRA SILENCE FORCE 5 Velocidades, 2 En 1: Pedestal o Pared, Negro",
     "reference": "5861036309",
     "brand": "SAMURAI",
@@ -567,6 +525,27 @@
     "on_sale": true
   },
   {
+    "name": "Ventilador de Torre Eole Silence Force + Azul, 12 Velocidades y Difusor de Aromas",
+    "reference": "1830009937",
+    "brand": "SAMURAI",
+    "category": "Ventiladores de torre",
+    "description": "Ahorra hasta 65% de energía con el motor Effitech y reduce el gasto en tu recibo de luz | Hasta 4X más silencioso para dormir y trabajar sin ruido que interrumpa tu tranquilidad | Refresca rápido toda la habitación con un flujo de aire súper potente de 12 m/s | Perfuma tu ambiente con el difusor de aromas y disfruta de frescura con tu fragancia favorita | Elige tu frescura con 12 velocidades y 5 modos: silencio, nocturno, brisa natural, personalizado y auto | El modo auto ajusta la velocidad según la temperatura del ambiente para tu confort ideal | Adapta la distribución del aire con oscilación personalizable de 60°- 90° | Programa el apagado automático con el temporizador de hasta 12 horas y descansa tranquilo",
+    "url": "https://www.imusa.com.co/ventilador-de-torre-eole-silence-force-azul-12-velocidades-y-difusor-de-aromas/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173967/1830009937_1.jpg?v=639264656434770000",
+    "skus": [
+      {
+        "sku_id": "1790",
+        "sku_name": "Ventilador de Torre Eole Silence Force + Azul, 12 Velocidades y Difusor de Aromas",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173967/1830009937_1.jpg?v=639264656434770000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 569900.0,
+    "list_price": 619899.0,
+    "on_sale": true
+  },
+  {
     "name": "Set X3 Sartenes 20-26-30 cm Preserve Cerámica TEFAL",
     "reference": "2100139163",
     "brand": "TEFAL",
@@ -735,27 +714,6 @@
     "on_sale": true
   },
   {
-    "name": "Set de sartenes IMUSA Cambiatón 2026  24 y 26cm Antiadherentes con tapa de vidrio",
-    "reference": "C0057",
-    "brand": "IMUSA",
-    "category": "Sartenes",
-    "description": "Antiadherente Gold 5X, resiste hasta 25.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Antiadherente interior y exterior para una mayor facilidad al lavar.|Antiadherente confiable. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme del calor y resultados perfectos. |Campaña amigable con el medio ambiente gracias a la recolección y disposición final de sartenes viejos.",
-    "url": "https://www.imusa.com.co/set-de-sartenes-imusa-cambiaton-2026-24-y-26cm-antiadherentes-con-tapa-de-vidrio-/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172294/portada.png?v=639102421525770000",
-    "skus": [
-      {
-        "sku_id": "1692",
-        "sku_name": "Set de sartenes IMUSA Cambiatón 2026  24 y 26cm Antiadherentes con tapa de vidrio",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172294/portada.png?v=639102421525770000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 212800.0,
-    "list_price": 212800.0,
-    "on_sale": false
-  },
-  {
     "name": "Olla a presión Turbo Cook 6L IMUSA",
     "reference": "7114000711",
     "brand": "IMUSA",
@@ -777,6 +735,27 @@
     "on_sale": true
   },
   {
+    "name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
+    "reference": "5861027846",
+    "brand": "IMUSA",
+    "category": "Ollas a presión",
+    "description": "Capacidad de 6 litros, ideal para preparar tus recetas para toda la familia.| Cuenta con 2 sistemas de seguridad para cocinar de manera segura.| Válvula controladora de presión de 76KPa, libera de forma constante la presión dentro de la olla. | Válvula seguridad de una posicion.",
+    "url": "https://www.imusa.com.co/olla-a-presion-imusa-maxi-6-litros-cierre-interno/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000",
+    "skus": [
+      {
+        "sku_id": "1675",
+        "sku_name": "Olla a Presión IMUSA Maxi 6 Litros Cierre Interno",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172081/Mesa de trabajo 5.jpg?v=639088656275830000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 104899.0,
+    "list_price": 104899.0,
+    "on_sale": false
+  },
+  {
     "name": "Aspiradora Trapeadora T-fal X-Clean 4, Inalámbrica, Función 2 en 1 para suelos duros",
     "reference": "2211401398",
     "brand": "TEFAL",
@@ -795,27 +774,6 @@
     "country": "Colombia",
     "price": 1699900.0,
     "list_price": 1999899.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a Presión IMUSA SecuryPlus 7 Litros Cierre Interno",
-    "reference": "5861027841",
-    "brand": "IMUSA",
-    "category": "Ollas a presión",
-    "description": "Capacidad de 7 litros, ideal para preparar tus recetas para toda la familia. │Cuenta con 3 sistemas de seguridad para cocinar de manera segura. │Válvula controladora de presión, libera de forma constante la presión dentro de la olla. │Válvula de dos posiciones, indica que el proceso de cocción ha finalizado y es seguro abrir la olla. │Sistema SecuryPlus, libera el exceso de presión de la olla",
-    "url": "https://www.imusa.com.co/olla-presion-imusa-securyplus-7-litros-cierre-interno/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174545/586102784-1.jpg?v=639320130126470000",
-    "skus": [
-      {
-        "sku_id": "1486",
-        "sku_name": "Olla a Presión IMUSA SecuryPlus 7 Litros Cierre Interno",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174545/586102784-1.jpg?v=639320130126470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 119925.0,
-    "list_price": 159900.0,
     "on_sale": true
   },
   {
@@ -1048,27 +1006,6 @@
     "price": 15349.0,
     "list_price": 15349.0,
     "on_sale": false
-  },
-  {
-    "name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
-    "reference": "2100123264",
-    "brand": "TEFAL",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Tecnología Techno Release ™ en el interior de los cuerpos para facilitar la liberación de los alimentos y una limpieza más fácil. |Disco de Inducción con difusión completa que ayuda a una distribución homogénea del calor. |Apto para todo tipo de estufas, incluyendo estufas de inducción. |Mangos en acero inoxidable envueltos en silicona para mayor seguridad y comodidad. |Apto para lavavajillas.<br/>",
-    "url": "https://www.imusa.com.co/bateria-cocina-12piezas-tefal-expert-pro-acero-inoxidable/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000",
-    "skus": [
-      {
-        "sku_id": "840",
-        "sku_name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 849900.0,
-    "list_price": 1249900.0,
-    "on_sale": true
   },
   {
     "name": "Freidora de Aire IMUSA Airfryer Esencial 3,2 Litros gris",
@@ -1470,27 +1407,6 @@
     "on_sale": true
   },
   {
-    "name": "Ventilador de Torre Eole Silence Force + Azul, 12 Velocidades y Difusor de Aromas",
-    "reference": "1830009937",
-    "brand": "SAMURAI",
-    "category": "Ventiladores de torre",
-    "description": "Ahorra hasta 65% de energía con el motor Effitech y reduce el gasto en tu recibo de luz | Hasta 4X más silencioso para dormir y trabajar sin ruido que interrumpa tu tranquilidad | Refresca rápido toda la habitación con un flujo de aire súper potente de 12 m/s | Perfuma tu ambiente con el difusor de aromas y disfruta de frescura con tu fragancia favorita | Elige tu frescura con 12 velocidades y 5 modos: silencio, nocturno, brisa natural, personalizado y auto | El modo auto ajusta la velocidad según la temperatura del ambiente para tu confort ideal | Adapta la distribución del aire con oscilación personalizable de 60°- 90° | Programa el apagado automático con el temporizador de hasta 12 horas y descansa tranquilo",
-    "url": "https://www.imusa.com.co/ventilador-de-torre-eole-silence-force-azul-12-velocidades-y-difusor-de-aromas/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173967/1830009937_1.jpg?v=639264656434770000",
-    "skus": [
-      {
-        "sku_id": "1790",
-        "sku_name": "Ventilador de Torre Eole Silence Force + Azul, 12 Velocidades y Difusor de Aromas",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173967/1830009937_1.jpg?v=639264656434770000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 569900.0,
-    "list_price": 619899.0,
-    "on_sale": true
-  },
-  {
     "name": "Set de Cuchillos EverSharp 5 Piezas y Bloque Afilador",
     "reference": "2100139800",
     "brand": "TEFAL",
@@ -1617,27 +1533,6 @@
     "on_sale": true
   },
   {
-    "name": "Aspiradora Vertical Inalámbrica T-FAL X-PERT 8.80, Limpieza Potente, 250W",
-    "reference": "7211005478",
-    "brand": "TEFAL",
-    "category": "Aspiradoras",
-    "description": "ASPIRACIÓN POTENTE: Aspiradora vertical con potencia de succión de alta eficiencia de hasta 250 Watts*, luz LED en el cabezal y cepillo multipropósito.| CONTROL FÁCIL: Ajusta la potencia según tus necesidades, ve la batería restante y recibe alertas para limpiar el filtro.| SESIONES MUY LARGAS: Disfruta hasta 45 minutos de autonomía** con una sola carga para limpiar todo tu espacio sin interrupciones.| LIMPIEZA SIN ESFUERZO: Aspiradora vertical inalámbrica excepcionalmente liviana—solo 1,3 kg en modo de mano.| ALTA FILTRACIÓN: Libera aire limpio con un sistema avanzado ubicado detrás del motor que atrapa el 99,9% del polvo y las partículas.| PARA DUEÑOS DE MASCOTAS: Solución 4 en 1 para pisos, zonas difíciles, superficies y textiles, con cepillo turbo para pelo de mascotas.| MANTENIMIENTO SIN ESFUERZO: Depósito lavable para un vaciado higiénico y sin polvo, alertas de limpieza del filtro y código QR para tutoriales en línea.",
-    "url": "https://www.imusa.com.co/aspiradora-vertical-inalambrica-t-fal-x-pert-8-80-limpieza-potente-100-aw/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174534/7211005478-1.jpg?v=639320129735530000",
-    "skus": [
-      {
-        "sku_id": "1720",
-        "sku_name": "Aspiradora Vertical Inalámbrica T-FAL X-PERT 8.80, Limpieza Potente, 250W",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174534/7211005478-1.jpg?v=639320129735530000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 799900.0,
-    "list_price": 899900.0,
-    "on_sale": true
-  },
-  {
     "name": "Set x3 Cuchillos Perfect Resist",
     "reference": "2100138394",
     "brand": "IMUSA",
@@ -1699,6 +1594,27 @@
     "price": 419900.0,
     "list_price": 519900.0,
     "on_sale": true
+  },
+  {
+    "name": "Set de sartenes IMUSA Cambiatón 2026  24 y 26cm Antiadherentes con tapa de vidrio",
+    "reference": "C0057",
+    "brand": "IMUSA",
+    "category": "Sartenes",
+    "description": "Antiadherente Gold 5X, resiste hasta 25.000 pasadas de esponja. |Tecnología termo señal que oscurece su color para indicar el momento adecuado para empezar a cocinar. |Antiadherente interior y exterior para una mayor facilidad al lavar.|Antiadherente confiable. |Mangos, asas y pomos robustos y durables. |Base difusora para una distribución uniforme del calor y resultados perfectos. |Campaña amigable con el medio ambiente gracias a la recolección y disposición final de sartenes viejos.",
+    "url": "https://www.imusa.com.co/set-de-sartenes-imusa-cambiaton-2026-24-y-26cm-antiadherentes-con-tapa-de-vidrio-/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172294/portada.png?v=639102421525770000",
+    "skus": [
+      {
+        "sku_id": "1692",
+        "sku_name": "Set de sartenes IMUSA Cambiatón 2026  24 y 26cm Antiadherentes con tapa de vidrio",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172294/portada.png?v=639102421525770000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 212800.0,
+    "list_price": 212800.0,
+    "on_sale": false
   },
   {
     "name": "Sartén IMUSA Cambiatón 2026 26cm Antiadherente y Tapa de Vidrio",
@@ -2079,27 +1995,6 @@
     "on_sale": false
   },
   {
-    "name": "Plancha T-FAL Steam Essential Iron Rosada",
-    "reference": "1830008976",
-    "brand": "TEFAL",
-    "category": "Planchas de ropa",
-    "description": "Suela Duraglide.  |Potente golpe de vapor de 100g/min.  |Rociador de agua y tanque de agua de 180 ml.  |Vapor vertical.  |Cable de 1.8 m\n6. Resultados rápidos.  |Nuevo diseño y empaque.  |Garantía de 2 años",
-    "url": "https://www.imusa.com.co/plancha-tfal-steam-essential-iron-rosada/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168466/1830008976-1.jpg?v=638428373586730000",
-    "skus": [
-      {
-        "sku_id": "939",
-        "sku_name": "Plancha T-FAL Steam Essential Iron Rosada",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168466/1830008976-1.jpg?v=638428373586730000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 49900.0,
-    "list_price": 102900.0,
-    "on_sale": true
-  },
-  {
     "name": "Cafetera espresso Evidence One KRUPS Full Automática gris",
     "reference": "8010000906",
     "brand": "KRUPS",
@@ -2205,6 +2100,27 @@
     "on_sale": false
   },
   {
+    "name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
+    "reference": "2100123264",
+    "brand": "TEFAL",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Tecnología Techno Release ™ en el interior de los cuerpos para facilitar la liberación de los alimentos y una limpieza más fácil. |Disco de Inducción con difusión completa que ayuda a una distribución homogénea del calor. |Apto para todo tipo de estufas, incluyendo estufas de inducción. |Mangos en acero inoxidable envueltos en silicona para mayor seguridad y comodidad. |Apto para lavavajillas.<br/>",
+    "url": "https://www.imusa.com.co/bateria-cocina-12piezas-tefal-expert-pro-acero-inoxidable/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000",
+    "skus": [
+      {
+        "sku_id": "840",
+        "sku_name": "Batería de cocina 12Piezas Tefal Expert Pro Acero Inoxidable",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173065/T-FAL-EXPERT-PRO-12PC-SET-SS-2021.jpg?v=639177590304270000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 849900.0,
+    "list_price": 1249900.0,
+    "on_sale": true
+  },
+  {
     "name": "Sarten IMUSA Gusto 24cm Cuadrado",
     "reference": "5861032571",
     "brand": "IMUSA",
@@ -2247,27 +2163,6 @@
     "on_sale": true
   },
   {
-    "name": "Sartén Skillet IMUSA 16cm Delicia Antiadherente",
-    "reference": "5861032573",
-    "brand": "IMUSA",
-    "category": "Sartenes",
-    "description": "¡LA VERSATILIDAD DE APODERA DE TU COCINA!\n|Con el Skillet IMUSA de la línea Delicia y con un diámetro de 16cm podrás preparar tus recetas preferidas, tanto en el horno como en la estufa. Son productos robustos y duraderos pero con un peso ideal para poder cocinar comodamente, elaborados en Aluminio Fundido lo cual hace que sean productos de mayor calidad y muy duraderos. \n|El espesor de sus paredes es de 3mm y te permitirá un calentamiento homogéneo al momento de preparar tus deliciosas recetas, una perfecta cocción y retención de calor.\n|Gracias a su antiadherente podrás cocinar con menos grasas permitiendo cocinar de forma mas saludable y tambien ayuda a facilitar el lavado de los productos. \n|Son ideales, además, para llevarlos al centro de la mesa y tener un momento agradable con tu familia, amigos y conocidos.\n|¡Date la oportunidad de tener la línea DELICIA en tu cocina!",
-    "url": "https://www.imusa.com.co/sarten-skillet-imusa-16cm-delicia-antiadherente/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165795/5861032573-1.jpg?v=638103609145100000",
-    "skus": [
-      {
-        "sku_id": "763",
-        "sku_name": "Sartén Skillet IMUSA 16cm Delicia Antiadherente",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165795/5861032573-1.jpg?v=638103609145100000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 68000.0,
-    "list_price": 89899.0,
-    "on_sale": true
-  },
-  {
     "name": "Repuesto Cuchillas para Licuadoradoras IMUSA Infinyforce XL/ Ultraforce",
     "reference": "5861032677",
     "brand": "IMUSA",
@@ -2307,27 +2202,6 @@
     "country": "Colombia",
     "price": 34900.0,
     "list_price": 34900.0,
-    "on_sale": false
-  },
-  {
-    "name": "Caldero IMUSA 14cm Antiadherente Delicia",
-    "reference": "5861030751",
-    "brand": "IMUSA",
-    "category": "Ollas, Calderos y Peroles",
-    "description": "Caldero 14cm de diámetro versatil, duradero y robusto.| Productos en Aluminio Fundido lo que hace que sean productos de mayor calidad y muy duraderos| Espesor de 3mm, sus paredes son robustas.| Base difusora para perfecta distribución y retención de calor, obtendrás deliciosos resultados.| Aptos para ser usados en el horno y estufa.",
-    "url": "https://www.imusa.com.co/caldero-imusa-14cm-antiadherente-delicia/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163909/5861030751-1.jpg?v=637920256805800000",
-    "skus": [
-      {
-        "sku_id": "665",
-        "sku_name": "Caldero IMUSA 14cm Antiadherente Delicia",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163909/5861030751-1.jpg?v=637920256805800000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 79900.0,
-    "list_price": 79900.0,
     "on_sale": false
   },
   {
@@ -2751,24 +2625,24 @@
     "on_sale": true
   },
   {
-    "name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
-    "reference": "C0067",
+    "name": "Aspiradora Vertical Inalámbrica T-FAL X-PERT 8.80, Limpieza Potente, 250W",
+    "reference": "7211005478",
     "brand": "TEFAL",
     "category": "Aspiradoras",
-    "description": "LIMPIEZA 2 EN 1: Aspira y trapea al mismo tiempo, ideal para pisos duros como baldosa, mármol o madera.| DETECCIÓN INTELIGENTE DE SUCIEDAD: LED rojo para sucio, azul para limpio y ajuste automático de potencia según necesidad.| GRAN AUTONOMÍA: Hasta 50 minutos de uso sin cables para limpiar hasta 350 m² con una sola carga*. Ideal para todos los hogares.| LIMPIEZA SIN ESFUERZO: Rodillos autopropulsados y diseño ergonómico que reduce el esfuerzo físico hasta en un 25%.| REPARABILIDAD POR 15 AÑOS: Repara tu equipo en nuestros centros autorizados y prolonga su vida útil.| SISTEMA DE AUTOLIMPIEZA: Presiona un botón para lavar y secar el rodillo sin usar las manos. Además, el sistema separa el agua limpia y sucia para mejores resultados.| LIMPIEZA DE ESQUINAS: Cepillo lateral que limpia bordes y rincones difíciles de alcanzar con gran precisión.| COMPATIBLE CON DETERGENTES: Potencia tu limpieza usando detergentes comunes aprobados. Ideal para eliminar suciedad difícil.| Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado.| Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar.| Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento.| Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
-    "url": "https://www.imusa.com.co/combo-aspiradora-trapeadora-t-fal-x-clean-4-inalambrica-2-en-1-kit-accesorios/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000",
+    "description": "ASPIRACIÓN POTENTE: Aspiradora vertical con potencia de succión de alta eficiencia de hasta 250 Watts*, luz LED en el cabezal y cepillo multipropósito.| CONTROL FÁCIL: Ajusta la potencia según tus necesidades, ve la batería restante y recibe alertas para limpiar el filtro.| SESIONES MUY LARGAS: Disfruta hasta 45 minutos de autonomía** con una sola carga para limpiar todo tu espacio sin interrupciones.| LIMPIEZA SIN ESFUERZO: Aspiradora vertical inalámbrica excepcionalmente liviana—solo 1,3 kg en modo de mano.| ALTA FILTRACIÓN: Libera aire limpio con un sistema avanzado ubicado detrás del motor que atrapa el 99,9% del polvo y las partículas.| PARA DUEÑOS DE MASCOTAS: Solución 4 en 1 para pisos, zonas difíciles, superficies y textiles, con cepillo turbo para pelo de mascotas.| MANTENIMIENTO SIN ESFUERZO: Depósito lavable para un vaciado higiénico y sin polvo, alertas de limpieza del filtro y código QR para tutoriales en línea.",
+    "url": "https://www.imusa.com.co/aspiradora-vertical-inalambrica-t-fal-x-pert-8-80-limpieza-potente-100-aw/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174534/7211005478-1.jpg?v=639320129735530000",
     "skus": [
       {
-        "sku_id": "1741",
-        "sku_name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000"
+        "sku_id": "1720",
+        "sku_name": "Aspiradora Vertical Inalámbrica T-FAL X-PERT 8.80, Limpieza Potente, 250W",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174534/7211005478-1.jpg?v=639320129735530000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 1599900.0,
-    "list_price": 2149799.0,
+    "price": 799900.0,
+    "list_price": 899900.0,
     "on_sale": true
   },
   {
@@ -2812,27 +2686,6 @@
     "price": 399900.0,
     "list_price": 499899.0,
     "on_sale": true
-  },
-  {
-    "name": "KIT ACCESORIOS X-CLEAN 4",
-    "reference": "2211401355",
-    "brand": "TEFAL",
-    "category": "Accesorios para aspiradoras",
-    "description": "Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado. |Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar. |Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento. |Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
-    "url": "https://www.imusa.com.co/kit-accesorios-x-clean-4/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172029/Mesa de trabajo 3.jpg?v=639060000635370000",
-    "skus": [
-      {
-        "sku_id": "1669",
-        "sku_name": "KIT ACCESORIOS X-CLEAN 4",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172029/Mesa de trabajo 3.jpg?v=639060000635370000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 149999.0,
-    "list_price": 149999.0,
-    "on_sale": false
   },
   {
     "name": "Bateria 7pz IMUSA Titanium Max Antiadherente Inducción",
@@ -3045,6 +2898,27 @@
     "on_sale": false
   },
   {
+    "name": "Cepillo ancho Aspiradoras X-FORCE",
+    "reference": "7222070423",
+    "brand": "TEFAL",
+    "category": "Repuestos y accesorios",
+    "description": "Esta accesorio puede utilizarse para aspirar todo tipo de residuos, restos y polvo. Con una forma plana y amplia, ideal para cubrir superficies grandes en una sola pasada. Incluye tiras de tela tipo terciopelo (color rojo) diseñadas para atrapar eficazmente pelos de mascotas, polvo fino y pelusa de sofás, camas, cortinas, alfombras. Pieza compatible compatible con aspiradoras Tefal X-FORCE 7.60 y 9.60<ul><li>Pieza compatible con aspiradoras Tefal X-FORCE 7.60 y 9.60 </li><li>Se adapta a la mayoría de superficies</li><li>Montaje sencillo</li><li>Muy eficaz para eliminar pelos de mascotas y suciedad incrustada</li><li>Ideal para limpiar superficies textiles como tapicería, cojines, cortinas o colchones</li></ul>",
+    "url": "https://www.imusa.com.co/cepillo-ancho-aspiradoras-x-force/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170931/7222070423-1-Photoroom.jpg?v=638863691760470000",
+    "skus": [
+      {
+        "sku_id": "1493",
+        "sku_name": "Cepillo ancho Aspiradoras X-FORCE",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170931/7222070423-1-Photoroom.jpg?v=638863691760470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 9549.0,
+    "list_price": 9549.0,
+    "on_sale": false
+  },
+  {
     "name": "Tubo Succión estrecho Aspiradora X-FORCE",
     "reference": "7222070422",
     "brand": "TEFAL",
@@ -3189,6 +3063,27 @@
     "country": "Colombia",
     "price": 149900.0,
     "list_price": 180000.0,
+    "on_sale": true
+  },
+  {
+    "name": "Hervidor IMUSA Súbito 1.7L Inox",
+    "reference": "7211419242",
+    "brand": "IMUSA",
+    "category": "Cafeteras",
+    "description": "Gran capacidad de 1,7L. |Indicador de nivel de agua para supervisar el proceso. |Duradero y con acabado en acero inoxidable. |Base multidireccional 360°",
+    "url": "https://www.imusa.com.co/hervidor-imusa-subito-1-7-litros-inox/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169328/7211419242-1.jpg?v=638635625013900000",
+    "skus": [
+      {
+        "sku_id": "1010",
+        "sku_name": "Hervidor IMUSA Súbito 1.7L Inox",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169328/7211419242-1.jpg?v=638635625013900000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 159900.0,
+    "list_price": 179899.0,
     "on_sale": true
   },
   {
@@ -3360,24 +3255,24 @@
     "on_sale": true
   },
   {
-    "name": "Licuadora IMUSA Ultraforce 2X, con control de perilla, 3 programas, motor de 1100W, Vaso de Vidrio 2L, Negra, con Picatodo",
-    "reference": "7211419261",
-    "brand": "IMUSA",
-    "category": "Licuadoras",
-    "description": "Gran capacidad 2L. |Vaso de vidrio resistente. |Práctica para el uso diario. |6 Cuchillas con tecnología POWELIX LIFE y recubrimiento de titanio. |3 programas automáticos: Licuado, auto-limpieza y hielo. |Segura. |Motor de alto desempeño de 1100W. |Cuerpo en acero inoxidable. |Garantía 2 años y respaldo marca IMUSA. |15 años de reparabilidad. |1 Accesorio en tritan de alta calidad: Picatodo.",
-    "url": "https://www.imusa.com.co/licuadora-profesional-imusa-ultraforce-2x-negra-picatodo-p/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000",
+    "name": "Plancha T-FAL Steam Essential Iron Rosada",
+    "reference": "1830008976",
+    "brand": "TEFAL",
+    "category": "Planchas de ropa",
+    "description": "Suela Duraglide.  |Potente golpe de vapor de 100g/min.  |Rociador de agua y tanque de agua de 180 ml.  |Vapor vertical.  |Cable de 1.8 m\n6. Resultados rápidos.  |Nuevo diseño y empaque.  |Garantía de 2 años",
+    "url": "https://www.imusa.com.co/plancha-tfal-steam-essential-iron-rosada/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168466/1830008976-1.jpg?v=638428373586730000",
     "skus": [
       {
-        "sku_id": "958",
-        "sku_name": "Licuadora Profesional IMUSA Ultraforce 2X Negra + Picatodo",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000"
+        "sku_id": "939",
+        "sku_name": "Plancha T-FAL Steam Essential Iron Rosada",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168466/1830008976-1.jpg?v=638428373586730000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 389900.0,
-    "list_price": 569900.0,
+    "price": 49900.0,
+    "list_price": 102900.0,
     "on_sale": true
   },
   {
@@ -3591,6 +3486,27 @@
     "on_sale": true
   },
   {
+    "name": "Sartén Skillet IMUSA 16cm Delicia Antiadherente",
+    "reference": "5861032573",
+    "brand": "IMUSA",
+    "category": "Sartenes",
+    "description": "¡LA VERSATILIDAD DE APODERA DE TU COCINA!\n|Con el Skillet IMUSA de la línea Delicia y con un diámetro de 16cm podrás preparar tus recetas preferidas, tanto en el horno como en la estufa. Son productos robustos y duraderos pero con un peso ideal para poder cocinar comodamente, elaborados en Aluminio Fundido lo cual hace que sean productos de mayor calidad y muy duraderos. \n|El espesor de sus paredes es de 3mm y te permitirá un calentamiento homogéneo al momento de preparar tus deliciosas recetas, una perfecta cocción y retención de calor.\n|Gracias a su antiadherente podrás cocinar con menos grasas permitiendo cocinar de forma mas saludable y tambien ayuda a facilitar el lavado de los productos. \n|Son ideales, además, para llevarlos al centro de la mesa y tener un momento agradable con tu familia, amigos y conocidos.\n|¡Date la oportunidad de tener la línea DELICIA en tu cocina!",
+    "url": "https://www.imusa.com.co/sarten-skillet-imusa-16cm-delicia-antiadherente/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165795/5861032573-1.jpg?v=638103609145100000",
+    "skus": [
+      {
+        "sku_id": "763",
+        "sku_name": "Sartén Skillet IMUSA 16cm Delicia Antiadherente",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/165795/5861032573-1.jpg?v=638103609145100000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 68000.0,
+    "list_price": 89899.0,
+    "on_sale": true
+  },
+  {
     "name": "Repuesto Empaque de Caucho para Licuadoras IMUSA Infinyforce XL",
     "reference": "5861032672",
     "brand": "IMUSA",
@@ -3631,27 +3547,6 @@
     "price": 169900.0,
     "list_price": 299900.0,
     "on_sale": true
-  },
-  {
-    "name": "Plancha para Asar  IMUSA  Antiadherente Talent",
-    "reference": "5861029294",
-    "brand": "IMUSA",
-    "category": "Planchas para asar",
-    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.",
-    "url": "https://www.imusa.com.co/plancha-para-asar-imusa-antiadherente-talent/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173347/5861029294-0383700-PLANCHA-PASAR-AA-TALENT.png?v=639227669220430000",
-    "skus": [
-      {
-        "sku_id": "678",
-        "sku_name": "Plancha para Asar  IMUSA  Antiadherente Talent",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173347/5861029294-0383700-PLANCHA-PASAR-AA-TALENT.png?v=639227669220430000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 108900.0,
-    "list_price": 108900.0,
-    "on_sale": false
   },
   {
     "name": "Cacerola IMUSA 14cm Antiadherente Delicia",
@@ -4095,6 +3990,27 @@
     "on_sale": false
   },
   {
+    "name": "Cacerola IMUSA Talent con tapa de vidrio 16 cm",
+    "reference": "5861029286",
+    "brand": "IMUSA",
+    "category": "Cacerolas",
+    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.<br/> <br/><br/>",
+    "url": "https://www.imusa.com.co/cacerola-imusa-talent-con-tapa-de-vidrio-16-cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173340/5861029286-0382900-CACER-16CM-AA-MGO-TV-TALENT.jpg?v=639227666820900000",
+    "skus": [
+      {
+        "sku_id": "52",
+        "sku_name": "Cacerola IMUSA Talent con tapa de vidrio 16 cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173340/5861029286-0382900-CACER-16CM-AA-MGO-TV-TALENT.jpg?v=639227666820900000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 60899.0,
+    "list_price": 60899.0,
+    "on_sale": false
+  },
+  {
     "name": "Plancha IMUSA Talent antiadherente con venas",
     "reference": "5861029295",
     "brand": "IMUSA",
@@ -4218,6 +4134,27 @@
     "country": "Colombia",
     "price": 2499900.0,
     "list_price": 2999899.0,
+    "on_sale": true
+  },
+  {
+    "name": "Plancha A Vapor T-FAL First Class, Formato Plegable Para Viaje, Compacta",
+    "reference": "1830009897",
+    "brand": "TEFAL",
+    "category": "Planchas de ropa",
+    "description": "DOBLE VOLTAJE: Viaja con tranquilidad gracias a la compatibilidad de 120V–240V; funciona en casa y en el exterior. |COMPACTA Y PORTÁTIL: Plancha ligera con mango plegable y funda de viaje para empacar fácil—luce bien donde vayas. |CALENTAMIENTO RÁPIDO: Lista en solo 30 segundos; sal de casa luciendo impecable. |PLANCHADO PRECISO: La punta de precisión llega a bordes estrechos, costuras y cuellos para sesiones sin interrupciones. |VAPORIZADO VERTICAL: Fácil para retoques de última hora, prendas delicadas y grandes, trajes e incluso cortinas. |SUELA DURADERA Y EFICIENTE: con 200 microagujeros activos para gran distribución de vapor y resultados eficientes. |FUNCIÓN SECO & VAPOR: Función de planchado sin vapor que protege telas delicadas y asegura resultados impecables—ideal para costura.",
+    "url": "https://www.imusa.com.co/plancha-a-vapor-t-fal-first-class-formato-plegable-para-viaje-compacta/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172801/Mesa de trabajo 4.jpg?v=639148900258930000",
+    "skus": [
+      {
+        "sku_id": "1704",
+        "sku_name": "Plancha A Vapor T-FAL First Class, Formato Plegable Para Viaje, Compacta",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172801/Mesa de trabajo 4.jpg?v=639148900258930000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 134900.0,
+    "list_price": 149900.0,
     "on_sale": true
   },
   {
@@ -4452,27 +4389,6 @@
     "on_sale": false
   },
   {
-    "name": "Cepillo ancho Aspiradoras X-FORCE",
-    "reference": "7222070423",
-    "brand": "TEFAL",
-    "category": "Repuestos y accesorios",
-    "description": "Esta accesorio puede utilizarse para aspirar todo tipo de residuos, restos y polvo. Con una forma plana y amplia, ideal para cubrir superficies grandes en una sola pasada. Incluye tiras de tela tipo terciopelo (color rojo) diseñadas para atrapar eficazmente pelos de mascotas, polvo fino y pelusa de sofás, camas, cortinas, alfombras. Pieza compatible compatible con aspiradoras Tefal X-FORCE 7.60 y 9.60<ul><li>Pieza compatible con aspiradoras Tefal X-FORCE 7.60 y 9.60 </li><li>Se adapta a la mayoría de superficies</li><li>Montaje sencillo</li><li>Muy eficaz para eliminar pelos de mascotas y suciedad incrustada</li><li>Ideal para limpiar superficies textiles como tapicería, cojines, cortinas o colchones</li></ul>",
-    "url": "https://www.imusa.com.co/cepillo-ancho-aspiradoras-x-force/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170931/7222070423-1-Photoroom.jpg?v=638863691760470000",
-    "skus": [
-      {
-        "sku_id": "1493",
-        "sku_name": "Cepillo ancho Aspiradoras X-FORCE",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170931/7222070423-1-Photoroom.jpg?v=638863691760470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 9549.0,
-    "list_price": 9549.0,
-    "on_sale": false
-  },
-  {
     "name": "Combo Aspiradora T-FAL X-FORCE FLEX 9.60 + Accesorio Aqua Slim + Batería",
     "reference": "C0039",
     "brand": "TEFAL",
@@ -4491,27 +4407,6 @@
     "country": "Colombia",
     "price": 1299900.0,
     "list_price": 1497930.0,
-    "on_sale": true
-  },
-  {
-    "name": "Hervidor IMUSA Súbito 1.7L Inox",
-    "reference": "7211419242",
-    "brand": "IMUSA",
-    "category": "Cafeteras",
-    "description": "Gran capacidad de 1,7L. |Indicador de nivel de agua para supervisar el proceso. |Duradero y con acabado en acero inoxidable. |Base multidireccional 360°",
-    "url": "https://www.imusa.com.co/hervidor-imusa-subito-1-7-litros-inox/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169328/7211419242-1.jpg?v=638635625013900000",
-    "skus": [
-      {
-        "sku_id": "1010",
-        "sku_name": "Hervidor IMUSA Súbito 1.7L Inox",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/169328/7211419242-1.jpg?v=638635625013900000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 159900.0,
-    "list_price": 179899.0,
     "on_sale": true
   },
   {
@@ -5061,6 +4956,27 @@
     "on_sale": true
   },
   {
+    "name": "Accesorio Pala + Junta para Freidora TEFAL Actifry",
+    "reference": "1600004957",
+    "brand": "TEFAL",
+    "category": "Accesorios",
+    "description": "Accesorio compatible para Freidora de Aire TEFAL Actifry | Recubrimiento Antiadherente, nada se le pega.| Distribuye suavemente el aceite y los alimentos para estén crujientes",
+    "url": "https://www.imusa.com.co/accesorio-pala--junta-para-freidora-tefal-actifry/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164985/1600004957-1.jpg?v=637975924489470000",
+    "skus": [
+      {
+        "sku_id": "196",
+        "sku_name": "Accesorio Pala + Junta para Freidora TEFAL Actifry",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164985/1600004957-1.jpg?v=637975924489470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 37450.0,
+    "list_price": 37450.0,
+    "on_sale": false
+  },
+  {
     "name": "Repuesto Cuchilla Licuadora IMUSA PowerMix",
     "reference": "5861024149",
     "brand": "IMUSA",
@@ -5143,27 +5059,6 @@
     "price": 199900.0,
     "list_price": 265899.0,
     "on_sale": true
-  },
-  {
-    "name": "Cacerola IMUSA Talent con tapa de vidrio 16 cm",
-    "reference": "5861029286",
-    "brand": "IMUSA",
-    "category": "Cacerolas",
-    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.<br/> <br/><br/>",
-    "url": "https://www.imusa.com.co/cacerola-imusa-talent-con-tapa-de-vidrio-16-cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173340/5861029286-0382900-CACER-16CM-AA-MGO-TV-TALENT.jpg?v=639227666820900000",
-    "skus": [
-      {
-        "sku_id": "52",
-        "sku_name": "Cacerola IMUSA Talent con tapa de vidrio 16 cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173340/5861029286-0382900-CACER-16CM-AA-MGO-TV-TALENT.jpg?v=639227666820900000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 60899.0,
-    "list_price": 60899.0,
-    "on_sale": false
   },
   {
     "name": "Licuadora IMUSA Power Mix Plus 2 velocidades negra",
@@ -5313,27 +5208,6 @@
     "on_sale": false
   },
   {
-    "name": "Plancha A Vapor T-FAL First Class, Formato Plegable Para Viaje, Compacta",
-    "reference": "1830009897",
-    "brand": "TEFAL",
-    "category": "Planchas de ropa",
-    "description": "DOBLE VOLTAJE: Viaja con tranquilidad gracias a la compatibilidad de 120V–240V; funciona en casa y en el exterior. |COMPACTA Y PORTÁTIL: Plancha ligera con mango plegable y funda de viaje para empacar fácil—luce bien donde vayas. |CALENTAMIENTO RÁPIDO: Lista en solo 30 segundos; sal de casa luciendo impecable. |PLANCHADO PRECISO: La punta de precisión llega a bordes estrechos, costuras y cuellos para sesiones sin interrupciones. |VAPORIZADO VERTICAL: Fácil para retoques de última hora, prendas delicadas y grandes, trajes e incluso cortinas. |SUELA DURADERA Y EFICIENTE: con 200 microagujeros activos para gran distribución de vapor y resultados eficientes. |FUNCIÓN SECO & VAPOR: Función de planchado sin vapor que protege telas delicadas y asegura resultados impecables—ideal para costura.",
-    "url": "https://www.imusa.com.co/plancha-a-vapor-t-fal-first-class-formato-plegable-para-viaje-compacta/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172801/Mesa de trabajo 4.jpg?v=639148900258930000",
-    "skus": [
-      {
-        "sku_id": "1704",
-        "sku_name": "Plancha A Vapor T-FAL First Class, Formato Plegable Para Viaje, Compacta",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172801/Mesa de trabajo 4.jpg?v=639148900258930000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 134900.0,
-    "list_price": 149900.0,
-    "on_sale": true
-  },
-  {
     "name": "Batería de Cocina TEFAL Vitality 7 Piezas Cerámica",
     "reference": "2100137882",
     "brand": "TEFAL",
@@ -5460,6 +5334,27 @@
     "on_sale": false
   },
   {
+    "name": "Separador de polvo Aspiradora X-FORCE 9.60",
+    "reference": "7235007010",
+    "brand": "TEFAL",
+    "category": "Repuestos y accesorios",
+    "description": "Compatible con aspiradora tefal X-FORCE 9.60 | Filtración eficiente del polvo: | Fácil mantenimiento | Mejora del rendimiento a largo plazo | Diseñado para uso frecuente y prolongado",
+    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-9-60/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000",
+    "skus": [
+      {
+        "sku_id": "1574",
+        "sku_name": "Separador de polvo Aspiradora X-FORCE 9.60",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 16850.0,
+    "list_price": 16850.0,
+    "on_sale": false
+  },
+  {
     "name": "Depósito de Agua cafetera Krups Divine",
     "reference": "9100052744",
     "brand": "KRUPS",
@@ -5565,25 +5460,25 @@
     "on_sale": false
   },
   {
-    "name": "Tubo Flexible aspiradora X-FORCE 12.60",
-    "reference": "2230003004",
-    "brand": "TEFAL",
-    "category": "Repuestos y accesorios",
-    "description": "El tubo flexible es un accesorio innovador para aspiradoras diseñado para ofrecer máxima versatilidad al momento de limpiar espacios de difícil acceso. Su estructura articulada tipo \"Flex\" permite doblarse en distintos ángulos, facilitando la limpieza debajo de muebles, estanterías, asientos de automóvil o cualquier área baja y estrecha sin necesidad de agacharse. Incluye un cepillo redondo integrado ideal para remover el polvo de superficies delicadas como teclados, estanterías, cortinas o persianas. Su diseño robusto con sistema de encaje rápido garantiza compatibilidad con una amplia gama de aspiradoras y una sujeción segura durante el uso.<ul><li>Pieza compatible con aspiradoras Tefal X-FORCE 12.60</li><li>Sistema articulado “Flex”: permite doblar el tubo para acceder a zonas difíciles sin esfuerzo físico</li><li>Cepillo redondo integrado: ideal para limpiar superficies delicadas y polvorientas</li><li>Construcción resistente y ligera: fabricado en materiales duraderos que garantizan larga vida útil y facilidad de maniobra.</li></ul>",
-    "url": "https://www.imusa.com.co/tubo-flexible-aspiradora-x-force-12-60/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170961/2230003004-2-Photoroom.jpg?v=638863755219800000",
+    "name": "Cafetera Espresso KRUPS Authentic+ Inox 15 bares de presión",
+    "reference": "8010001339",
+    "brand": "KRUPS",
+    "category": "Espresseria",
+    "description": "Auténtico espresso cremoso con calidad y consistencia diaria. | Bomba de 15 bares y caldera de aluminio para un sabor superior. | Fácil de usar, con portafiltro con gancho y cuchara medidora. |Depósito de agua de 2L con tapa y compartimento para filtros. | Lanceta integrada para preparar bebidas con leche cremada.",
+    "url": "https://www.imusa.com.co/cafetera-espresso-krups-authentic-inox-15-bares-presion/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170900/8010001339_1.jpg?v=638858612294100000",
     "skus": [
       {
-        "sku_id": "1503",
-        "sku_name": "Tubo Flexible aspiradora X-FORCE 12.60",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170961/2230003004-2-Photoroom.jpg?v=638863755219800000"
+        "sku_id": "1480",
+        "sku_name": "Cafetera Espresso KRUPS Authentic+ Inox 15 bares de presión",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170900/8010001339_1.jpg?v=638858612294100000"
       }
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 86000.0,
-    "list_price": 86000.0,
-    "on_sale": false
+    "price": 799900.0,
+    "list_price": 899899.0,
+    "on_sale": true
   },
   {
     "name": "Recipiente MS-8030000372",
@@ -5922,27 +5817,6 @@
     "on_sale": true
   },
   {
-    "name": "Accesorio Pala + Junta para Freidora TEFAL Actifry",
-    "reference": "1600004957",
-    "brand": "TEFAL",
-    "category": "Accesorios",
-    "description": "Accesorio compatible para Freidora de Aire TEFAL Actifry | Recubrimiento Antiadherente, nada se le pega.| Distribuye suavemente el aceite y los alimentos para estén crujientes",
-    "url": "https://www.imusa.com.co/accesorio-pala--junta-para-freidora-tefal-actifry/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164985/1600004957-1.jpg?v=637975924489470000",
-    "skus": [
-      {
-        "sku_id": "196",
-        "sku_name": "Accesorio Pala + Junta para Freidora TEFAL Actifry",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164985/1600004957-1.jpg?v=637975924489470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 37450.0,
-    "list_price": 37450.0,
-    "on_sale": false
-  },
-  {
     "name": "Accesorio Bandeja de Snacking TEFAL Actifry",
     "reference": "7211002366",
     "brand": "TEFAL",
@@ -6090,27 +5964,6 @@
     "on_sale": false
   },
   {
-    "name": "Cafetera Espresso KRUPS Authentic+ Inox 15 bares de presión",
-    "reference": "8010001339",
-    "brand": "KRUPS",
-    "category": "Espresseria",
-    "description": "Auténtico espresso cremoso con calidad y consistencia diaria. | Bomba de 15 bares y caldera de aluminio para un sabor superior. | Fácil de usar, con portafiltro con gancho y cuchara medidora. |Depósito de agua de 2L con tapa y compartimento para filtros. | Lanceta integrada para preparar bebidas con leche cremada.",
-    "url": "https://www.imusa.com.co/cafetera-espresso-krups-authentic-inox-15-bares-presion/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170900/8010001339_1.jpg?v=638858612294100000",
-    "skus": [
-      {
-        "sku_id": "1480",
-        "sku_name": "Cafetera Espresso KRUPS Authentic+ Inox 15 bares de presión",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170900/8010001339_1.jpg?v=638858612294100000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 799900.0,
-    "list_price": 899899.0,
-    "on_sale": true
-  },
-  {
     "name": "Empaque de Caucho para Licuadoras SAMURAI Optimix Plus",
     "reference": "5861024145",
     "brand": "SAMURAI",
@@ -6235,6 +6088,27 @@
     "price": 99900.0,
     "list_price": 99900.0,
     "on_sale": false
+  },
+  {
+    "name": "Batería TEFAL Excite 14 piezas antiadherente",
+    "reference": "2100108586",
+    "brand": "TEFAL",
+    "category": "Baterías y Sets de Cocina",
+    "description": "Batería de 14 Piezas| Antiadherente Proglide de óptimo desempeño el cual resiste hasta 30.000 ciclos de abrasión, lo cual significa aproximadamente 1.500 lavadas.| Base óptima de difusión antideslizante para garantizar una difusión uniforme del calor.| Thermo-Spot que cambia de color e indica cuando está listo para empezar a cocinari",
+    "url": "https://www.imusa.com.co/bateria-tefal-excite-14-piezas-antiadherente/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164585/2100108586-1.jpg?v=637971586756100000",
+    "skus": [
+      {
+        "sku_id": "279",
+        "sku_name": "Batería TEFAL Excite 14 piezas antiadherente",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164585/2100108586-1.jpg?v=637971586756100000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 639900.0,
+    "list_price": 859899.0,
+    "on_sale": true
   },
   {
     "name": "Procesador IMUSA Pica 123 + Vaso Negro",
@@ -7140,27 +7014,6 @@
     "on_sale": false
   },
   {
-    "name": "Separador de polvo Aspiradora X-FORCE 9.60",
-    "reference": "7235007010",
-    "brand": "TEFAL",
-    "category": "Repuestos y accesorios",
-    "description": "Compatible con aspiradora tefal X-FORCE 9.60 | Filtración eficiente del polvo: | Fácil mantenimiento | Mejora del rendimiento a largo plazo | Diseñado para uso frecuente y prolongado",
-    "url": "https://www.imusa.com.co/separador-de-polvo-aspiradora-x-force-9-60/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000",
-    "skus": [
-      {
-        "sku_id": "1574",
-        "sku_name": "Separador de polvo Aspiradora X-FORCE 9.60",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171471/7235007010-1.jpg?v=638938098841470000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 16850.0,
-    "list_price": 16850.0,
-    "on_sale": false
-  },
-  {
     "name": "Cepillo mini Aspiradora X-PERT 7.60",
     "reference": "7222066720",
     "brand": "TEFAL",
@@ -7558,6 +7411,27 @@
     "price": 399900.0,
     "list_price": 624899.0,
     "on_sale": true
+  },
+  {
+    "name": "Tubo Flexible aspiradora X-FORCE 12.60",
+    "reference": "2230003004",
+    "brand": "TEFAL",
+    "category": "Repuestos y accesorios",
+    "description": "El tubo flexible es un accesorio innovador para aspiradoras diseñado para ofrecer máxima versatilidad al momento de limpiar espacios de difícil acceso. Su estructura articulada tipo \"Flex\" permite doblarse en distintos ángulos, facilitando la limpieza debajo de muebles, estanterías, asientos de automóvil o cualquier área baja y estrecha sin necesidad de agacharse. Incluye un cepillo redondo integrado ideal para remover el polvo de superficies delicadas como teclados, estanterías, cortinas o persianas. Su diseño robusto con sistema de encaje rápido garantiza compatibilidad con una amplia gama de aspiradoras y una sujeción segura durante el uso.<ul><li>Pieza compatible con aspiradoras Tefal X-FORCE 12.60</li><li>Sistema articulado “Flex”: permite doblar el tubo para acceder a zonas difíciles sin esfuerzo físico</li><li>Cepillo redondo integrado: ideal para limpiar superficies delicadas y polvorientas</li><li>Construcción resistente y ligera: fabricado en materiales duraderos que garantizan larga vida útil y facilidad de maniobra.</li></ul>",
+    "url": "https://www.imusa.com.co/tubo-flexible-aspiradora-x-force-12-60/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170961/2230003004-2-Photoroom.jpg?v=638863755219800000",
+    "skus": [
+      {
+        "sku_id": "1503",
+        "sku_name": "Tubo Flexible aspiradora X-FORCE 12.60",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/170961/2230003004-2-Photoroom.jpg?v=638863755219800000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 86000.0,
+    "list_price": 86000.0,
+    "on_sale": false
   },
   {
     "name": "Cepillo ancho Aspiradoras X-FORCE 12.60",
@@ -8022,27 +7896,6 @@
     "on_sale": false
   },
   {
-    "name": "Batería TEFAL Excite 14 piezas antiadherente",
-    "reference": "2100108586",
-    "brand": "TEFAL",
-    "category": "Baterías y Sets de Cocina",
-    "description": "Batería de 14 Piezas| Antiadherente Proglide de óptimo desempeño el cual resiste hasta 30.000 ciclos de abrasión, lo cual significa aproximadamente 1.500 lavadas.| Base óptima de difusión antideslizante para garantizar una difusión uniforme del calor.| Thermo-Spot que cambia de color e indica cuando está listo para empezar a cocinari",
-    "url": "https://www.imusa.com.co/bateria-tefal-excite-14-piezas-antiadherente/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164585/2100108586-1.jpg?v=637971586756100000",
-    "skus": [
-      {
-        "sku_id": "279",
-        "sku_name": "Batería TEFAL Excite 14 piezas antiadherente",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164585/2100108586-1.jpg?v=637971586756100000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 639900.0,
-    "list_price": 859899.0,
-    "on_sale": true
-  },
-  {
     "name": "Recipiente TEFAL MasterSeal To Go 1L",
     "reference": "3100518275",
     "brand": "TEFAL",
@@ -8124,6 +7977,27 @@
     "country": "Colombia",
     "price": 519900.0,
     "list_price": 519900.0,
+    "on_sale": false
+  },
+  {
+    "name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
+    "reference": "C0060",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Motor Potente: 1100W para triturar ingredientes duros con toda la potencia. |Capacidad Generosa: Vaso de 2L, ideal para familias colombianas. |Vaso Duradero: En vidrio resistente, perfecto para uso diario. |Cuchillas PODEROSAS: 6 Cuchillas con tecnología POWELIX y recubrimiento en titania para mayor durabilidad. |Fácil de Usar: 3 programas (Licuado, Auto-limpieza, Hielo). |Diseño elegante y moderno:  Cuerpo en acero inoxidable totalmente resistente. |Confianza IMUSA: 2 años de garantía y 15 años de reparabilidad. |Antiadherente Triforce. |Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar. |Antiadherente seguro y de calidad. |Hecho sin PFOA, plomo ni cadmio. |Base difusora especial para distribuir de manera uniforme el calor. |Antiadherente exterior para mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/combo-licuadora-imusa-ultraforce-2x-1100w-con-vaso-de-vidrio-y-picatodo--juego-de-3-sartenes-antiadherentes/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000",
+    "skus": [
+      {
+        "sku_id": "1700",
+        "sku_name": "Combo Licuadora IMUSA Ultraforce 2X 1100W con Vaso de Vidrio y Picatodo + Juego de 3 Sartenes Antiadherentes",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174469/portada.png?v=639320128687500000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 657800.0,
+    "list_price": 657800.0,
     "on_sale": false
   },
   {
@@ -8227,9 +8101,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 259900.0,
+    "price": 299900.0,
     "list_price": 299900.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Sartenes IMUSA 16-20-24 cm Fresh Blue Antiadherente",
@@ -8250,27 +8124,6 @@
     "country": "Colombia",
     "price": 199899.0,
     "list_price": 199899.0,
-    "on_sale": false
-  },
-  {
-    "name": "Ventilador de techo SAMURAI Ultimate Pro, Silencioso, 3 Aspas, Control Remoto",
-    "reference": "5861036472",
-    "brand": "SAMURAI",
-    "category": "Ventiladores",
-    "description": "SÚPER SILENCIOSO: solo 35 dB(A) en velocidad mínima, ideal para descansar sin ruidos molestos. |MOTOR EFFITECH: alto rendimiento con bajo consumo de energía y mayor durabilidad. |GRAN COBERTURA DE AIRE: refresca espacios de hasta 30m² con flujo potente y uniforme. |CONTROL REMOTO MULTIFUNCIÓN: 6 velocidades, temporizador y modo brisa para tu comodidad. |FÁCIL INSTALACIÓN Y REPARACIÓN: no requiere cableado interno, práctico y seguro de usar. |ASPAS METÁLICAS RESISTENTES: soportan humedad y calor.",
-    "url": "https://www.imusa.com.co/ventilador-de-techo-samurai-ultimate-pro-silencioso-3-aspas-control-remoto/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171657/Mesa-de-trabajo-6.jpg?v=638987373690370000",
-    "skus": [
-      {
-        "sku_id": "1646",
-        "sku_name": "Ventilador de techo SAMURAI Ultimate Pro, Silencioso, 3 Aspas, Control Remoto",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171657/Mesa-de-trabajo-6.jpg?v=638987373690370000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 599900.0,
-    "list_price": 599900.0,
     "on_sale": false
   },
   {
@@ -8295,6 +8148,27 @@
     "on_sale": false
   },
   {
+    "name": "Olla a Presión IMUSA SecuryPlus 7 Litros Cierre Interno",
+    "reference": "5861027841",
+    "brand": "IMUSA",
+    "category": "Ollas a presión",
+    "description": "Capacidad de 7 litros, ideal para preparar tus recetas para toda la familia. │Cuenta con 3 sistemas de seguridad para cocinar de manera segura. │Válvula controladora de presión, libera de forma constante la presión dentro de la olla. │Válvula de dos posiciones, indica que el proceso de cocción ha finalizado y es seguro abrir la olla. │Sistema SecuryPlus, libera el exceso de presión de la olla",
+    "url": "https://www.imusa.com.co/olla-presion-imusa-securyplus-7-litros-cierre-interno/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174545/586102784-1.jpg?v=639320130126470000",
+    "skus": [
+      {
+        "sku_id": "1486",
+        "sku_name": "Olla a Presión IMUSA SecuryPlus 7 Litros Cierre Interno",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/174545/586102784-1.jpg?v=639320130126470000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 159900.0,
+    "list_price": 159900.0,
+    "on_sale": false
+  },
+  {
     "name": "Bateria de Cocina IMUSA Maestro 8 Piezas Acero Inoxidable",
     "reference": "2100137800",
     "brand": "IMUSA",
@@ -8311,9 +8185,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 799900.0,
+    "price": 426125.0,
     "list_price": 799900.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Cacerola IMUSA Hard Titanium 16cm Antiadherente Tapa de Vidrio",
@@ -8395,9 +8269,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 299900.0,
+    "price": 259900.0,
     "list_price": 299900.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Olla Arrocera Multifuncional IMUSA Rice Pop 8 Programas Digital 2L Amarilla",
@@ -8416,9 +8290,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 299900.0,
+    "price": 259900.0,
     "list_price": 299900.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Set Sartenes IMUSA 16-20-24 cm Fresh Green Antiadherente",
@@ -8439,6 +8313,27 @@
     "country": "Colombia",
     "price": 199899.0,
     "list_price": 199899.0,
+    "on_sale": false
+  },
+  {
+    "name": "Ventilador de techo SAMURAI Ultimate Pro, Silencioso, 3 Aspas, Control Remoto",
+    "reference": "5861036472",
+    "brand": "SAMURAI",
+    "category": "Ventiladores",
+    "description": "SÚPER SILENCIOSO: solo 35 dB(A) en velocidad mínima, ideal para descansar sin ruidos molestos. |MOTOR EFFITECH: alto rendimiento con bajo consumo de energía y mayor durabilidad. |GRAN COBERTURA DE AIRE: refresca espacios de hasta 30m² con flujo potente y uniforme. |CONTROL REMOTO MULTIFUNCIÓN: 6 velocidades, temporizador y modo brisa para tu comodidad. |FÁCIL INSTALACIÓN Y REPARACIÓN: no requiere cableado interno, práctico y seguro de usar. |ASPAS METÁLICAS RESISTENTES: soportan humedad y calor.",
+    "url": "https://www.imusa.com.co/ventilador-de-techo-samurai-ultimate-pro-silencioso-3-aspas-control-remoto/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171657/Mesa-de-trabajo-6.jpg?v=638987373690370000",
+    "skus": [
+      {
+        "sku_id": "1646",
+        "sku_name": "Ventilador de techo SAMURAI Ultimate Pro, Silencioso, 3 Aspas, Control Remoto",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/171657/Mesa-de-trabajo-6.jpg?v=638987373690370000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 599900.0,
+    "list_price": 599900.0,
     "on_sale": false
   },
   {
@@ -8610,6 +8505,48 @@
     "on_sale": false
   },
   {
+    "name": "Caldero IMUSA 14cm Antiadherente Delicia",
+    "reference": "5861030751",
+    "brand": "IMUSA",
+    "category": "Ollas, Calderos y Peroles",
+    "description": "Caldero 14cm de diámetro versatil, duradero y robusto.| Productos en Aluminio Fundido lo que hace que sean productos de mayor calidad y muy duraderos| Espesor de 3mm, sus paredes son robustas.| Base difusora para perfecta distribución y retención de calor, obtendrás deliciosos resultados.| Aptos para ser usados en el horno y estufa.",
+    "url": "https://www.imusa.com.co/caldero-imusa-14cm-antiadherente-delicia/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163909/5861030751-1.jpg?v=637920256805800000",
+    "skus": [
+      {
+        "sku_id": "665",
+        "sku_name": "Caldero IMUSA 14cm Antiadherente Delicia",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/163909/5861030751-1.jpg?v=637920256805800000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 79900.0,
+    "list_price": 79900.0,
+    "on_sale": false
+  },
+  {
+    "name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
+    "reference": "C0067",
+    "brand": "TEFAL",
+    "category": "Aspiradoras",
+    "description": "LIMPIEZA 2 EN 1: Aspira y trapea al mismo tiempo, ideal para pisos duros como baldosa, mármol o madera.| DETECCIÓN INTELIGENTE DE SUCIEDAD: LED rojo para sucio, azul para limpio y ajuste automático de potencia según necesidad.| GRAN AUTONOMÍA: Hasta 50 minutos de uso sin cables para limpiar hasta 350 m² con una sola carga*. Ideal para todos los hogares.| LIMPIEZA SIN ESFUERZO: Rodillos autopropulsados y diseño ergonómico que reduce el esfuerzo físico hasta en un 25%.| REPARABILIDAD POR 15 AÑOS: Repara tu equipo en nuestros centros autorizados y prolonga su vida útil.| SISTEMA DE AUTOLIMPIEZA: Presiona un botón para lavar y secar el rodillo sin usar las manos. Además, el sistema separa el agua limpia y sucia para mejores resultados.| LIMPIEZA DE ESQUINAS: Cepillo lateral que limpia bordes y rincones difíciles de alcanzar con gran precisión.| COMPATIBLE CON DETERGENTES: Potencia tu limpieza usando detergentes comunes aprobados. Ideal para eliminar suciedad difícil.| Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado.| Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar.| Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento.| Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
+    "url": "https://www.imusa.com.co/combo-aspiradora-trapeadora-t-fal-x-clean-4-inalambrica-2-en-1-kit-accesorios/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000",
+    "skus": [
+      {
+        "sku_id": "1741",
+        "sku_name": "Combo Aspiradora Trapeadora T-fal X-Clean 4 Inalámbrica 2 en 1 + Kit Accesorios",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173112/Portada.png?v=639178461181300000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 2149799.0,
+    "list_price": 2149799.0,
+    "on_sale": false
+  },
+  {
     "name": "Olla Arrocera IMUSA 3 Tazas Gris",
     "reference": "8010001473",
     "brand": "IMUSA",
@@ -8628,6 +8565,27 @@
     "country": "Colombia",
     "price": 189900.0,
     "list_price": 189900.0,
+    "on_sale": false
+  },
+  {
+    "name": "KIT ACCESORIOS X-CLEAN 4",
+    "reference": "2211401355",
+    "brand": "TEFAL",
+    "category": "Accesorios para aspiradoras",
+    "description": "Limpieza más completa: llega a rincones y zonas de difícil acceso para un acabado más detallado. |Mayor versatilidad: te permite adaptar la limpieza a diferentes superficies y necesidades del hogar. |Se recomienda reemplazar este kit de mantenimiento cada 6 meses para un máximo rendimiento. |Mejor mantenimiento del hogar: ideal para el día a día en muebles, esquinas, bordes y espacios estrechos.",
+    "url": "https://www.imusa.com.co/kit-accesorios-x-clean-4/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172029/Mesa de trabajo 3.jpg?v=639060000635370000",
+    "skus": [
+      {
+        "sku_id": "1669",
+        "sku_name": "KIT ACCESORIOS X-CLEAN 4",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/172029/Mesa de trabajo 3.jpg?v=639060000635370000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 149999.0,
+    "list_price": 149999.0,
     "on_sale": false
   },
   {
@@ -8715,6 +8673,27 @@
     "on_sale": false
   },
   {
+    "name": "Licuadora IMUSA Ultraforce 2X, con control de perilla, 3 programas, motor de 1100W, Vaso de Vidrio 2L, Negra, con Picatodo",
+    "reference": "7211419261",
+    "brand": "IMUSA",
+    "category": "Licuadoras",
+    "description": "Gran capacidad 2L. |Vaso de vidrio resistente. |Práctica para el uso diario. |6 Cuchillas con tecnología POWELIX LIFE y recubrimiento de titanio. |3 programas automáticos: Licuado, auto-limpieza y hielo. |Segura. |Motor de alto desempeño de 1100W. |Cuerpo en acero inoxidable. |Garantía 2 años y respaldo marca IMUSA. |15 años de reparabilidad. |1 Accesorio en tritan de alta calidad: Picatodo.",
+    "url": "https://www.imusa.com.co/licuadora-profesional-imusa-ultraforce-2x-negra-picatodo-p/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000",
+    "skus": [
+      {
+        "sku_id": "958",
+        "sku_name": "Licuadora Profesional IMUSA Ultraforce 2X Negra + Picatodo",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/168775/7211419261-1.jpg?v=638495007819900000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 569900.0,
+    "list_price": 569900.0,
+    "on_sale": false
+  },
+  {
     "name": "Cacerola IMUSA Natural Stone de 16cm con Tapa de Vidrio",
     "reference": "5861033021",
     "brand": "IMUSA",
@@ -8754,6 +8733,27 @@
     "country": "Colombia",
     "price": 259899.0,
     "list_price": 259899.0,
+    "on_sale": false
+  },
+  {
+    "name": "Plancha para Asar  IMUSA  Antiadherente Talent",
+    "reference": "5861029294",
+    "brand": "IMUSA",
+    "category": "Planchas para asar",
+    "description": "Antiadherente Triforce.| Termo señal que cambia de color e indica que el cuerpo está listo para empezar a cocinar.| Antiadherente seguro y de calidad.| Hecho sin PFOA, plomo ni cadmio.| Base difusora especial para distribuir de manera uniforme el calor.| Antiadherente exterior para mayor facilidad al lavar.",
+    "url": "https://www.imusa.com.co/plancha-para-asar-imusa-antiadherente-talent/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173347/5861029294-0383700-PLANCHA-PASAR-AA-TALENT.png?v=639227669220430000",
+    "skus": [
+      {
+        "sku_id": "678",
+        "sku_name": "Plancha para Asar  IMUSA  Antiadherente Talent",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/173347/5861029294-0383700-PLANCHA-PASAR-AA-TALENT.png?v=639227669220430000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 108900.0,
+    "list_price": 108900.0,
     "on_sale": false
   },
   {
@@ -8857,9 +8857,9 @@
     ],
     "site": "IMUSA Colombia",
     "country": "Colombia",
-    "price": 999899.0,
+    "price": 599900.0,
     "list_price": 999899.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Batería de Cocina IMUSA Hard Titanium 7 Piezas Antiadherente",
@@ -9303,27 +9303,6 @@
     "on_sale": false
   },
   {
-    "name": "Perol IMUSA Smart antiadherente 16 cm",
-    "reference": "5861029984",
-    "brand": "IMUSA",
-    "category": "Ollas, Calderos y Peroles",
-    "description": "Perol 16cm de diámetro con su revestimiento en Antiadherente Basic, nada se pega y fácil de lavar. | Espesor de 1,2mm para que tus deliciosas preparaciones queden en el punto ideal. | Base difusora para una cocción homogénea y preparaciones en su punto. | Mangos ergonómicos para un agarre cómodo y seguro.",
-    "url": "https://www.imusa.com.co/perol-imusa-smart-antiadherente-16-cm/p",
-    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164788/5861029984-1.jpg?v=637971587748500000",
-    "skus": [
-      {
-        "sku_id": "60",
-        "sku_name": "Perol IMUSA Smart antiadherente 16 cm",
-        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164788/5861029984-1.jpg?v=637971587748500000"
-      }
-    ],
-    "site": "IMUSA Colombia",
-    "country": "Colombia",
-    "price": 56899.0,
-    "list_price": 56899.0,
-    "on_sale": false
-  },
-  {
     "name": "Caldero IMUSA antiadherente con tapa de vidrio 30 cm",
     "reference": "5861021349",
     "brand": "IMUSA",
@@ -9426,6 +9405,27 @@
     "country": "Colombia",
     "price": 59899.0,
     "list_price": 59899.0,
+    "on_sale": false
+  },
+  {
+    "name": "Perol IMUSA Smart antiadherente 16 cm",
+    "reference": "5861029984",
+    "brand": "IMUSA",
+    "category": "Ollas, Calderos y Peroles",
+    "description": "Perol 16cm de diámetro con su revestimiento en Antiadherente Basic, nada se pega y fácil de lavar. | Espesor de 1,2mm para que tus deliciosas preparaciones queden en el punto ideal. | Base difusora para una cocción homogénea y preparaciones en su punto. | Mangos ergonómicos para un agarre cómodo y seguro.",
+    "url": "https://www.imusa.com.co/perol-imusa-smart-antiadherente-16-cm/p",
+    "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164788/5861029984-1.jpg?v=637971587748500000",
+    "skus": [
+      {
+        "sku_id": "60",
+        "sku_name": "Perol IMUSA Smart antiadherente 16 cm",
+        "image": "https://groupesebcol.vteximg.com.br/arquivos/ids/164788/5861029984-1.jpg?v=637971587748500000"
+      }
+    ],
+    "site": "IMUSA Colombia",
+    "country": "Colombia",
+    "price": 56899.0,
+    "list_price": 56899.0,
     "on_sale": false
   },
   {
@@ -12684,27 +12684,6 @@
     "on_sale": true
   },
   {
-    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-    "reference": "7114900087",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
-    "skus": [
-      {
-        "sku_id": "1017",
-        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2519.0,
-    "list_price": 2799.0,
-    "on_sale": true
-  },
-  {
     "name": "Batería Red Supercook 26 piezas",
     "reference": "2100131913",
     "brand": "T-fal",
@@ -13314,6 +13293,27 @@
     "on_sale": true
   },
   {
+    "name": "Empaque/Junta para ollas de presión de aluminio de 4 y 6 litros.",
+    "reference": "9100057310",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/empaque-junta-para-ollas-de-presion-de-aluminio-de-4-y-6-litros-/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159439/9100057310_SS-7129902922M_EMPOAPALU46-01-.jpg?v=639119678548830000",
+    "skus": [
+      {
+        "sku_id": "1077",
+        "sku_name": "Empaque/Junta para ollas de presión de aluminio de 4 y 6 litros.",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159439/9100057310_SS-7129902922M_EMPOAPALU46-01-.jpg?v=639119678548830000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 69.0,
+    "list_price": 69.0,
+    "on_sale": false
+  },
+  {
     "name": "Set de 4 utensilios Resource hechos con materiales reciclados",
     "reference": "2100107080",
     "brand": "T-fal",
@@ -13458,27 +13458,6 @@
     "country": "México",
     "price": 3749.0,
     "list_price": 4999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Freidora de Aire 8 L Easy Fry & Grill Dual",
-    "reference": "1510002723",
-    "brand": "T-fal",
-    "category": "Freidoras de aire y aceite",
-    "description": "* Descubre la versatilidad y eficiencia de la Freidora de Aire Digital Easy Fry & Grill Dual. Con tecnología avanzada, esta freidora te permite asar y cocinar una amplia variedad de alimentos utilizando sus programas automáticos y diseño innovador, y lo mejor de todo, puedes cocinar con poco o nada de aceite. Ideal para quienes buscan calidad, comodidad y resultados perfectos. * Acabado a la parrilla: Dale a tus alimentos un acabado de asado gracias a la rejilla de aluminio incorporada. * 8 programas automáticos: Prepara papas fritas, pollo, pescado, panque, carne, camarón, grill, pizza con facilidad usando los menús precargados. * Capacidad XL: Con 8.3 L de capacidad (canasta de 5.2 L y 3.1 L), temporizador de 60 minutos, hasta 200°C y potencia de 1400 W, es perfecta para grandes comidas. * Tecnología antiadherente: La rejilla de aluminio y la canastilla cuentan con recubrimiento antiadherente, asegurando que los alimentos no se peguen. * Fácil limpieza: Su diseño innovador permite una limpieza rápida y sencilla, con componentes aptos para lavavajillas.",
-    "url": "https://www.t-fal.com.mx/freidora-de-aire-8-easy-fry-i-grill-dual/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158602/1510002723_EY905N50_FREIDORA_AIRE8L_EASYFRY_GRILLDUAL-1-.jpg?v=638950337084070000",
-    "skus": [
-      {
-        "sku_id": "995",
-        "sku_name": "Freidora de Aire 8 L Easy Fry & Grill Dual",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158602/1510002723_EY905N50_FREIDORA_AIRE8L_EASYFRY_GRILLDUAL-1-.jpg?v=638950337084070000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 3599.0,
-    "list_price": 3989.0,
     "on_sale": true
   },
   {
@@ -13734,6 +13713,27 @@
     "on_sale": true
   },
   {
+    "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
+    "reference": "9100060762",
+    "brand": "T-fal",
+    "category": "Sets de sartenes",
+    "description": "El Set de sartenes de la gama T-Fal Cartisian Character tiene la combinación perfecta entre durabilidad y resistencia, siendo apta para todos las planchas, excepto las de inducción. Ideal para principiantes que buscan resultados deliciosos todos los días. Esta gama fácil de usar está equipada con características mejoradas para elevar tu cocina a su máximo potencial. El sistema Thermo-Signal™ te indica la temperatura ideal para comenzar a cocinar, para resultados perfectos con total facilidad. La resistencia antiadherente del recubrimiento de titanio se combina con un diseño ergonómico para ofrecer el paquete de cocina óptimo para principiantes.",
+    "url": "https://www.t-fal.com.mx/juego-de-sartenes-20-24-28-cm-cartisian-character/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159838/9100060762_B9510484M2_SET202428CMCARTISIANCHARACTER-01-.webp?v=639184509170300000",
+    "skus": [
+      {
+        "sku_id": "1124",
+        "sku_name": "Juego de sartenes 20/24/28 cm Cartisian Character",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159838/9100060762_B9510484M2_SET202428CMCARTISIANCHARACTER-01-.webp?v=639184509170300000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1349.0,
+    "list_price": 1799.0,
+    "on_sale": true
+  },
+  {
     "name": "Sahan 28 cm + LID excellence fusion black",
     "reference": "2100143325",
     "brand": "T-fal",
@@ -13752,6 +13752,27 @@
     "country": "México",
     "price": 2249.0,
     "list_price": 2499.0,
+    "on_sale": true
+  },
+  {
+    "name": "Moldes y rejillas para cocinar en air fryer y hornos",
+    "reference": "1510001776",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/moldes-y-rejillas-para-cocinar-en-air-fryer-t-fal/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159570/1510001776_XA112050_ACCESORIOSEASYFRY-01-.jpg?v=639125730997870000",
+    "skus": [
+      {
+        "sku_id": "1100",
+        "sku_name": "Moldes y rejillas para cocinar en air fryer T-fal",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159570/1510001776_XA112050_ACCESORIOSEASYFRY-01-.jpg?v=639125730997870000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 629.0,
+    "list_price": 699.0,
     "on_sale": true
   },
   {
@@ -13795,27 +13816,6 @@
     "price": 89.0,
     "list_price": 99.0,
     "on_sale": true
-  },
-  {
-    "name": "Empaque/Junta para ollas de presión de aluminio de 4 y 6 litros.",
-    "reference": "9100057310",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/empaque-junta-para-ollas-de-presion-de-aluminio-de-4-y-6-litros-/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159439/9100057310_SS-7129902922M_EMPOAPALU46-01-.jpg?v=639119678548830000",
-    "skus": [
-      {
-        "sku_id": "1077",
-        "sku_name": "Empaque/Junta para ollas de presión de aluminio de 4 y 6 litros.",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159439/9100057310_SS-7129902922M_EMPOAPALU46-01-.jpg?v=639119678548830000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 69.0,
-    "list_price": 69.0,
-    "on_sale": false
   },
   {
     "name": "Tapa de vidrio templado de 28 cm con válvula de liberación de presión",
@@ -14172,6 +14172,27 @@
     "country": "México",
     "price": 409.0,
     "list_price": 449.0,
+    "on_sale": true
+  },
+  {
+    "name": "Tostador Ultra Toaster 2 ranuras",
+    "reference": "8010000214",
+    "brand": "T-fal",
+    "category": "Tostadores",
+    "description": "* CUERPO DE ACERO INOXIDABLE: Fabricado con materiales de acero inoxidable que ofrecen mayor durabilidad y una apariencia moderna que combina con cualquier cocina. \n* RANURAS AMPLIAS: Sus ranuras extra anchas permiten tostar todo tipo de pan. \n* Desde rebanadas gruesas hasta panecillos o bagels. \n* Con resultados uniformes. \n* BANDEJA RECOGEMIGAS: Cuenta con una bandeja recogemigas deslizable que facilita la limpieza diaria y mantiene tu espacio libre de restos de pan. \n* 6 NIVELES DE TOSTADO: Ofrece 6 niveles de tostado ajustables para lograr el punto perfecto. \n* Sesde un dorado ligero hasta un tostado más crujiente. \n* Adaptándose a todos los gustos.",
+    "url": "https://www.t-fal.com.mx/tostador-ultra-toaster-2-ranuras-955/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157937/8010000214_TT330DMX_ULTRATOASTERINOX6LEVELSTOAST-01-.jpg?v=638930547942730000",
+    "skus": [
+      {
+        "sku_id": "965",
+        "sku_name": "Tostador Ultra Toaster 2 ranuras",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157937/8010000214_TT330DMX_ULTRATOASTERINOX6LEVELSTOAST-01-.jpg?v=638930547942730000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 529.0,
+    "list_price": 699.0,
     "on_sale": true
   },
   {
@@ -14532,27 +14553,6 @@
     "on_sale": true
   },
   {
-    "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
-    "reference": "9100060762",
-    "brand": "T-fal",
-    "category": "Sets de sartenes",
-    "description": "El Set de sartenes de la gama T-Fal Cartisian Character tiene la combinación perfecta entre durabilidad y resistencia, siendo apta para todos las planchas, excepto las de inducción. Ideal para principiantes que buscan resultados deliciosos todos los días. Esta gama fácil de usar está equipada con características mejoradas para elevar tu cocina a su máximo potencial. El sistema Thermo-Signal™ te indica la temperatura ideal para comenzar a cocinar, para resultados perfectos con total facilidad. La resistencia antiadherente del recubrimiento de titanio se combina con un diseño ergonómico para ofrecer el paquete de cocina óptimo para principiantes.",
-    "url": "https://www.t-fal.com.mx/juego-de-sartenes-20-24-28-cm-cartisian-character/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159838/9100060762_B9510484M2_SET202428CMCARTISIANCHARACTER-01-.webp?v=639184509170300000",
-    "skus": [
-      {
-        "sku_id": "1124",
-        "sku_name": "Juego de sartenes 20/24/28 cm Cartisian Character",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159838/9100060762_B9510484M2_SET202428CMCARTISIANCHARACTER-01-.webp?v=639184509170300000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1349.0,
-    "list_price": 1799.0,
-    "on_sale": true
-  },
-  {
     "name": "Freidora de Aire 6L Infrared XXL, Calentamiento Dual",
     "reference": "7211420057",
     "brand": "T-fal",
@@ -14677,27 +14677,6 @@
     "price": 59.0,
     "list_price": 59.0,
     "on_sale": false
-  },
-  {
-    "name": "Moldes y rejillas para cocinar en air fryer y hornos",
-    "reference": "1510001776",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/moldes-y-rejillas-para-cocinar-en-air-fryer-t-fal/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159570/1510001776_XA112050_ACCESORIOSEASYFRY-01-.jpg?v=639125730997870000",
-    "skus": [
-      {
-        "sku_id": "1100",
-        "sku_name": "Moldes y rejillas para cocinar en air fryer T-fal",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159570/1510001776_XA112050_ACCESORIOSEASYFRY-01-.jpg?v=639125730997870000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 629.0,
-    "list_price": 699.0,
-    "on_sale": true
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 12 y 16 litros.",
@@ -16422,27 +16401,6 @@
     "on_sale": false
   },
   {
-    "name": "Tostador Ultra Toaster 2 ranuras",
-    "reference": "8010000214",
-    "brand": "T-fal",
-    "category": "Tostadores",
-    "description": "* CUERPO DE ACERO INOXIDABLE: Fabricado con materiales de acero inoxidable que ofrecen mayor durabilidad y una apariencia moderna que combina con cualquier cocina. \n* RANURAS AMPLIAS: Sus ranuras extra anchas permiten tostar todo tipo de pan. \n* Desde rebanadas gruesas hasta panecillos o bagels. \n* Con resultados uniformes. \n* BANDEJA RECOGEMIGAS: Cuenta con una bandeja recogemigas deslizable que facilita la limpieza diaria y mantiene tu espacio libre de restos de pan. \n* 6 NIVELES DE TOSTADO: Ofrece 6 niveles de tostado ajustables para lograr el punto perfecto. \n* Sesde un dorado ligero hasta un tostado más crujiente. \n* Adaptándose a todos los gustos.",
-    "url": "https://www.t-fal.com.mx/tostador-ultra-toaster-2-ranuras-955/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157937/8010000214_TT330DMX_ULTRATOASTERINOX6LEVELSTOAST-01-.jpg?v=638930547942730000",
-    "skus": [
-      {
-        "sku_id": "965",
-        "sku_name": "Tostador Ultra Toaster 2 ranuras",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/157937/8010000214_TT330DMX_ULTRATOASTERINOX6LEVELSTOAST-01-.jpg?v=638930547942730000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 529.0,
-    "list_price": 699.0,
-    "on_sale": true
-  },
-  {
     "name": "Espresseria Manual Máquina de Café",
     "reference": "8010001049",
     "brand": "T-fal",
@@ -16548,6 +16506,27 @@
     "on_sale": false
   },
   {
+    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+    "reference": "7114900087",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
+    "skus": [
+      {
+        "sku_id": "1017",
+        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2799.0,
+    "list_price": 2799.0,
+    "on_sale": false
+  },
+  {
     "name": "Jarra para cafetera CM3218MX original de repuesto",
     "reference": "9100017766",
     "brand": "T-fal",
@@ -16608,6 +16587,27 @@
     "country": "México",
     "price": 69.0,
     "list_price": 69.0,
+    "on_sale": false
+  },
+  {
+    "name": "Freidora de Aire 8 L Easy Fry & Grill Dual",
+    "reference": "1510002723",
+    "brand": "T-fal",
+    "category": "Freidoras de aire y aceite",
+    "description": "* Descubre la versatilidad y eficiencia de la Freidora de Aire Digital Easy Fry & Grill Dual. Con tecnología avanzada, esta freidora te permite asar y cocinar una amplia variedad de alimentos utilizando sus programas automáticos y diseño innovador, y lo mejor de todo, puedes cocinar con poco o nada de aceite. Ideal para quienes buscan calidad, comodidad y resultados perfectos. * Acabado a la parrilla: Dale a tus alimentos un acabado de asado gracias a la rejilla de aluminio incorporada. * 8 programas automáticos: Prepara papas fritas, pollo, pescado, panque, carne, camarón, grill, pizza con facilidad usando los menús precargados. * Capacidad XL: Con 8.3 L de capacidad (canasta de 5.2 L y 3.1 L), temporizador de 60 minutos, hasta 200°C y potencia de 1400 W, es perfecta para grandes comidas. * Tecnología antiadherente: La rejilla de aluminio y la canastilla cuentan con recubrimiento antiadherente, asegurando que los alimentos no se peguen. * Fácil limpieza: Su diseño innovador permite una limpieza rápida y sencilla, con componentes aptos para lavavajillas.",
+    "url": "https://www.t-fal.com.mx/freidora-de-aire-8-easy-fry-i-grill-dual/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158602/1510002723_EY905N50_FREIDORA_AIRE8L_EASYFRY_GRILLDUAL-1-.jpg?v=638950337084070000",
+    "skus": [
+      {
+        "sku_id": "995",
+        "sku_name": "Freidora de Aire 8 L Easy Fry & Grill Dual",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158602/1510002723_EY905N50_FREIDORA_AIRE8L_EASYFRY_GRILLDUAL-1-.jpg?v=638950337084070000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 3989.0,
+    "list_price": 3989.0,
     "on_sale": false
   },
   {
@@ -16674,27 +16674,6 @@
     "on_sale": false
   },
   {
-    "name": "Jarra para cafetera CM223DMX original de repuesto",
-    "reference": "9100036277",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/jarra-para-cafetera-cm223dmx-original-de-repuesto/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159610/9100036277_FS-9100036277_JARRA-SOLA-CM223DMX-01.jpg?v=639131799660100000",
-    "skus": [
-      {
-        "sku_id": "1108",
-        "sku_name": "Jarra para cafetera CM223DMX original de repuesto",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159610/9100036277_FS-9100036277_JARRA-SOLA-CM223DMX-01.jpg?v=639131799660100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 139.0,
-    "list_price": 139.0,
-    "on_sale": false
-  },
-  {
     "name": "Juego de 3 Utensilios Proflex Rojos",
     "reference": "9100034882",
     "brand": "T-fal",
@@ -16711,8 +16690,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 999.0,
-    "list_price": 999.0,
+    "price": null,
+    "list_price": null,
     "on_sale": false
   },
   {
@@ -16753,8 +16732,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 369.0,
-    "list_price": 369.0,
+    "price": null,
+    "list_price": null,
     "on_sale": false
   },
   {
@@ -16797,6 +16776,27 @@
     "country": "México",
     "price": 199.0,
     "list_price": 199.0,
+    "on_sale": false
+  },
+  {
+    "name": "Jarra para cafetera CM223DMX original de repuesto",
+    "reference": "9100036277",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/jarra-para-cafetera-cm223dmx-original-de-repuesto/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159610/9100036277_FS-9100036277_JARRA-SOLA-CM223DMX-01.jpg?v=639131799660100000",
+    "skus": [
+      {
+        "sku_id": "1108",
+        "sku_name": "Jarra para cafetera CM223DMX original de repuesto",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159610/9100036277_FS-9100036277_JARRA-SOLA-CM223DMX-01.jpg?v=639131799660100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 139.0,
+    "list_price": 139.0,
     "on_sale": false
   },
   {
@@ -16905,27 +16905,6 @@
     "on_sale": true
   },
   {
-    "name": "Tabletas de Limpieza Cafeteras Krups",
-    "reference": "8010001472",
-    "brand": "Krups",
-    "category": "Accesorios Cafeteras",
-    "description": "Elimina depósitos de café y residuos grasos: Para el correcto funcionamiento de tu cafetera Full Automática, realiza un ciclo de limpieza de la máquina utilizando la pastilla limpiadora. |Esta pastilla limpia completamente la unidad de preparación y el circuito de café de tu máquina para eliminar grasas y residuos. |Esto protege tu máquina de espresso para un uso duradero y la garantía de un sabor perfecto.",
-    "url": "https://www.tefalstore.cl/tabletas-de-limpieza-cafeteras-krups/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206038/chatgpt-image-28-may-2026-02-35-30-p-m.png?v=639155901772470000",
-    "skus": [
-      {
-        "sku_id": "396",
-        "sku_name": "Tabletas de Limpieza Cafeteras Krups",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206038/chatgpt-image-28-may-2026-02-35-30-p-m.png?v=639155901772470000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 14990.0,
-    "list_price": 19990.0,
-    "on_sale": true
-  },
-  {
     "name": "Batería de Cocina Ingenio Serenity 11 Piezas Tefal",
     "reference": "2100139710",
     "brand": "Tefal",
@@ -16942,7 +16921,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
+    "price": 114990.0,
     "list_price": 144990.0,
     "on_sale": true
   },
@@ -16963,7 +16942,28 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
+    "price": 114990.0,
+    "list_price": 144990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Batería de Cocina Ingenio Serenity 11 Piezas Tefal Azul Claro",
+    "reference": "2100139604",
+    "brand": "Tefal",
+    "category": "Baterías de Cocina",
+    "description": "ELEGANCIA MULTIFUNCIONAL: De la cocina al horno, al centro de tu mesa y luego al refrigerador, Ingenio Serenity es tan hermoso como funcional.|\n\n AHORRO DE ESPACIO: Ultraligero y apilable, la bateria de cocina de Ingenio ahorra hasta 2 veces más espacio que las ollas y sartenes convencionales.|\n\nREVESTIMIENTO ANTIADHERENTE MINERALIA: Descubre un rendimiento antiadherente duradero y un deslizamiento perfecto para una cocina fácil y baja en grasa todos los días.|\n\nMANGO RESISTENTE: El mango extraíble, seguro y patentado, puede soportar hasta 10 kg (pruebas internas) y viene con una garantía de 10 años*.|\n\nBATERÍA DE COCINA DE 11 PIEZAS: Set de ollas y sartenes que incluye 2 sartenes de 22 y 28 cm, 1 wok de 26 cm, 2 cacerolas u ollas de 16 y 20 cm con tapas de vidrio, 2 tapas herméticas de 16 y 20 cm para guardar alimentos y 2 mangos Ingenio removibles.|\n\nCOMPATIBILIDAD TOTAL Y APTO PARA HORNO: Compatible con cocinas a gas, eléctricas, cerámicas e inducción, además de ser apto para horno.",
+    "url": "https://www.tefalstore.cl/bateria-de-cocina-ingenio-serenity-11-piezas-tefal-azul-claro/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206560/l827sb04-ingenio-serenity-calm-blue-11-pcs-fp22-28-sp16-20-wok26.jpg?v=639288124973830000",
+    "skus": [
+      {
+        "sku_id": "421",
+        "sku_name": "Batería de Cocina Ingenio Serenity 11 Piezas Tefal Azul Claro",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206560/l827sb04-ingenio-serenity-calm-blue-11-pcs-fp22-28-sp16-20-wok26.jpg?v=639288124973830000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 114990.0,
     "list_price": 144990.0,
     "on_sale": true
   },
@@ -17026,7 +17026,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 69990.0,
+    "price": 79990.0,
     "list_price": 109990.0,
     "on_sale": true
   },
@@ -17115,27 +17115,6 @@
     "on_sale": true
   },
   {
-    "name": "Ventilador pedestal Turbo Essential 15'' 40W Rowenta",
-    "reference": "4100000773",
-    "brand": "Rowenta",
-    "category": "Ventiladores de Pedestal",
-    "description": "\"Turbo Essential de Rowenta, el potente ventilador que brinda un flujo de aire intenso que se puede sentir desde el otro lado de tu dormitorio, ideal para toda la temporada de verano.|\nPotente flujo de aire que puedes sentir al instante, de hasta 4m/s para un flujo de aire extremadamente intenso, hasta a 7,5 m de distancia a velocidad máxima.|\nMenor consumo energético, consume menos energía que la iluminación LED**  (ventilador a velocidad mínima en comparación con la iluminación de una habitación de 15 m²).|\nFlujo de aire personalizado, elige entre las 3 velocidades para adaptar el flujo de aire, según tus necesidades. Con solo 51 dB(A), Turbo Essential es perfecto para utilizarlo mientras ves la televisión, |lees, trabajas o estudias, sin que perturbe tu tranquilidad.|\nAltura ajustable |\nDiseño duradero, fabricado con un 25% de plástico reciclado*|\nPotencia 40 W.\"",
-    "url": "https://www.tefalstore.cl/ventilador-turbo-essential-rowenta/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205485/foto-1-ventilador-negro.jpg?v=639035775163270000",
-    "skus": [
-      {
-        "sku_id": "299",
-        "sku_name": "Ventilador pedestal Turbo Essential 15'' 40W Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205485/foto-1-ventilador-negro.jpg?v=639035775163270000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 49990.0,
-    "list_price": 69990.0,
-    "on_sale": true
-  },
-  {
     "name": "Set sartenes 24/28cm Daily Cook",
     "reference": "2100123828",
     "brand": "Tefal",
@@ -17175,6 +17154,27 @@
     "country": "Chile",
     "price": 7990.0,
     "list_price": 8990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Set sartenes 20/24/26cm Easy COOK",
+    "reference": "2100123665",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "La línea Easy Cook cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras.|\nAdemás, cuenta con una base difusora que permite una conducción perfecta de calor.| Incluye tecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.|Compatible con todas las cocinas, excepto inducción.",
+    "url": "https://www.tefalstore.cl/tefal-set-sartenes-20-24-26cm-easy-cook/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206585/set-sarten-2df095a3-1bfd-439c-b92b-f654051b3896.jpg?v=639309161356030000",
+    "skus": [
+      {
+        "sku_id": "218",
+        "sku_name": "Set sartenes 20/24/26cm Easy COOK",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206585/set-sarten-2df095a3-1bfd-439c-b92b-f654051b3896.jpg?v=639309161356030000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 27990.0,
+    "list_price": 34990.0,
     "on_sale": true
   },
   {
@@ -17241,24 +17241,24 @@
     "on_sale": true
   },
   {
-    "name": "Eversharp Cuchillo con Afilador",
-    "reference": "2100119195",
-    "brand": "Tefal",
-    "category": "Cuchillos",
-    "description": "Tecnología de afilado integrada en la propia funda del cuchillo, la hoja se afila automáticamente antes y después de cada uso y con el ángulo perfecto. | Sistema de bloqueo seguro el cuchillo se mantiene intacto dentro de la funda. | Para extraerlo, simplemente tienes que presionar el mango y tirar ligeramente hacia atrás.| Este versátil cuchillo chef con una hoja de 16,5 cm está elaborado en acero inoxidable alemán, garantizando una durabilidad máxima, y satisfará todas tus necesidades de preparación diarias. | Además, con su exclusivo diseño, te encantará tenerlo en tu encimera.",
-    "url": "https://www.tefalstore.cl/tefal-eversharp-cuchillo-con-afilador/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205353/2100119195.png?v=638971712476900000",
+    "name": "Kit Limpieza Cafeteras Krups",
+    "reference": "1600005026",
+    "brand": "Krups",
+    "category": "Accesorios Cafeteras",
+    "description": "Para prolongar la vida útil de tu molinillo de café Máquina espresso y conservar el auténtico sabor de tu café.| Este kit de limpieza  incluye: 2 sobres de desincrustante con dureza del agua para eliminar los depósitos de cal que puedan afectar al sabor del café.| 10 pastillas limpiadoras y desengrasantes para eliminar residuos grasos y depósitos de café. Garantiza que se conserve el sabor de tus bebidas. (alrededor de 3 años de limpieza).| 1 cartucho de filtro para garantizar la longevidad de tu máquina. Elimina todos los rastros de cal para obtener agua purificada y un café más sabroso",
+    "url": "https://www.tefalstore.cl/kit-limpieza-krups/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205549/1600005026-1.jpg?v=639035775726370000",
     "skus": [
       {
-        "sku_id": "191",
-        "sku_name": "Eversharp Cuchillo con Afilador",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205353/2100119195.png?v=638971712476900000"
+        "sku_id": "165",
+        "sku_name": "Kit Limpieza Krups",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205549/1600005026-1.jpg?v=639035775726370000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 16990.0,
-    "list_price": 21990.0,
+    "price": 24990.0,
+    "list_price": 29990.0,
     "on_sale": true
   },
   {
@@ -17278,7 +17278,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 69990.0,
+    "price": 74990.0,
     "list_price": 104990.0,
     "on_sale": true
   },
@@ -17299,7 +17299,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 329990.0,
+    "price": 349990.0,
     "list_price": 549990.0,
     "on_sale": true
   },
@@ -17320,28 +17320,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
-    "list_price": 144990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Batería de Cocina Ingenio Serenity 11 Piezas Tefal Azul Claro",
-    "reference": "2100139604",
-    "brand": "Tefal",
-    "category": "Baterías de Cocina",
-    "description": "ELEGANCIA MULTIFUNCIONAL: De la cocina al horno, al centro de tu mesa y luego al refrigerador, Ingenio Serenity es tan hermoso como funcional.|\n\n AHORRO DE ESPACIO: Ultraligero y apilable, la bateria de cocina de Ingenio ahorra hasta 2 veces más espacio que las ollas y sartenes convencionales.|\n\nREVESTIMIENTO ANTIADHERENTE MINERALIA: Descubre un rendimiento antiadherente duradero y un deslizamiento perfecto para una cocina fácil y baja en grasa todos los días.|\n\nMANGO RESISTENTE: El mango extraíble, seguro y patentado, puede soportar hasta 10 kg (pruebas internas) y viene con una garantía de 10 años*.|\n\nBATERÍA DE COCINA DE 11 PIEZAS: Set de ollas y sartenes que incluye 2 sartenes de 22 y 28 cm, 1 wok de 26 cm, 2 cacerolas u ollas de 16 y 20 cm con tapas de vidrio, 2 tapas herméticas de 16 y 20 cm para guardar alimentos y 2 mangos Ingenio removibles.|\n\nCOMPATIBILIDAD TOTAL Y APTO PARA HORNO: Compatible con cocinas a gas, eléctricas, cerámicas e inducción, además de ser apto para horno.",
-    "url": "https://www.tefalstore.cl/bateria-de-cocina-ingenio-serenity-11-piezas-tefal-azul-claro/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206560/l827sb04-ingenio-serenity-calm-blue-11-pcs-fp22-28-sp16-20-wok26.jpg?v=639288124973830000",
-    "skus": [
-      {
-        "sku_id": "421",
-        "sku_name": "Batería de Cocina Ingenio Serenity 11 Piezas Tefal Azul Claro",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206560/l827sb04-ingenio-serenity-calm-blue-11-pcs-fp22-28-sp16-20-wok26.jpg?v=639288124973830000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 99990.0,
+    "price": 114990.0,
     "list_price": 144990.0,
     "on_sale": true
   },
@@ -17383,7 +17362,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 299990.0,
+    "price": 259990.0,
     "list_price": 399990.0,
     "on_sale": true
   },
@@ -17446,7 +17425,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 849990.0,
+    "price": 979990.0,
     "list_price": 1299990.0,
     "on_sale": true
   },
@@ -17719,7 +17698,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 229990.0,
+    "price": 219990.0,
     "list_price": 349990.0,
     "on_sale": true
   },
@@ -17803,7 +17782,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 24990.0,
+    "price": 25990.0,
     "list_price": 39990.0,
     "on_sale": true
   },
@@ -17826,27 +17805,6 @@
     "country": "Chile",
     "price": 17990.0,
     "list_price": 29990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Aspiradora Trapeadora X - Clean 4 Rowenta",
-    "reference": "2211401351",
-    "brand": "Rowenta",
-    "category": "Aspiradoras Trapeadoras",
-    "description": "LIMPIEZA 2 EN 1: Aspiradora inalámbrica en seco y húmedo que ahorra tiempo al aspirar y lavar en una sola pasada, con resultados perfectos en todo tipo de suelos duros (madera, mármol, laminado y cerámica).|\nDETECCIÓN INTELIGENTE DE SUCIEDAD: Sensor automático con indicadores de color en pantalla LED—rojo para zonas sucias y azul para zonas limpias—y ajuste automático de la velocidad de rotación del rodillo y del flujo de agua para resultados óptimos.|\nAUTONOMÍA EXTRA LARGA: Limpieza sin cables con hasta 50 minutos de duración para cubrir hasta 350 m² (*según distribución y mobiliario del hogar).|\nLIMPIEZA SIN ESFUERZO: Diseño ultraligero con rodillo autopropulsado que reduce el esfuerzo de limpieza hasta en un 75 %, con ergonomía fluida y estética moderna. |\nSISTEMA DE AUTOLIMPIEZA MANOS LIBRES: Activa la función de autolimpieza con solo presionar un botón; limpia el rodillo y déjalo secar para que esté listo en la próxima sesión.|\nLIMPIEZA DE BORDES: Cepillo lateral integrado que llega a bordes y esquinas difíciles, dejando tu hogar impecable incluso en áreas de difícil acceso.|\nSISTEMA CONSTANT CLEAN: Mantiene el flujo continuo de agua limpia hacia el rodillo mientras succiona el agua sucia hacia un segundo tanque aislado.|\nCOMPATIBILIDAD EXCELENTE: Para una limpieza profunda adicional, se puede usar con detergentes de nuestra lista de compatibilidad, incluyendo los más comunes del hogar.|\nINCLUYE EN LA CAJA: Aspiradora inalámbrica en seco y húmedo, rodillo adicional de limpieza suave, cepillo lateral, filtros de espuma secos y anti-impacto, cargador, base de carga y limpieza, cepillo de limpieza.",
-    "url": "https://www.tefalstore.cl/aspiradora-trapeadora-x---clean-4-rowenta/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204814/proyecto-nuevo-31.jpg?v=638905171812800000",
-    "skus": [
-      {
-        "sku_id": "343",
-        "sku_name": "Aspiradora Trapeadora X Clean 4 Digital Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204814/proyecto-nuevo-31.jpg?v=638905171812800000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 349990.0,
-    "list_price": 499990.0,
     "on_sale": true
   },
   {
@@ -17971,7 +17929,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 59990.0,
+    "price": 64990.0,
     "list_price": 79990.0,
     "on_sale": true
   },
@@ -18118,7 +18076,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 119990.0,
+    "price": 124990.0,
     "list_price": 154990.0,
     "on_sale": true
   },
@@ -18181,7 +18139,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
+    "price": 109990.0,
     "list_price": 179990.0,
     "on_sale": true
   },
@@ -18202,50 +18160,8 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 69990.0,
+    "price": 74990.0,
     "list_price": 109990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Set sartenes 20/24/26cm Easy COOK",
-    "reference": "2100123665",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "La línea Easy Cook cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras.|\nAdemás, cuenta con una base difusora que permite una conducción perfecta de calor.| Incluye tecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.|Compatible con todas las cocinas, excepto inducción.",
-    "url": "https://www.tefalstore.cl/tefal-set-sartenes-20-24-26cm-easy-cook/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206585/set-sarten-2df095a3-1bfd-439c-b92b-f654051b3896.jpg?v=639309161356030000",
-    "skus": [
-      {
-        "sku_id": "218",
-        "sku_name": "Set sartenes 20/24/26cm Easy COOK",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206585/set-sarten-2df095a3-1bfd-439c-b92b-f654051b3896.jpg?v=639309161356030000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 26990.0,
-    "list_price": 34990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Cafetera Espresso Intuition Preference Touch + Lechero",
-    "reference": "8010000990",
-    "brand": "Krups",
-    "category": "Cafeteras Automáticas",
-    "description": "Deja que Intuition te guíe hacia la taza de café perfecta en todo momento con la cafetera espresso automática Krups Intuition Preference+. | Con 15 bares de presión que reproducen las mismas características de un barista con boquilla de vapor para obtener la espuma perfecta.|  Con pantalla táctil a color de 3,5\"\"e indicadores de luz de color intuitivos que permiten personalizar tu máquina como sus recetas guardadas para acceder fácilmente a todas tus bebidas favoritas, incluye lechero para preparaciones en base de café y leche.| Las características mejoradas incluyen tecnología de deslizamiento inteligente para una experiencia de usuario similar a la de un teléfono inteligente.|Cuenta con la exclusiva tecnología  Krups Quattro Force, la  cual reúne  cuatro puntos importantes de funcionamiento y proceso. | Molinillo active speed: un molinillo robusto y 20% más rápido para un café molido al momento. | Prensado ultraplano: para una extracción de aroma ideal para un espresso equilibrado. | Optima presión y temperatura: con sistema thermoblock y bomba de 15 bares de presión para una extracción total de aromas y sabores. | Sistema de presión autoclean: enjuagado automático del circuito del café después de cada preparación para un mantenimiento limitado y una limpieza fácil .",
-    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-intuition-preference/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204755/8010000990.png?v=638893175719870000",
-    "skus": [
-      {
-        "sku_id": "192",
-        "sku_name": "Cafetera Espresso Intuition Preference Touch + Lechero",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204755/8010000990.png?v=638893175719870000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 649990.0,
-    "list_price": 1299990.0,
     "on_sale": true
   },
   {
@@ -18265,29 +18181,8 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 359990.0,
+    "price": 369990.0,
     "list_price": 599990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Olla a Presión Secure Compact Acero Inoxidable 6L Tefal",
-    "reference": "7114000624",
-    "brand": "Tefal",
-    "category": "Ollas a Presión",
-    "description": "¡Máxima Seguridad! Satisface todas tus necesidades culinarias con la olla a presión Secure Compact de 6L Disfruta de una cocina saludable que conserva las vitaminas y los nutrientes de tus alimentos, todo en un diseño fácil de usar que hace de la seguridad una prioridad (5 niveles de seguridad).| Con  dos niveles de presión, cocina alimentos duros o blandos en su punto.|  Sistema seguro de cierre de Tapa que permite bloquear de manera óptima la olla a presión durante el proceso de cocción.|  Compatible con todas las cocinas, incluida inducción.|  Capacidad: 6L hasta 4 personas",
-    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-secure-compact-6l/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000",
-    "skus": [
-      {
-        "sku_id": "157",
-        "sku_name": "Olla a Presión Secure Compact 6L Acero Inoxidable",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 44990.0,
-    "list_price": 59990.0,
     "on_sale": true
   },
   {
@@ -18349,7 +18244,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 84990.0,
+    "price": 89990.0,
     "list_price": 109990.0,
     "on_sale": true
   },
@@ -18370,7 +18265,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 69990.0,
+    "price": 79990.0,
     "list_price": 109990.0,
     "on_sale": true
   },
@@ -18391,7 +18286,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 299990.0,
+    "price": 319990.0,
     "list_price": 499990.0,
     "on_sale": true
   },
@@ -18412,7 +18307,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 38990.0,
+    "price": 39990.0,
     "list_price": 44990.0,
     "on_sale": true
   },
@@ -18622,7 +18517,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
+    "price": 109990.0,
     "list_price": 179990.0,
     "on_sale": true
   },
@@ -18643,8 +18538,29 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 109990.0,
+    "price": 124990.0,
     "list_price": 124990.0,
+    "on_sale": false
+  },
+  {
+    "name": "Aspiradora Trapeadora X - Clean 4 Rowenta",
+    "reference": "2211401351",
+    "brand": "Rowenta",
+    "category": "Aspiradoras Trapeadoras",
+    "description": "LIMPIEZA 2 EN 1: Aspiradora inalámbrica en seco y húmedo que ahorra tiempo al aspirar y lavar en una sola pasada, con resultados perfectos en todo tipo de suelos duros (madera, mármol, laminado y cerámica).|\nDETECCIÓN INTELIGENTE DE SUCIEDAD: Sensor automático con indicadores de color en pantalla LED—rojo para zonas sucias y azul para zonas limpias—y ajuste automático de la velocidad de rotación del rodillo y del flujo de agua para resultados óptimos.|\nAUTONOMÍA EXTRA LARGA: Limpieza sin cables con hasta 50 minutos de duración para cubrir hasta 350 m² (*según distribución y mobiliario del hogar).|\nLIMPIEZA SIN ESFUERZO: Diseño ultraligero con rodillo autopropulsado que reduce el esfuerzo de limpieza hasta en un 75 %, con ergonomía fluida y estética moderna. |\nSISTEMA DE AUTOLIMPIEZA MANOS LIBRES: Activa la función de autolimpieza con solo presionar un botón; limpia el rodillo y déjalo secar para que esté listo en la próxima sesión.|\nLIMPIEZA DE BORDES: Cepillo lateral integrado que llega a bordes y esquinas difíciles, dejando tu hogar impecable incluso en áreas de difícil acceso.|\nSISTEMA CONSTANT CLEAN: Mantiene el flujo continuo de agua limpia hacia el rodillo mientras succiona el agua sucia hacia un segundo tanque aislado.|\nCOMPATIBILIDAD EXCELENTE: Para una limpieza profunda adicional, se puede usar con detergentes de nuestra lista de compatibilidad, incluyendo los más comunes del hogar.|\nINCLUYE EN LA CAJA: Aspiradora inalámbrica en seco y húmedo, rodillo adicional de limpieza suave, cepillo lateral, filtros de espuma secos y anti-impacto, cargador, base de carga y limpieza, cepillo de limpieza.",
+    "url": "https://www.tefalstore.cl/aspiradora-trapeadora-x---clean-4-rowenta/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204814/proyecto-nuevo-31.jpg?v=638905171812800000",
+    "skus": [
+      {
+        "sku_id": "343",
+        "sku_name": "Aspiradora Trapeadora X Clean 4 Digital Rowenta",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204814/proyecto-nuevo-31.jpg?v=638905171812800000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 349990.0,
+    "list_price": 499990.0,
     "on_sale": true
   },
   {
@@ -18664,9 +18580,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 18990.0,
+    "price": 24990.0,
     "list_price": 24990.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire Easy Fry XL Surface 4L Moulinex",
@@ -18921,27 +18837,6 @@
     "on_sale": true
   },
   {
-    "name": "Set Sartenes ingenio 22/24/26 cm + mango",
-    "reference": "2100126163",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "\"De la cocina, al horno, a la mesa y al refrigerador, Ingenio es la respuesta a la versatilidad y apilabilidad de los utensilios de cocina.|\nSistema apilable para ahorrar espacio en tu cocina, mango seguro para intercambiar de sartén en sartén y de olla en olla. |\nRecubrimiento antiadherente de titanio para una mayor durabilidad. |\nCuenta con tecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. |\nTodos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, excepto las de inducción. |\nEste set de sartenes está compuesto por: Sartén 22/24/26 cm + mango\"",
-    "url": "https://www.tefalstore.cl/tefal-set-sartenes-ingenio-22-24-26-cm---mango/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206360/foto-1.jpg?v=639241505925100000",
-    "skus": [
-      {
-        "sku_id": "278",
-        "sku_name": "Set Sartenes ingenio 22/24/26 cm + mango",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206360/foto-1.jpg?v=639241505925100000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 59990.0,
-    "list_price": 84990.0,
-    "on_sale": true
-  },
-  {
     "name": "Bateria de cocina Acero Inoxidable Elementary 7 PCS Tefal",
     "reference": "2100102570",
     "brand": "Tefal",
@@ -18984,27 +18879,6 @@
     "on_sale": true
   },
   {
-    "name": "Bateria de cocina Antiadherente Easy Care 20 PCS Rojo Tefal",
-    "reference": "2100124693",
-    "brand": "Tefal",
-    "category": "Baterías de Cocina",
-    "description": "Revestimiento de titanio de alta calidad ofrece un rendimiento antiadherente excepcional.|\nBase de difusión que garantiza una distribución uniforme del calor para obtener resultados homogéneos.|\nIndicador de calor Thermo-Signal, cambia de color cuando sartén se encuentra en una temperatura óptima para comenzar a cocinar.|\nCompatible con todas las cocinas, excepto las de inducción.|\nLibre de PFOA, sin cadmio y sin plomo.|\nSet de 20 piezas: Sartén 12/20/ 24 cm, Olla 24cm, Plancha 26x26cm, guisera 30cm, cucharas medidoras y cucharones",
-    "url": "https://www.tefalstore.cl/tefal-bateria-de-cocina-20-piezas-easy-care-rojo/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206350/1.jpg?v=639241505748400000",
-    "skus": [
-      {
-        "sku_id": "260",
-        "sku_name": "Bateria de cocina Antiadherente Easy Care 20 PCS Rojo",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206350/1.jpg?v=639241505748400000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 89990.0,
-    "list_price": 139990.0,
-    "on_sale": true
-  },
-  {
     "name": "Bateria de cocina Antiadherente Super cook 12 PCS Tefal",
     "reference": "2100124204",
     "brand": "Tefal",
@@ -19021,7 +18895,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 89990.0,
+    "price": 99990.0,
     "list_price": 129990.0,
     "on_sale": true
   },
@@ -19042,7 +18916,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 64990.0,
+    "price": 69990.0,
     "list_price": 99990.0,
     "on_sale": true
   },
@@ -19063,7 +18937,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 22990.0,
+    "price": 23990.0,
     "list_price": 29990.0,
     "on_sale": true
   },
@@ -19126,8 +19000,29 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 84990.0,
+    "price": 89990.0,
     "list_price": 129990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Olla a Presión Secure Compact Acero Inoxidable 6L Tefal",
+    "reference": "7114000624",
+    "brand": "Tefal",
+    "category": "Ollas a Presión",
+    "description": "¡Máxima Seguridad! Satisface todas tus necesidades culinarias con la olla a presión Secure Compact de 6L Disfruta de una cocina saludable que conserva las vitaminas y los nutrientes de tus alimentos, todo en un diseño fácil de usar que hace de la seguridad una prioridad (5 niveles de seguridad).| Con  dos niveles de presión, cocina alimentos duros o blandos en su punto.|  Sistema seguro de cierre de Tapa que permite bloquear de manera óptima la olla a presión durante el proceso de cocción.|  Compatible con todas las cocinas, incluida inducción.|  Capacidad: 6L hasta 4 personas",
+    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-secure-compact-6l/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000",
+    "skus": [
+      {
+        "sku_id": "157",
+        "sku_name": "Olla a Presión Secure Compact 6L Acero Inoxidable",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206158/7114900067-01.jpg?v=639240621864200000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 44990.0,
+    "list_price": 59990.0,
     "on_sale": true
   },
   {
@@ -19168,8 +19063,29 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 499990.0,
+    "price": 519990.0,
     "list_price": 999990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sartén 20 cm Super Cook",
+    "reference": "2100123983",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "\"La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras.|\nPosee una base difusora que permite una conducción perfecta de calor.|\nNo solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.|\nCompatible con todo tipo de cocinas, excepto inducción.\"",
+    "url": "https://www.tefalstore.cl/tefal-sarten-20-cm-super-cook/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205571/sarten-20cm-super-cook-g6.jpg?v=639044342524270000",
+    "skus": [
+      {
+        "sku_id": "89",
+        "sku_name": "Sartén 20 cm Aluminio Super Cook Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205571/sarten-20cm-super-cook-g6.jpg?v=639044342524270000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 11990.0,
+    "list_price": 14990.0,
     "on_sale": true
   },
   {
@@ -19189,29 +19105,8 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 24990.0,
+    "price": 25990.0,
     "list_price": 32990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Bateria de cocina Antiadherente Platinum Negro 12 Piezas Tefal",
-    "reference": "2100110382",
-    "brand": "Tefal",
-    "category": "Baterías de Cocina",
-    "description": "Es un juego de ollas y sartenes de cocina aptas para toda fuente de calor, excepto de inducción, ideal para principiantes que buscan resultados deliciosos todos los días. |\nEste juego es muy fácil de usar, ya que está equipado con características mejoradas para llevar tu cocina a su máximo potencial. |\nGracias a su antiadherente Easy Plus y al combinarse con su diseño ergonómico, obtienes el paquete más completo de cocina, ideal para cocineros principiantes. | \nIncluye: Sartenes de 20/24/28 cm, Cacerola 14 cm con tapa, Guisera 24 cm con tapa, Olla 24 cm con tapa, Cucharón, Cuchara y Espátula.",
-    "url": "https://www.tefalstore.cl/tefal-bateria-de-cocina-12-piezas-platinium-black/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206422/2100110382.png?v=639241506795930000",
-    "skus": [
-      {
-        "sku_id": "48",
-        "sku_name": "Bateria de cocina Antiadherente Platinum Negro 12 Piezas",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206422/2100110382.png?v=639241506795930000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 79990.0,
-    "list_price": 124990.0,
     "on_sale": true
   },
   {
@@ -19236,24 +19131,45 @@
     "on_sale": true
   },
   {
-    "name": "Licuadora Portátil Light Mix Amarillo 0,3L Moulinex",
-    "reference": "8010001303",
-    "brand": "Moulinex",
-    "category": "Licuadoras",
-    "description": "LLÉVALO A TODAS PARTES: La licuadora portátil ligera, compacta y fácil de transportar, con asa de silicona suave y capacidad de 300 ml—ideal para mezclar y beber en el parque, en el gimnasio o donde quieras.|\nPOTENTE PERO SILENCIOSA: Mezcla de alto rendimiento y silenciosa—para resultados sobresalientes y sin molestias en solo 40 segundos, gracias a dos cuchillas de acero inoxidable de alta calidad.|\nMUCHO MÁS QUE BATIDOS: Más que una licuadora de batidos, prepara desde batidos de proteínas y sopas frías hasta deliciosos dips, salsas y aderezos—todos llenos de vitaminas y nutrientes.|\nFIABLE: El vaso totalmente hermético de 300 ml está diseñado en Tritan irrompible—llévalo en tu bolso con total tranquilidad.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—parte de nuestro compromiso de proteger el medioambiente y reducir residuos.|\nAUTONOMÍA DURADERA: Disfruta hasta 11 ciclos de mezcla por carga gracias a una batería de litio-ion de 1.200 mAh de alta calidad y un cable de carga incluido con conector magnético y salida USB.|\nSIN ESFUERZO: Simplemente añade tus ingredientes con un poco de agua o leche, luego presiona el botón de encendido dos veces—Lightmix se detiene automáticamente después de 40 segundos.|\nFÁCIL DE LIMPIAR: Solo llena con agua y una gota de detergente, inicia el ciclo de mezcla y listo—o para una limpieza más profunda, disfruta de cuchillas desmontables y un vaso apto para lavavajillas.|\nSEGURO: Lightmix solo funciona cuando su tapa está correctamente enroscada, garantizando total seguridad para ti y tus seres queridos.|\nQUÉ INCLUYE LA CAJA: Base del motor Lightmix con 2 cuchillas de acero inoxidable, vaso Tritan On-the-Go de 300 ml, cable de carga USB con conector magnético.",
-    "url": "https://www.tefalstore.cl/licuadora-portatil-light-mix-amarillo-0-3l-moulinex/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206001/mesa-de-trabajo-9.jpg?v=639143848866570000",
+    "name": "Aspiradora de Arrastre Compact Power XXL Animal Kit 900W Rowenta",
+    "reference": "7211005063",
+    "brand": "Rowenta",
+    "category": "Aspiradoras de Arrastre",
+    "description": "RENDIMIENTO XXL DE LIMPIEZA: Una aspiradora sin bolsa que ofrece una succión impresionante gracias a la avanzada tecnología ciclónica y a un motor de bajo consumo de 900 W máx.* para resultados de limpieza perfectos (*según (UE) N°666/2013).| CAPACIDAD XXL: Una impresionante capacidad de 2,5 L que cubre todo tipo de espacios habitables, en una aspiradora de trineo que brinda mayor autonomía y comodidad.| DISEÑO COMPACTO: Un diseño estilizado y un formato sin bolsa altamente compacto para máxima comodidad, limpieza más fluida y fácil almacenamiento, asegurando un encaje sin esfuerzo en la mayoría de armarios y alacenas.| FILTRACIÓN EXCEPCIONAL: Un sistema de filtración de 3 niveles que garantiza una separación excepcional del aire y el polvo día tras día, capturando más del 99,98% de las partículas de polvo para un entorno hogareño puro y saludable.| REPARABILIDAD DE 15 AÑOS: Reparaciones de bajo costo y entrega rápida desde 6200 centros de servicio en todo el mundo, como parte de nuestro compromiso de proteger el medio ambiente y reducir los residuos.| COBERTURA DE SUPERFICIES GRANDES: El amplio radio de limpieza de 8,80 m cubre espacios habitables de gran tamaño sin necesidad de desenchufar, para un confort y comodidad totales.| DEPÓSITO DE POLVO DE FÁCIL VACIADO: Disfruta de una experiencia de aspirado más fluida gracias a un depósito de polvo fácil de retirar, vaciar y limpiar.| CONTENIDO DE LA CAJA: Aspiradora Compact Power XXL, cepillo para parquet, mini cepillo turbo, herramienta 2 en 1 para ranuras.",
+    "url": "https://www.tefalstore.cl/aspiradora-de-arrastre-compact-power-xxl-brown-900w-rowenta/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205659/01-portada-3.png?v=639065875633800000",
     "skus": [
       {
-        "sku_id": "405",
-        "sku_name": "Licuadora Portátil Light Mix Amarillo 0,3L Moulinex",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206001/mesa-de-trabajo-9.jpg?v=639143848866570000"
+        "sku_id": "379",
+        "sku_name": "Aspiradora de Arrastre Compact Power XXL Animal Kit 900W Rowenta",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205659/01-portada-3.png?v=639065875633800000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 39990.0,
-    "list_price": 49990.0,
+    "price": 89990.0,
+    "list_price": 109990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
+    "reference": "8010001435",
+    "brand": "Krups",
+    "category": "Cafeteras Automáticas",
+    "description": "SABOR PERFECTO: 6 bebidas únicas de café y latte elaboradas con granos de café recién molidos, optimizadas por las tecnologías Barista Inside y Milk Maestro para garantizar una calidad excepcional.|\nTECNOLOGÍA MILK MAESTRO: Máquina de café automática equipada con tecnología exclusiva que ofrece espuma caliente perfecta con solo un toque—para preparar cafés y lattes con calidad de barista de forma sencilla.|\nFÁCIL DE USAR Y PERSONALIZAR: Selección directa de bebidas y acceso sencillo a los ajustes—elige el volumen, la intensidad y la cantidad de espuma caliente, desde ligera hasta generosa.|\nFÁCIL DE LIMPIAR: Proceso de limpieza automática completo tres veces al año con pastilla limpiadora, para una limpieza sin esfuerzo.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\n100 % APTA PARA LAVAVAJILLAS: Además de la limpieza automática, todas las piezas del recipiente de leche son desmontables y aptas para lavavajillas, lo que garantiza una limpieza sencilla, higiene perfecta y resultados deliciosos—taza tras taza.|\nMANTENIMIENTO FÁCIL: La cafetera automática te guía mediante alertas luminosas.|\nDISEÑO COMPACTO: Diseño que ahorra espacio y se adapta discretamente a cualquier lugar.|\nCONTENIDO DE LA CAJA: Máquina de café automática Sensation Milk, recipiente de leche Milk Maestro, 10 pastillas limpiadoras, 4 descalcificadores, 2 cartuchos de filtro.",
+    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-full-auto-sensation-milk---kit-accesorios/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000",
+    "skus": [
+      {
+        "sku_id": "376",
+        "sku_name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 549990.0,
+    "list_price": 699990.0,
     "on_sale": true
   },
   {
@@ -19275,6 +19191,27 @@
     "country": "Chile",
     "price": 36990.0,
     "list_price": 49990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Jarra Térmica Ponza 1,9L Blanco Tefal",
+    "reference": "3100518605",
+    "brand": "Tefal",
+    "category": "Contenedores de Alimentos y Bebidas",
+    "description": "Termo de aire ultra moderno y elegante para servir café a grandes grupos|\nTecnología Comfort Press que permite un servicio sin esfuerzo con un volumen generoso por bombeo, brindando control total sobre la cantidad|\nEstética versátil y estilizada que se integra perfectamente en cualquier entorno|\nCaracterísticas prácticas para facilitar la limpieza, el llenado, el transporte y el almacenamiento, incluyendo bandeja antigoteo removible y asa de fácil transporte|\nMantiene las bebidas a la temperatura perfecta: líquidos calientes hasta por 12 horas y fríos hasta por 24 horas|\nCapacidad ideal de 1,9 litros, perfecta para una amplia variedad de ocasiones\"",
+    "url": "https://www.tefalstore.cl/jarra-termica-ponza-1-9l-blanco-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000",
+    "skus": [
+      {
+        "sku_id": "362",
+        "sku_name": "Termo Sifón Ponza 1,9L Blanco Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 24990.0,
+    "list_price": 33490.0,
     "on_sale": true
   },
   {
@@ -19341,6 +19278,27 @@
     "on_sale": true
   },
   {
+    "name": "Bateria de cocina Antiadherente Easy Care 20 PCS Rojo Tefal",
+    "reference": "2100124693",
+    "brand": "Tefal",
+    "category": "Baterías de Cocina",
+    "description": "Revestimiento de titanio de alta calidad ofrece un rendimiento antiadherente excepcional.|\nBase de difusión que garantiza una distribución uniforme del calor para obtener resultados homogéneos.|\nIndicador de calor Thermo-Signal, cambia de color cuando sartén se encuentra en una temperatura óptima para comenzar a cocinar.|\nCompatible con todas las cocinas, excepto las de inducción.|\nLibre de PFOA, sin cadmio y sin plomo.|\nSet de 20 piezas: Sartén 12/20/ 24 cm, Olla 24cm, Plancha 26x26cm, guisera 30cm, cucharas medidoras y cucharones",
+    "url": "https://www.tefalstore.cl/tefal-bateria-de-cocina-20-piezas-easy-care-rojo/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206350/1.jpg?v=639241505748400000",
+    "skus": [
+      {
+        "sku_id": "260",
+        "sku_name": "Bateria de cocina Antiadherente Easy Care 20 PCS Rojo",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206350/1.jpg?v=639241505748400000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 99990.0,
+    "list_price": 139990.0,
+    "on_sale": true
+  },
+  {
     "name": "Plancha de Vapor Focus Excel Rowenta",
     "reference": "1830031671",
     "brand": "Rowenta",
@@ -19357,7 +19315,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 56990.0,
+    "price": 59990.0,
     "list_price": 79990.0,
     "on_sale": true
   },
@@ -19425,24 +19383,24 @@
     "on_sale": true
   },
   {
-    "name": "Sartén 20 cm Super Cook",
-    "reference": "2100123983",
+    "name": "Bateria de cocina Antiadherente Platinum Negro 12 Piezas Tefal",
+    "reference": "2100110382",
     "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "\"La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras.|\nPosee una base difusora que permite una conducción perfecta de calor.|\nNo solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.|\nCompatible con todo tipo de cocinas, excepto inducción.\"",
-    "url": "https://www.tefalstore.cl/tefal-sarten-20-cm-super-cook/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205571/sarten-20cm-super-cook-g6.jpg?v=639044342524270000",
+    "category": "Baterías de Cocina",
+    "description": "Es un juego de ollas y sartenes de cocina aptas para toda fuente de calor, excepto de inducción, ideal para principiantes que buscan resultados deliciosos todos los días. |\nEste juego es muy fácil de usar, ya que está equipado con características mejoradas para llevar tu cocina a su máximo potencial. |\nGracias a su antiadherente Easy Plus y al combinarse con su diseño ergonómico, obtienes el paquete más completo de cocina, ideal para cocineros principiantes. | \nIncluye: Sartenes de 20/24/28 cm, Cacerola 14 cm con tapa, Guisera 24 cm con tapa, Olla 24 cm con tapa, Cucharón, Cuchara y Espátula.",
+    "url": "https://www.tefalstore.cl/tefal-bateria-de-cocina-12-piezas-platinium-black/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206422/2100110382.png?v=639241506795930000",
     "skus": [
       {
-        "sku_id": "89",
-        "sku_name": "Sartén 20 cm Aluminio Super Cook Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205571/sarten-20cm-super-cook-g6.jpg?v=639044342524270000"
+        "sku_id": "48",
+        "sku_name": "Bateria de cocina Antiadherente Platinum Negro 12 Piezas",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206422/2100110382.png?v=639241506795930000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 11990.0,
-    "list_price": 14990.0,
+    "price": 89990.0,
+    "list_price": 124990.0,
     "on_sale": true
   },
   {
@@ -19467,27 +19425,6 @@
     "on_sale": true
   },
   {
-    "name": "Máquina de Sopa Easy Soup 1,2L Moulinex",
-    "reference": "7211002728",
-    "brand": "Moulinex",
-    "category": "Máquinas de Sopa",
-    "description": "Ahorra tiempo en la cocina, usa la Easy Soup de Moulinex para cocinar las más deliciosas sopas y compotas caseras. | Sencilla y rápida, tus preparaciones en 2 clics. | Cuenta con programas automáticos para preparar cremas, sopas, compotas y preparaciones frías. | Gran capacidad total de 1,2 litros. | Cuenta con la mejor tecnología de aislamiento de temperaturas.",
-    "url": "https://www.tefalstore.cl/moulinex-maquina-de-sopa-easy-soup/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205282/7211002728.jpg?v=638943151941300000",
-    "skus": [
-      {
-        "sku_id": "3",
-        "sku_name": "Máquina de Sopa Easy Soup",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205282/7211002728.jpg?v=638943151941300000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 69990.0,
-    "list_price": 99990.0,
-    "on_sale": true
-  },
-  {
     "name": "Bateria De Cocina Ceramica Antiadherente Bright 7 PCS Azul Tefal",
     "reference": "2100140784",
     "brand": "Tefal",
@@ -19504,9 +19441,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 99990.0,
+    "price": 144990.0,
     "list_price": 144990.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Cafetera Espresso Evidence Hot & Cold Krups",
@@ -19527,6 +19464,48 @@
     "country": "Chile",
     "price": 799990.0,
     "list_price": 999990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Licuadora Portátil Light Mix Amarillo 0,3L Moulinex",
+    "reference": "8010001303",
+    "brand": "Moulinex",
+    "category": "Licuadoras",
+    "description": "LLÉVALO A TODAS PARTES: La licuadora portátil ligera, compacta y fácil de transportar, con asa de silicona suave y capacidad de 300 ml—ideal para mezclar y beber en el parque, en el gimnasio o donde quieras.|\nPOTENTE PERO SILENCIOSA: Mezcla de alto rendimiento y silenciosa—para resultados sobresalientes y sin molestias en solo 40 segundos, gracias a dos cuchillas de acero inoxidable de alta calidad.|\nMUCHO MÁS QUE BATIDOS: Más que una licuadora de batidos, prepara desde batidos de proteínas y sopas frías hasta deliciosos dips, salsas y aderezos—todos llenos de vitaminas y nutrientes.|\nFIABLE: El vaso totalmente hermético de 300 ml está diseñado en Tritan irrompible—llévalo en tu bolso con total tranquilidad.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—parte de nuestro compromiso de proteger el medioambiente y reducir residuos.|\nAUTONOMÍA DURADERA: Disfruta hasta 11 ciclos de mezcla por carga gracias a una batería de litio-ion de 1.200 mAh de alta calidad y un cable de carga incluido con conector magnético y salida USB.|\nSIN ESFUERZO: Simplemente añade tus ingredientes con un poco de agua o leche, luego presiona el botón de encendido dos veces—Lightmix se detiene automáticamente después de 40 segundos.|\nFÁCIL DE LIMPIAR: Solo llena con agua y una gota de detergente, inicia el ciclo de mezcla y listo—o para una limpieza más profunda, disfruta de cuchillas desmontables y un vaso apto para lavavajillas.|\nSEGURO: Lightmix solo funciona cuando su tapa está correctamente enroscada, garantizando total seguridad para ti y tus seres queridos.|\nQUÉ INCLUYE LA CAJA: Base del motor Lightmix con 2 cuchillas de acero inoxidable, vaso Tritan On-the-Go de 300 ml, cable de carga USB con conector magnético.",
+    "url": "https://www.tefalstore.cl/licuadora-portatil-light-mix-amarillo-0-3l-moulinex/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206001/mesa-de-trabajo-9.jpg?v=639143848866570000",
+    "skus": [
+      {
+        "sku_id": "405",
+        "sku_name": "Licuadora Portátil Light Mix Amarillo 0,3L Moulinex",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206001/mesa-de-trabajo-9.jpg?v=639143848866570000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 39990.0,
+    "list_price": 49990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sartén 28cm Excellence Cerámica Fusioncore Tefal",
+    "reference": "2100137574",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
+    "url": "https://www.tefalstore.cl/sarten-28cm-excellence-ceramica-fusioncore-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206278/01-portada.jpg?v=639202419302700000",
+    "skus": [
+      {
+        "sku_id": "390",
+        "sku_name": "Sartén 28 cm Excellence Cerámica Fusioncore Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206278/01-portada.jpg?v=639202419302700000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 37990.0,
+    "list_price": 46990.0,
     "on_sale": true
   },
   {
@@ -19635,27 +19614,6 @@
     "on_sale": true
   },
   {
-    "name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
-    "reference": "8010001435",
-    "brand": "Krups",
-    "category": "Cafeteras Automáticas",
-    "description": "SABOR PERFECTO: 6 bebidas únicas de café y latte elaboradas con granos de café recién molidos, optimizadas por las tecnologías Barista Inside y Milk Maestro para garantizar una calidad excepcional.|\nTECNOLOGÍA MILK MAESTRO: Máquina de café automática equipada con tecnología exclusiva que ofrece espuma caliente perfecta con solo un toque—para preparar cafés y lattes con calidad de barista de forma sencilla.|\nFÁCIL DE USAR Y PERSONALIZAR: Selección directa de bebidas y acceso sencillo a los ajustes—elige el volumen, la intensidad y la cantidad de espuma caliente, desde ligera hasta generosa.|\nFÁCIL DE LIMPIAR: Proceso de limpieza automática completo tres veces al año con pastilla limpiadora, para una limpieza sin esfuerzo.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\n100 % APTA PARA LAVAVAJILLAS: Además de la limpieza automática, todas las piezas del recipiente de leche son desmontables y aptas para lavavajillas, lo que garantiza una limpieza sencilla, higiene perfecta y resultados deliciosos—taza tras taza.|\nMANTENIMIENTO FÁCIL: La cafetera automática te guía mediante alertas luminosas.|\nDISEÑO COMPACTO: Diseño que ahorra espacio y se adapta discretamente a cualquier lugar.|\nCONTENIDO DE LA CAJA: Máquina de café automática Sensation Milk, recipiente de leche Milk Maestro, 10 pastillas limpiadoras, 4 descalcificadores, 2 cartuchos de filtro.",
-    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-full-auto-sensation-milk---kit-accesorios/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000",
-    "skus": [
-      {
-        "sku_id": "376",
-        "sku_name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 499990.0,
-    "list_price": 699990.0,
-    "on_sale": true
-  },
-  {
     "name": "Cuchillo de chef Eversharp Pro Con Afilador + Taco Tefal",
     "reference": "2100139799",
     "brand": "Tefal",
@@ -19714,7 +19672,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 19990.0,
+    "price": 26990.0,
     "list_price": 29990.0,
     "on_sale": true
   },
@@ -19735,30 +19693,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 26990.0,
+    "price": 39990.0,
     "list_price": 39990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Jarra Térmica Ponza 1,9L Blanco Tefal",
-    "reference": "3100518605",
-    "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "Termo de aire ultra moderno y elegante para servir café a grandes grupos|\nTecnología Comfort Press que permite un servicio sin esfuerzo con un volumen generoso por bombeo, brindando control total sobre la cantidad|\nEstética versátil y estilizada que se integra perfectamente en cualquier entorno|\nCaracterísticas prácticas para facilitar la limpieza, el llenado, el transporte y el almacenamiento, incluyendo bandeja antigoteo removible y asa de fácil transporte|\nMantiene las bebidas a la temperatura perfecta: líquidos calientes hasta por 12 horas y fríos hasta por 24 horas|\nCapacidad ideal de 1,9 litros, perfecta para una amplia variedad de ocasiones\"",
-    "url": "https://www.tefalstore.cl/jarra-termica-ponza-1-9l-blanco-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000",
-    "skus": [
-      {
-        "sku_id": "362",
-        "sku_name": "Termo Sifón Ponza 1,9L Blanco Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205880/01.png?v=639117016796730000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 24990.0,
-    "list_price": 33490.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Powermix 5V Blanca Moulinex",
@@ -20071,7 +20008,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 24990.0,
+    "price": 25990.0,
     "list_price": 32990.0,
     "on_sale": true
   },
@@ -20092,7 +20029,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 39990.0,
+    "price": 44990.0,
     "list_price": 79990.0,
     "on_sale": true
   },
@@ -20176,7 +20113,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 89990.0,
+    "price": 99990.0,
     "list_price": 139990.0,
     "on_sale": true
   },
@@ -20281,7 +20218,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 59990.0,
+    "price": 64990.0,
     "list_price": 89990.0,
     "on_sale": true
   },
@@ -20302,7 +20239,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 129990.0,
+    "price": 139990.0,
     "list_price": 169990.0,
     "on_sale": true
   },
@@ -20323,7 +20260,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 64990.0,
+    "price": 69990.0,
     "list_price": 94990.0,
     "on_sale": true
   },
@@ -20344,7 +20281,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 18990.0,
+    "price": 22990.0,
     "list_price": 24990.0,
     "on_sale": true
   },
@@ -20449,7 +20386,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 359990.0,
+    "price": 369990.0,
     "list_price": 599990.0,
     "on_sale": true
   },
@@ -20512,9 +20449,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 49990.0,
+    "price": 99990.0,
     "list_price": 99990.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Powermix 8V + Pulse 550W Moulinex",
@@ -20554,9 +20491,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 49990.0,
+    "price": 69990.0,
     "list_price": 69990.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Kit de pastelería Cuisine Companion XL",
@@ -20575,9 +20512,9 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 49990.0,
+    "price": 89990.0,
     "list_price": 89990.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Licuadora Blendforce 5V + Pulse 800W Moulinex",
@@ -20638,7 +20575,7 @@
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 34990.0,
+    "price": 39990.0,
     "list_price": 49990.0,
     "on_sale": true
   },
@@ -20664,6 +20601,27 @@
     "on_sale": true
   },
   {
+    "name": "Máquina de Sopa Easy Soup 1,2L Moulinex",
+    "reference": "7211002728",
+    "brand": "Moulinex",
+    "category": "Máquinas de Sopa",
+    "description": "Ahorra tiempo en la cocina, usa la Easy Soup de Moulinex para cocinar las más deliciosas sopas y compotas caseras. | Sencilla y rápida, tus preparaciones en 2 clics. | Cuenta con programas automáticos para preparar cremas, sopas, compotas y preparaciones frías. | Gran capacidad total de 1,2 litros. | Cuenta con la mejor tecnología de aislamiento de temperaturas.",
+    "url": "https://www.tefalstore.cl/moulinex-maquina-de-sopa-easy-soup/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205282/7211002728.jpg?v=638943151941300000",
+    "skus": [
+      {
+        "sku_id": "3",
+        "sku_name": "Máquina de Sopa Easy Soup",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205282/7211002728.jpg?v=638943151941300000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 69990.0,
+    "list_price": 99990.0,
+    "on_sale": true
+  },
+  {
     "name": "Bateria de cocina Acero Inoxidable Duetto 11 Piezas Tefal",
     "reference": "2100145345",
     "brand": "Tefal",
@@ -20682,6 +20640,48 @@
     "country": "Chile",
     "price": 149990.0,
     "list_price": 149990.0,
+    "on_sale": false
+  },
+  {
+    "name": "Tabletas de Limpieza Cafeteras Krups",
+    "reference": "8010001472",
+    "brand": "Krups",
+    "category": "Accesorios Cafeteras",
+    "description": "Elimina depósitos de café y residuos grasos: Para el correcto funcionamiento de tu cafetera Full Automática, realiza un ciclo de limpieza de la máquina utilizando la pastilla limpiadora. |Esta pastilla limpia completamente la unidad de preparación y el circuito de café de tu máquina para eliminar grasas y residuos. |Esto protege tu máquina de espresso para un uso duradero y la garantía de un sabor perfecto.",
+    "url": "https://www.tefalstore.cl/tabletas-de-limpieza-cafeteras-krups/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206038/chatgpt-image-28-may-2026-02-35-30-p-m.png?v=639155901772470000",
+    "skus": [
+      {
+        "sku_id": "396",
+        "sku_name": "Tabletas de Limpieza Cafeteras Krups",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206038/chatgpt-image-28-may-2026-02-35-30-p-m.png?v=639155901772470000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 19990.0,
+    "list_price": 19990.0,
+    "on_sale": false
+  },
+  {
+    "name": "Ventilador pedestal Turbo Essential 15'' 40W Rowenta",
+    "reference": "4100000773",
+    "brand": "Rowenta",
+    "category": "Ventiladores de Pedestal",
+    "description": "\"Turbo Essential de Rowenta, el potente ventilador que brinda un flujo de aire intenso que se puede sentir desde el otro lado de tu dormitorio, ideal para toda la temporada de verano.|\nPotente flujo de aire que puedes sentir al instante, de hasta 4m/s para un flujo de aire extremadamente intenso, hasta a 7,5 m de distancia a velocidad máxima.|\nMenor consumo energético, consume menos energía que la iluminación LED**  (ventilador a velocidad mínima en comparación con la iluminación de una habitación de 15 m²).|\nFlujo de aire personalizado, elige entre las 3 velocidades para adaptar el flujo de aire, según tus necesidades. Con solo 51 dB(A), Turbo Essential es perfecto para utilizarlo mientras ves la televisión, |lees, trabajas o estudias, sin que perturbe tu tranquilidad.|\nAltura ajustable |\nDiseño duradero, fabricado con un 25% de plástico reciclado*|\nPotencia 40 W.\"",
+    "url": "https://www.tefalstore.cl/ventilador-turbo-essential-rowenta/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205485/foto-1-ventilador-negro.jpg?v=639035775163270000",
+    "skus": [
+      {
+        "sku_id": "299",
+        "sku_name": "Ventilador pedestal Turbo Essential 15'' 40W Rowenta",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205485/foto-1-ventilador-negro.jpg?v=639035775163270000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 69990.0,
+    "list_price": 69990.0,
     "on_sale": false
   },
   {
@@ -20727,24 +20727,24 @@
     "on_sale": false
   },
   {
-    "name": "Kit Limpieza Cafeteras Krups",
-    "reference": "1600005026",
-    "brand": "Krups",
-    "category": "Accesorios Cafeteras",
-    "description": "Para prolongar la vida útil de tu molinillo de café Máquina espresso y conservar el auténtico sabor de tu café.| Este kit de limpieza  incluye: 2 sobres de desincrustante con dureza del agua para eliminar los depósitos de cal que puedan afectar al sabor del café.| 10 pastillas limpiadoras y desengrasantes para eliminar residuos grasos y depósitos de café. Garantiza que se conserve el sabor de tus bebidas. (alrededor de 3 años de limpieza).| 1 cartucho de filtro para garantizar la longevidad de tu máquina. Elimina todos los rastros de cal para obtener agua purificada y un café más sabroso",
-    "url": "https://www.tefalstore.cl/kit-limpieza-krups/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205549/1600005026-1.jpg?v=639035775726370000",
+    "name": "Eversharp Cuchillo con Afilador",
+    "reference": "2100119195",
+    "brand": "Tefal",
+    "category": "Cuchillos",
+    "description": "Tecnología de afilado integrada en la propia funda del cuchillo, la hoja se afila automáticamente antes y después de cada uso y con el ángulo perfecto. | Sistema de bloqueo seguro el cuchillo se mantiene intacto dentro de la funda. | Para extraerlo, simplemente tienes que presionar el mango y tirar ligeramente hacia atrás.| Este versátil cuchillo chef con una hoja de 16,5 cm está elaborado en acero inoxidable alemán, garantizando una durabilidad máxima, y satisfará todas tus necesidades de preparación diarias. | Además, con su exclusivo diseño, te encantará tenerlo en tu encimera.",
+    "url": "https://www.tefalstore.cl/tefal-eversharp-cuchillo-con-afilador/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205353/2100119195.png?v=638971712476900000",
     "skus": [
       {
-        "sku_id": "165",
-        "sku_name": "Kit Limpieza Krups",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205549/1600005026-1.jpg?v=639035775726370000"
+        "sku_id": "191",
+        "sku_name": "Eversharp Cuchillo con Afilador",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205353/2100119195.png?v=638971712476900000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 29990.0,
-    "list_price": 29990.0,
+    "price": 21990.0,
+    "list_price": 21990.0,
     "on_sale": false
   },
   {
@@ -20811,24 +20811,24 @@
     "on_sale": false
   },
   {
-    "name": "Aspiradora de Arrastre Compact Power XXL Animal Kit 900W Rowenta",
-    "reference": "7211005063",
-    "brand": "Rowenta",
-    "category": "Aspiradoras de Arrastre",
-    "description": "RENDIMIENTO XXL DE LIMPIEZA: Una aspiradora sin bolsa que ofrece una succión impresionante gracias a la avanzada tecnología ciclónica y a un motor de bajo consumo de 900 W máx.* para resultados de limpieza perfectos (*según (UE) N°666/2013).| CAPACIDAD XXL: Una impresionante capacidad de 2,5 L que cubre todo tipo de espacios habitables, en una aspiradora de trineo que brinda mayor autonomía y comodidad.| DISEÑO COMPACTO: Un diseño estilizado y un formato sin bolsa altamente compacto para máxima comodidad, limpieza más fluida y fácil almacenamiento, asegurando un encaje sin esfuerzo en la mayoría de armarios y alacenas.| FILTRACIÓN EXCEPCIONAL: Un sistema de filtración de 3 niveles que garantiza una separación excepcional del aire y el polvo día tras día, capturando más del 99,98% de las partículas de polvo para un entorno hogareño puro y saludable.| REPARABILIDAD DE 15 AÑOS: Reparaciones de bajo costo y entrega rápida desde 6200 centros de servicio en todo el mundo, como parte de nuestro compromiso de proteger el medio ambiente y reducir los residuos.| COBERTURA DE SUPERFICIES GRANDES: El amplio radio de limpieza de 8,80 m cubre espacios habitables de gran tamaño sin necesidad de desenchufar, para un confort y comodidad totales.| DEPÓSITO DE POLVO DE FÁCIL VACIADO: Disfruta de una experiencia de aspirado más fluida gracias a un depósito de polvo fácil de retirar, vaciar y limpiar.| CONTENIDO DE LA CAJA: Aspiradora Compact Power XXL, cepillo para parquet, mini cepillo turbo, herramienta 2 en 1 para ranuras.",
-    "url": "https://www.tefalstore.cl/aspiradora-de-arrastre-compact-power-xxl-brown-900w-rowenta/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205659/01-portada-3.png?v=639065875633800000",
+    "name": "Cafetera Espresso Intuition Preference Touch + Lechero",
+    "reference": "8010000990",
+    "brand": "Krups",
+    "category": "Cafeteras Automáticas",
+    "description": "Deja que Intuition te guíe hacia la taza de café perfecta en todo momento con la cafetera espresso automática Krups Intuition Preference+. | Con 15 bares de presión que reproducen las mismas características de un barista con boquilla de vapor para obtener la espuma perfecta.|  Con pantalla táctil a color de 3,5\"\"e indicadores de luz de color intuitivos que permiten personalizar tu máquina como sus recetas guardadas para acceder fácilmente a todas tus bebidas favoritas, incluye lechero para preparaciones en base de café y leche.| Las características mejoradas incluyen tecnología de deslizamiento inteligente para una experiencia de usuario similar a la de un teléfono inteligente.|Cuenta con la exclusiva tecnología  Krups Quattro Force, la  cual reúne  cuatro puntos importantes de funcionamiento y proceso. | Molinillo active speed: un molinillo robusto y 20% más rápido para un café molido al momento. | Prensado ultraplano: para una extracción de aroma ideal para un espresso equilibrado. | Optima presión y temperatura: con sistema thermoblock y bomba de 15 bares de presión para una extracción total de aromas y sabores. | Sistema de presión autoclean: enjuagado automático del circuito del café después de cada preparación para un mantenimiento limitado y una limpieza fácil .",
+    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-intuition-preference/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204755/8010000990.png?v=638893175719870000",
     "skus": [
       {
-        "sku_id": "379",
-        "sku_name": "Aspiradora de Arrastre Compact Power XXL Animal Kit 900W Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205659/01-portada-3.png?v=639065875633800000"
+        "sku_id": "192",
+        "sku_name": "Cafetera Espresso Intuition Preference Touch + Lechero",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204755/8010000990.png?v=638893175719870000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 109990.0,
-    "list_price": 109990.0,
+    "price": 1299990.0,
+    "list_price": 1299990.0,
     "on_sale": false
   },
   {
@@ -20874,45 +20874,24 @@
     "on_sale": false
   },
   {
-    "name": "Aspiradora Ciclónica Greenforce Max Classic Rowenta",
-    "reference": "2211401251",
-    "brand": "Rowenta",
-    "category": "Aspiradoras de Arrastre",
-    "description": "\"Tecnología ciclónica avanzada que separa de forma óptima la suciedad y el aire, lo cual, incide en la baja reemisión de partículas de polvo durante el aspirado. |\nTecnologia effiwatts que permite un ahorro de hasta un 40%  al consumir hasta 900W mientras aspira a una potencia de hasta 2100W.|\nFiltro HEPA, retiene el máximo de partículas de polvo para un ambiente hogareño limpio y libre de suciedad*.|\nContenedor de polvo de 2,5L. |\nDiseño ecológico, fabricado con 67% de plástico reciclado",
-    "url": "https://www.tefalstore.cl/rowenta-aspiradora-ciclonica-green-force-max/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206310/foto-1-aspiradora-green-force.jpg?v=639219733065470000",
+    "name": "Set Sartenes ingenio 22/24/26 cm + mango",
+    "reference": "2100126163",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "\"De la cocina, al horno, a la mesa y al refrigerador, Ingenio es la respuesta a la versatilidad y apilabilidad de los utensilios de cocina.|\nSistema apilable para ahorrar espacio en tu cocina, mango seguro para intercambiar de sartén en sartén y de olla en olla. |\nRecubrimiento antiadherente de titanio para una mayor durabilidad. |\nCuenta con tecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. |\nTodos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, excepto las de inducción. |\nEste set de sartenes está compuesto por: Sartén 22/24/26 cm + mango\"",
+    "url": "https://www.tefalstore.cl/tefal-set-sartenes-ingenio-22-24-26-cm---mango/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206360/foto-1.jpg?v=639241505925100000",
     "skus": [
       {
-        "sku_id": "266",
-        "sku_name": "Aspiradora Trineo Ciclónica Greenforce Max Classic Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206310/foto-1-aspiradora-green-force.jpg?v=639219733065470000"
+        "sku_id": "278",
+        "sku_name": "Set Sartenes ingenio 22/24/26 cm + mango",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206360/foto-1.jpg?v=639241505925100000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 219990.0,
-    "list_price": 219990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Aspiradora Ciclónica Swift Power Azul 1.5L Rowenta",
-    "reference": "7211004084",
-    "brand": "Rowenta",
-    "category": "Aspiradoras de Arrastre",
-    "description": "Tecnología ciclónica avanzada que separa de forma óptima la suciedad y el aire, lo cual,  incide en la baja reemisión de partículas de polvo durante el aspirado. |\nLa filtración de 3 niveles captura más del 99,98% de las partículas de polvo para un ambiente hogareño saludable*.|\nGran capacidad de contenedor de polvo de 1,5L. |\nDiseño ultra compacto y asa de transporte ergonómica para un fácil transporte y almacenamiento.|\nPrácticos accesorios: Cepillo para parquet, cepillo para tapicería y cepillo mini turbo. |\nPotencia: 900W.",
-    "url": "https://www.tefalstore.cl/rowenta-aspiradora-ciclonica-swift-power/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205344/swift-power-1000x1000-02.jpg?v=638965836393200000",
-    "skus": [
-      {
-        "sku_id": "256",
-        "sku_name": "Aspiradora De Arrastre Ciclónica Swift Power Azul 1.5L",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205344/swift-power-1000x1000-02.jpg?v=638965836393200000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 99990.0,
-    "list_price": 99990.0,
+    "price": 84990.0,
+    "list_price": 84990.0,
     "on_sale": false
   },
   {
@@ -20934,6 +20913,27 @@
     "country": "Chile",
     "price": 39990.0,
     "list_price": 39990.0,
+    "on_sale": false
+  },
+  {
+    "name": "Aspiradora Ciclónica Greenforce Max Classic Rowenta",
+    "reference": "2211401251",
+    "brand": "Rowenta",
+    "category": "Aspiradoras de Arrastre",
+    "description": "\"Tecnología ciclónica avanzada que separa de forma óptima la suciedad y el aire, lo cual, incide en la baja reemisión de partículas de polvo durante el aspirado. |\nTecnologia effiwatts que permite un ahorro de hasta un 40%  al consumir hasta 900W mientras aspira a una potencia de hasta 2100W.|\nFiltro HEPA, retiene el máximo de partículas de polvo para un ambiente hogareño limpio y libre de suciedad*.|\nContenedor de polvo de 2,5L. |\nDiseño ecológico, fabricado con 67% de plástico reciclado",
+    "url": "https://www.tefalstore.cl/rowenta-aspiradora-ciclonica-green-force-max/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206310/foto-1-aspiradora-green-force.jpg?v=639219733065470000",
+    "skus": [
+      {
+        "sku_id": "266",
+        "sku_name": "Aspiradora Trineo Ciclónica Greenforce Max Classic Rowenta",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206310/foto-1-aspiradora-green-force.jpg?v=639219733065470000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 219990.0,
+    "list_price": 219990.0,
     "on_sale": false
   },
   {
@@ -21021,27 +21021,6 @@
     "on_sale": false
   },
   {
-    "name": "Sartén 28cm Excellence Cerámica Fusioncore Tefal",
-    "reference": "2100137574",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
-    "url": "https://www.tefalstore.cl/sarten-28cm-excellence-ceramica-fusioncore-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206278/01-portada.jpg?v=639202419302700000",
-    "skus": [
-      {
-        "sku_id": "390",
-        "sku_name": "Sartén 28 cm Excellence Cerámica Fusioncore Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206278/01-portada.jpg?v=639202419302700000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 46990.0,
-    "list_price": 46990.0,
-    "on_sale": false
-  },
-  {
     "name": "Molde Desmontable 30x11cm Delibake Tefal",
     "reference": "2100104742",
     "brand": "Tefal",
@@ -21081,27 +21060,6 @@
     "country": "Chile",
     "price": 129990.0,
     "list_price": 129990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Aspiradora Vertical X-FORCE 13.60 150 AirWatts Animal Care Rowenta",
-    "reference": "2211401277",
-    "brand": "Rowenta",
-    "category": "Aspiradoras Inalámbricas",
-    "description": "Aspiradora Inalámbrica Rowenta X-Force Flex 13.60 Animal ideal para eliminar pelo de mascotas. Tecnología Flex. Hecha en Francia.|\nPOTENCIA DE SUCCIÓN ALTAMENTE EFICIENTE: disfruta de un rendimiento de limpieza extremo en todo tipo de suelos —incluso en alfombras— gracias a un cepillo de última generación y una potencia de succión de hasta 150 airwatts que te permite eliminar la suciedad incrustada|\nLIMPIEZA INTELIGENTE: práctica tecnología que incluye un ajuste automático de la potencia de succión según el tipo de suelo, para facilitar la limpieza y optimizar al máximo su potencia y autonomía|\nSOLUCIONES ANIMAL CARE: nuestras aspiradoras han sido diseñadas especialmente para hogares con mascotas, mediante la incorporación de soluciones Animal Care, como el minicepillo motorizado incluido",
-    "url": "https://www.tefalstore.cl/aspiradora-vertical-x-force-13-60-150w-animal-care-rowenta/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206458/01-imagen.png?v=639241507050400000",
-    "skus": [
-      {
-        "sku_id": "337",
-        "sku_name": "Aspiradora Vertical X-FORCE 13.60 150 AirWatts Animal Care Rowenta",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206458/01-imagen.png?v=639241507050400000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 449990.0,
-    "list_price": 449990.0,
     "on_sale": false
   },
   {
@@ -21168,132 +21126,6 @@
     "on_sale": false
   },
   {
-    "name": "Sartén de cerámica 32cm Reinvent",
-    "reference": "2100128283",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "\"Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente. Cuerpo de aluminio fabricado con materiales reciclados*|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.\"",
-    "url": "https://www.tefalstore.cl/tefal-sarten-32-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204821/sarten-32-cm-reinvent-1.jpg?v=638905431475270000",
-    "skus": [
-      {
-        "sku_id": "285",
-        "sku_name": "Sartén 32 Reinvent",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204821/sarten-32-cm-reinvent-1.jpg?v=638905431475270000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 51990.0,
-    "list_price": 51990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Panquequera cerámica 25 cm Reinvent Tefal",
-    "reference": "2100128278",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "\"Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente. |Cuerpo de aluminio fabricado con materiales reciclados*|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.| Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.\"",
-    "url": "https://www.tefalstore.cl/tefal-panquequera-25-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204854/panquequera-25-cm-reinvent-1.jpg?v=638905441331870000",
-    "skus": [
-      {
-        "sku_id": "284",
-        "sku_name": "Panquequera 25 Reinvent",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204854/panquequera-25-cm-reinvent-1.jpg?v=638905441331870000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 38990.0,
-    "list_price": 38990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Wok de cerámica 28 cm Reinvent Tefal",
-    "reference": "2100128279",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente.| Cuerpo de aluminio fabricado con materiales reciclados*\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.| Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.",
-    "url": "https://www.tefalstore.cl/tefal-wok-28-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204847/wok-28-cm-reinvent-1.jpg?v=638905440523330000",
-    "skus": [
-      {
-        "sku_id": "283",
-        "sku_name": "Wok 28 Reinvent",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204847/wok-28-cm-reinvent-1.jpg?v=638905440523330000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 46990.0,
-    "list_price": 46990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén de cerámica 28 cm Reinvent Tefal",
-    "reference": "2100128281",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente. |Cuerpo de aluminio fabricado con materiales reciclados*|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.| Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-28-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204840/sarten-28-cm-reinvent-1.jpg?v=638905439971070000",
-    "skus": [
-      {
-        "sku_id": "282",
-        "sku_name": "Sartén 28 Reinvent",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204840/sarten-28-cm-reinvent-1.jpg?v=638905439971070000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 38990.0,
-    "list_price": 38990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén de cerámica 24 cm Reinvent Tefal",
-    "reference": "2100128280",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente.| Cuerpo de aluminio fabricado con materiales reciclados*|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.| Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-24-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204833/sarten-24-cm-reinvent-1.jpg?v=638905439611730000",
-    "skus": [
-      {
-        "sku_id": "281",
-        "sku_name": "Sartén 24 CM Reinvent Ceramica Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204833/sarten-24-cm-reinvent-1.jpg?v=638905439611730000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 36990.0,
-    "list_price": 36990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén de cerámica 20 cm Reinvent Tefal",
-    "reference": "2100128282",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Prepara tus recetas favoritas con la línea de cerámica Reinvent de Tefal|\nCuentan con un nuevo revestimiento antiadherente de cerámica Inoceram, para que tus comidas queden deliciosas sin agregar una gota de aceite a tus preparaciones.|\nEco diseñado, con materiales de menor impacto para el medio ambiente. Cuerpo de aluminio fabricado con materiales reciclados*|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos.| Todos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nApto para todas las cocinas, incluida las de inducción.|\nDiseñado y fabricado en Francia.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-20-reinvent/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204826/sarten-20-cm-reinvent-1.jpg?v=638905438232930000",
-    "skus": [
-      {
-        "sku_id": "280",
-        "sku_name": "Sartén 20 Reinvent",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204826/sarten-20-cm-reinvent-1.jpg?v=638905438232930000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 32990.0,
-    "list_price": 32990.0,
-    "on_sale": false
-  },
-  {
     "name": "Olla 24 cm  + tapa Super Cook",
     "reference": "2100123981",
     "brand": "Tefal",
@@ -21315,27 +21147,6 @@
     "on_sale": false
   },
   {
-    "name": "Contenedor de alimentos Masterseal Fresh Set 3 piezas 0.55/1L/ 2.30L",
-    "reference": "3100517989",
-    "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "Masterseal Fresh es la solución de almacenamiento óptima para todos tus alimentos.|Su sistema de cierre es innovador con sus 4 clips para facilitar su apertura. Fabricados en Alemania con plástico libre de BPA. |100% herméticos gracias a nuestra tecnología Master Seal que presenta la tapa para que puedas transportar salsas y otros líquidos con total seguridad, no solo son 100 % a prueba de derrames, sino que también son 100 % higiénicos, ya que no hay espacios donde se puedan acumular gérmenes.| Set 3 piezas: 0.55/1L/ 2.30L",
-    "url": "https://www.tefalstore.cl/tefal-contenedor-de-alimentos-masterseal-fresh-set-3-piezas-0-55-1l--2-30l/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/198966/label-1.jpg?v=638330576083100000",
-    "skus": [
-      {
-        "sku_id": "224",
-        "sku_name": "Contenedor de alimentos Masterseal Fresh Set 3 piezas",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/198966/label-1.jpg?v=638330576083100000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 24990.0,
-    "list_price": 24990.0,
-    "on_sale": false
-  },
-  {
     "name": "Robot de Cocina Cuisine Companion XL Black",
     "reference": "8010000807",
     "brand": "Moulinex",
@@ -21354,174 +21165,6 @@
     "country": "Chile",
     "price": 749990.0,
     "list_price": 749990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Olla a Presión Secure Aluminio 5,7L Tefal",
-    "reference": "7114900093",
-    "brand": "Tefal",
-    "category": "Ollas a Presión",
-    "description": "¿Quieres ahorrar tiempo cuando cocinas tus recetas preferidas? la solución es incluir en tu cocina la olla a presión Secure de Tefal. | Su cuerpo y tapa de aluminio pondrá a tu disposición 2 niveles de cocción conservando al máximo el sabor de los alimentos cuenta con indicador de presencia a vapor, válvula de seguridad que automáticamente comienza a liberar vapor, sistema de cierre seguro su diseño no comenzará a presurizar si la tapa no está completamente cerrada. | Apertura segura y fácil no se abrirá si todavía hay presión. |Si ambas válvulas dejaran de funcionar la junta de escape se abrirá para liberar la presión y el vapor.",
-    "url": "https://www.tefalstore.cl/tefal-olla-a-presion-secure-5/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206419/7114900093.png?v=639241506586700000",
-    "skus": [
-      {
-        "sku_id": "45",
-        "sku_name": "Olla a Presión Secure 5",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206419/7114900093.png?v=639241506586700000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 59990.0,
-    "list_price": 59990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Tetera 3 Lts. Acero Inoxidable",
-    "reference": "2100093086",
-    "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "Fácil de abrir, solo presionando un botón y con un asa ergonómica, además de una señal sonora al hervir. | \nCapacidad de 3 Lts.| \nTipo de cocina: Gas, Eléctrica y Vitrocerámica.| \nMaterial: Acero Inoxidable.",
-    "url": "https://www.tefalstore.cl/tefal-tetera-3-lts-acero-inoxidable/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204802/p-2100093086-1.jpg?v=639220620132300000",
-    "skus": [
-      {
-        "sku_id": "42",
-        "sku_name": "Tetera 3 Lts Acero Inoxidable",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204802/p-2100093086-1.jpg?v=639220620132300000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 27990.0,
-    "list_price": 27990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén 24 cm Unlimited",
-    "reference": "2100112290",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Sartén anti-rayaduras Tefal Unlimited: el mejor revestimiento antiadherente y anti-rayaduras. | No se raya, no se pega ni se rompe: elegir el sartén adecuado puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. | El sartén Unlimited de Tefal, es extremadamente duradero y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio anti-rayaduras y antiadherente dura seis veces más*. | Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. |Resultados que hacen agua la boca con muy poco esfuerzo. | Podrás cocinar a la plancha sin siquiera añadir aceite. |Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia. | Lleva tus habilidades de cocina a nuevas costas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-24-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205563/2100112290.png?v=639035775920900000",
-    "skus": [
-      {
-        "sku_id": "26",
-        "sku_name": "Sartén 24 cm Unlimited Aluminio Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205563/2100112290.png?v=639035775920900000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 37990.0,
-    "list_price": 37990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Panquequera 25 cm Unlimited",
-    "reference": "2100112284",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Panquequera antirayaduras Tefal Unlimited: el mejor revestimiento antiadherente y antiarayaduras! No se raya, no se pega ni se rompe: elegir el sartén adecuado puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. |La panquequera Unlimited de Tefal, es extremadamente duradera y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio antirayaduras y antiadherente dura seis veces más*. |Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. | Resultados que hacen agua la boca con muy poco esfuerzo. |Podrás cocinar a la plancha sin siquiera añadir aceite. | Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia. | Lleva tus habilidades de cocina a nuevas costas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-panquequera-25-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205765/2100112284.png?v=639090095444730000",
-    "skus": [
-      {
-        "sku_id": "25",
-        "sku_name": "Panquequera 25 cm Unlimited",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205765/2100112284.png?v=639090095444730000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 32990.0,
-    "list_price": 32990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén 26 cm Unlimited",
-    "reference": "2100112291",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Sartén antirayaduras Tefal Unlimited: el mejor revestimiento antiadherente y antiarayaduras! No se raya, no se pega ni se rompe: elegir el sartén adecuado puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. |El sartén Unlimited de Tefal, es extremadamente duradero y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio antirayaduras y antiadherente dura seis veces más*. |Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. | Resultados que hacen agua la boca con muy poco esfuerzo. |Podrás cocinar a la plancha sin siquiera añadir aceite. | Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia. | Lleva tus habilidades de cocina a nuevas costas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-26-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/200700/label-1.png?v=638573360538430000",
-    "skus": [
-      {
-        "sku_id": "24",
-        "sku_name": "Sartén 26 cm Unlimited",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/200700/label-1.png?v=638573360538430000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 39990.0,
-    "list_price": 39990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén 30 cm Unlimited",
-    "reference": "2100112293",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Sartén antirayaduras Tefal Unlimited: el mejor revestimiento antiadherente y antiarayaduras! No se raya, no se pega ni se rompe: elegir el sartén adecuado puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. |El sartén Unlimited de Tefal, es extremadamente duradero y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio antirayaduras y antiadherente dura seis veces más*. |Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. | Resultados que hacen la boca agua con muy poco esfuerzo. |Podrás cocinar a la plancha sin siquiera añadir aceite. | Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia. | Lleva tus habilidades de cocina a nuevas cotas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-30-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206334/p-2100112293-1.jpg?v=639241505704070000",
-    "skus": [
-      {
-        "sku_id": "23",
-        "sku_name": "Sartén 30 cm Unlimited",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206334/p-2100112293-1.jpg?v=639241505704070000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 48990.0,
-    "list_price": 48990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén 20 cm Unlimited",
-    "reference": "2100115594",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Sartén anti-rayaduras Tefal Unlimited: el mejor revestimiento antiadherente y anti-rayaduras. | No se raya, no se pega ni se rompe: elegir la sartén adecuada puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. | El sartén Unlimited de Tefal, es extremadamente duradero y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio antirayaduras y antiadherente dura seis veces más*. | Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. |Resultados que hacen agua la boca con muy poco esfuerzo. | Podrás cocinar a la plancha sin siquiera añadir aceite. |Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia. | Lleva tus habilidades de cocina a nuevas costas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-sarten-20-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205741/2100115594.png?v=639090084952970000",
-    "skus": [
-      {
-        "sku_id": "12",
-        "sku_name": "Sartén 20 cm Unlimited",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205741/2100115594.png?v=639090084952970000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 32990.0,
-    "list_price": 32990.0,
-    "on_sale": false
-  },
-  {
-    "name": "Wok 28 cm Unlimited",
-    "reference": "2100112288",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "Wok antirayaduras Tefal Unlimited: el mejor revestimiento antiadherente y antiarayaduras! No se raya, no se pega ni se rompe: elegir el sartén adecuado puede marcar la diferencia. | Tefal está a la altura de las circunstancias y ha diseñado un menaje de cocina que resiste a las situaciones más extremas. |El wok Unlimited de Tefal, es extremadamente duradero y dispone de unos estándares de calidad impecables. | El nuevo revestimiento de titanio antirayaduras y antiadherente dura seis veces más*. |Combina la comodidad de un revestimiento antiadherente con una extrema resistencia a las rayaduras, hasta con utensilios de metal. | Resultados que hacen agua la boca con muy poco esfuerzo. |Podrás cocinar a la plancha sin siquiera añadir aceite. | Este sartén antiadherente ha sido diseñado para enfrentarse a cualquier reto culinario sin defraudarte, además de ofrecerte un rendimiento que marca la diferencia.|Lleva tus habilidades de cocina a nuevas costas con el mejor menaje antiadherente de Tefal.",
-    "url": "https://www.tefalstore.cl/tefal-wok-28-cm-unlimited/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205267/p-2100112288-1.jpg?v=638942378714430000",
-    "skus": [
-      {
-        "sku_id": "5",
-        "sku_name": "Wok 28 cm Unlimited",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205267/p-2100112288-1.jpg?v=638942378714430000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 44990.0,
-    "list_price": 44990.0,
     "on_sale": false
   }
 ]
