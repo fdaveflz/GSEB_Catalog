@@ -37,7 +37,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1879.0,
+    "price": 1749.0,
     "list_price": 2499.0,
     "on_sale": true
   },
@@ -63,6 +63,27 @@
     "on_sale": true
   },
   {
+    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+    "reference": "7114900087",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
+    "skus": [
+      {
+        "sku_id": "1017",
+        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2519.0,
+    "list_price": 2799.0,
+    "on_sale": true
+  },
+  {
     "name": "Batería Red Supercook 26 piezas",
     "reference": "2100131913",
     "brand": "T-fal",
@@ -81,27 +102,6 @@
     "country": "México",
     "price": 2699.0,
     "list_price": 2999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Removedor de Pelusas para Ropa y Telas",
-    "reference": "1830007640",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "",
-    "url": "https://www.t-fal.com.mx/removedor-de-pelusas-para-ropa-y-telas-jb1011q0/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159903/1830007640_JB1011Q0_Lint-Remover-01.webp?v=639208671014800000",
-    "skus": [
-      {
-        "sku_id": "1135",
-        "sku_name": "Removedor de Pelusas para Ropa y Telas",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159903/1830007640_JB1011Q0_Lint-Remover-01.webp?v=639208671014800000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 319.0,
-    "list_price": 349.0,
     "on_sale": true
   },
   {
@@ -147,6 +147,27 @@
     "on_sale": true
   },
   {
+    "name": "Freidora de Aire 6 L Infrared",
+    "reference": "7211419910",
+    "brand": "T-fal",
+    "category": "Freidoras de aire y aceite",
+    "description": "* Experimenta la freidora de aire más avanzada con la nueva tecnología Infrared, la cual penetra tus alimentos desde el centro <br>* Esta freidora garantiza resultados deliciosos y crujientes sin esfuerzo.<br>* Elemento calefactor rápido: Alcanza 400 °C en tan solo 45 segundos, proporcionando una cocción rápida y eficiente.<br>* Acabado perfecto: Penetración de calor Infrared que asegura carnes jugosas por dentro y textura crujiente por fuera.<br>* Ventana iluminada: Observa el proceso de cocción sin perder el calor, garantizando alimentos perfectamente cocinados.<br>* Ingenioso diseño de flujo de aire: No requiere agitar los alimentos, incluso hasta 300 g de patatas fritas congeladas se cocinan uniformemente.<br>* Fácil de usar: Siéntate y disfruta de comidas deliciosas con facilidad, gracias a la tecnología avanzada y diseño intuitivo.",
+    "url": "https://www.t-fal.com.mx/freidora-de-aire-6-l-infrared-1/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159533/7211419336_EY8228U0_T-falFreidoraInfrared6L-1-.jpg?v=639124828850100000",
+    "skus": [
+      {
+        "sku_id": "1098",
+        "sku_name": "Freidora de Aire 6 L Infrared",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159533/7211419336_EY8228U0_T-falFreidoraInfrared6L-1-.jpg?v=639124828850100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2099.0,
+    "list_price": 2999.0,
+    "on_sale": true
+  },
+  {
     "name": "Sartén Excellence+ 20cm Fusion Core",
     "reference": "2100139014",
     "brand": "T-fal",
@@ -163,7 +184,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1129.0,
+    "price": 979.0,
     "list_price": 1499.0,
     "on_sale": true
   },
@@ -184,8 +205,29 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1729.0,
+    "price": 1499.0,
     "list_price": 2299.0,
+    "on_sale": true
+  },
+  {
+    "name": "Batería 20 piezas Refresh Ceramic Eucalyptus",
+    "reference": "2100139936",
+    "brand": "T-fal",
+    "category": "Baterías de cocina",
+    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
+    "url": "https://www.t-fal.com.mx/bateria-20-piezas-refresh-ceramic-eucalyptus/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159911/2100134116_C488SK64_TREFRESHCERAMIC20PCSETEUCALYPTUS-01-.jpg?v=639220698965630000",
+    "skus": [
+      {
+        "sku_id": "1091",
+        "sku_name": "Batería 20 piezas Refresh Ceramic Eucalyptus",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159911/2100134116_C488SK64_TREFRESHCERAMIC20PCSETEUCALYPTUS-01-.jpg?v=639220698965630000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 3329.0,
+    "list_price": 3699.0,
     "on_sale": true
   },
   {
@@ -289,7 +331,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 689.0,
+    "price": 639.0,
     "list_price": 909.3,
     "on_sale": true
   },
@@ -352,7 +394,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1049.0,
+    "price": 979.0,
     "list_price": 1399.01,
     "on_sale": true
   },
@@ -436,7 +478,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2999.0,
+    "price": 2599.0,
     "list_price": 3999.0,
     "on_sale": true
   },
@@ -478,7 +520,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 139.0,
+    "price": 129.0,
     "list_price": 179.0,
     "on_sale": true
   },
@@ -525,6 +567,27 @@
     "on_sale": true
   },
   {
+    "name": "Removedor de Pelusas para Ropa y Telas",
+    "reference": "1830007640",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "",
+    "url": "https://www.t-fal.com.mx/removedor-de-pelusas-para-ropa-y-telas-jb1011q0/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159903/1830007640_JB1011Q0_Lint-Remover-01.webp?v=639208671014800000",
+    "skus": [
+      {
+        "sku_id": "1135",
+        "sku_name": "Removedor de Pelusas para Ropa y Telas",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159903/1830007640_JB1011Q0_Lint-Remover-01.webp?v=639208671014800000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 319.0,
+    "list_price": 349.0,
+    "on_sale": true
+  },
+  {
     "name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
     "reference": "1830009871",
     "brand": "T-fal",
@@ -541,7 +604,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1529.0,
+    "price": 1429.0,
     "list_price": 2039.0,
     "on_sale": true
   },
@@ -562,50 +625,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2629.0,
+    "price": 2278.99,
     "list_price": 3499.0,
-    "on_sale": true
-  },
-  {
-    "name": "Freidora de Aire 6 L Infrared",
-    "reference": "7211419910",
-    "brand": "T-fal",
-    "category": "Freidoras de aire y aceite",
-    "description": "* Experimenta la freidora de aire más avanzada con la nueva tecnología Infrared, la cual penetra tus alimentos desde el centro <br>* Esta freidora garantiza resultados deliciosos y crujientes sin esfuerzo.<br>* Elemento calefactor rápido: Alcanza 400 °C en tan solo 45 segundos, proporcionando una cocción rápida y eficiente.<br>* Acabado perfecto: Penetración de calor Infrared que asegura carnes jugosas por dentro y textura crujiente por fuera.<br>* Ventana iluminada: Observa el proceso de cocción sin perder el calor, garantizando alimentos perfectamente cocinados.<br>* Ingenioso diseño de flujo de aire: No requiere agitar los alimentos, incluso hasta 300 g de patatas fritas congeladas se cocinan uniformemente.<br>* Fácil de usar: Siéntate y disfruta de comidas deliciosas con facilidad, gracias a la tecnología avanzada y diseño intuitivo.",
-    "url": "https://www.t-fal.com.mx/freidora-de-aire-6-l-infrared-1/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159533/7211419336_EY8228U0_T-falFreidoraInfrared6L-1-.jpg?v=639124828850100000",
-    "skus": [
-      {
-        "sku_id": "1098",
-        "sku_name": "Freidora de Aire 6 L Infrared",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159533/7211419336_EY8228U0_T-falFreidoraInfrared6L-1-.jpg?v=639124828850100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2249.0,
-    "list_price": 2999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Batería 20 piezas Refresh Ceramic Eucalyptus",
-    "reference": "2100139936",
-    "brand": "T-fal",
-    "category": "Baterías de cocina",
-    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
-    "url": "https://www.t-fal.com.mx/bateria-20-piezas-refresh-ceramic-eucalyptus/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159911/2100134116_C488SK64_TREFRESHCERAMIC20PCSETEUCALYPTUS-01-.jpg?v=639220698965630000",
-    "skus": [
-      {
-        "sku_id": "1091",
-        "sku_name": "Batería 20 piezas Refresh Ceramic Eucalyptus",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159911/2100134116_C488SK64_TREFRESHCERAMIC20PCSETEUCALYPTUS-01-.jpg?v=639220698965630000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 3329.0,
-    "list_price": 3699.0,
     "on_sale": true
   },
   {
@@ -625,7 +646,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1499.0,
+    "price": 1299.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -772,7 +793,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 979.0,
+    "price": 909.0,
     "list_price": 1299.0,
     "on_sale": true
   },
@@ -793,7 +814,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2099.0,
+    "price": 1959.0,
     "list_price": 2799.0,
     "on_sale": true
   },
@@ -835,7 +856,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3749.0,
+    "price": 3499.0,
     "list_price": 4999.0,
     "on_sale": true
   },
@@ -898,7 +919,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 899.0,
+    "price": 779.0,
     "list_price": 1199.0,
     "on_sale": true
   },
@@ -919,7 +940,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1649.0,
+    "price": 1539.0,
     "list_price": 2199.0,
     "on_sale": true
   },
@@ -940,7 +961,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.0,
+    "price": 1329.0,
     "list_price": 1899.0,
     "on_sale": true
   },
@@ -963,27 +984,6 @@
     "country": "México",
     "price": 719.0,
     "list_price": 799.0,
-    "on_sale": true
-  },
-  {
-    "name": "Sartén 20cm Daily expert rojo",
-    "reference": "2100129936",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
-    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
-    "skus": [
-      {
-        "sku_id": "931",
-        "sku_name": "Sartén 20cm Daily expert rojo",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 639.0,
-    "list_price": 849.0,
     "on_sale": true
   },
   {
@@ -1024,7 +1024,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3379.0,
+    "price": 3149.0,
     "list_price": 4499.0,
     "on_sale": true
   },
@@ -1045,7 +1045,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 5249.0,
+    "price": 4899.0,
     "list_price": 6998.92,
     "on_sale": true
   },
@@ -1066,9 +1066,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 8999.0,
+    "price": 11999.0,
     "list_price": 11999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Aspiradora Vertical 6 en 1 Inalámbrica X-Pert 9.60 + Plumero",
@@ -1087,9 +1087,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 5309.0,
+    "price": 5899.0,
     "list_price": 5899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
@@ -1108,7 +1108,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1349.0,
+    "price": 1169.0,
     "list_price": 1799.0,
     "on_sale": true
   },
@@ -1129,9 +1129,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2249.0,
+    "price": 2499.0,
     "list_price": 2499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Moldes y rejillas para cocinar en air fryer y hornos",
@@ -1171,9 +1171,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1519.0,
+    "price": 1679.0,
     "list_price": 1679.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 22 litros.",
@@ -1192,9 +1192,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 89.0,
+    "price": 99.0,
     "list_price": 99.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tapa de vidrio templado de 28 cm con válvula de liberación de presión",
@@ -1213,9 +1213,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 299.0,
+    "price": 329.0,
     "list_price": 329.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tapa de vidrio templado de 24 cm con válvula de liberación de presión",
@@ -1276,9 +1276,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2609.0,
+    "price": 2899.0,
     "list_price": 2899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Sartén Delight 24 cm Mineralia+ con inducción",
@@ -1297,7 +1297,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 939.0,
+    "price": 819.0,
     "list_price": 1249.0,
     "on_sale": true
   },
@@ -1318,9 +1318,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1279.0,
+    "price": 1699.0,
     "list_price": 1699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Procesador de Alimentos Chopper Power Max",
@@ -1360,7 +1360,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2029.0,
+    "price": 1759.0,
     "list_price": 2699.0,
     "on_sale": true
   },
@@ -1381,7 +1381,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 3899.0,
     "list_price": 5999.0,
     "on_sale": true
   },
@@ -1402,9 +1402,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 719.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set de 4 cuchillos Ice Force de acero inoxidable",
@@ -1423,9 +1423,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 899.0,
+    "price": 999.0,
     "list_price": 999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Ventilador de Pedestal  Air Pro con mallas metálicas de 22\"",
@@ -1444,9 +1444,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1799.0,
+    "price": 1999.0,
     "list_price": 1999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Pure Pop Verde, con estilo en cualquier lugar",
@@ -1465,9 +1465,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 719.0,
+    "price": 799.0,
     "list_price": 799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Ultragliss Plus Autoclean, resultados impecables",
@@ -1486,9 +1486,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1799.0,
+    "price": 2399.0,
     "list_price": 2399.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Plancha Puregliss Black and Gold, planchado impecable",
@@ -1528,9 +1528,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2699.0,
+    "price": 3599.0,
     "list_price": 3599.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Mango Ingenio Basic desmontable ultra seguro",
@@ -1591,7 +1591,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 639.0,
+    "price": 599.0,
     "list_price": 849.0,
     "on_sale": true
   },
@@ -1612,9 +1612,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 379.0,
+    "price": 499.0,
     "list_price": 499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Set Olla a Presión Clipso América de 8L + 2 cuchillos con funda protectora Chef de 15 cm y pelador de 9 cm Comfort, P4500937M",
@@ -1696,9 +1696,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2249.0,
+    "price": 2499.0,
     "list_price": 2499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería 9 piezas roja Elemental Plus con antiadherente y termo señal",
@@ -1717,9 +1717,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1709.0,
+    "price": 1899.0,
     "list_price": 1899.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería de 22 Piezas Supercook Roja con Antiadherente Titanium y Thermo-Señal, B969SM84",
@@ -1738,9 +1738,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3149.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "B464SK84 EASY CARE Batería 20 pz",
@@ -1759,9 +1759,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2969.0,
+    "price": 3299.0,
     "list_price": 3299.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador de Mano T-fal Steamy Plegable",
@@ -1801,7 +1801,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 979.0,
+    "price": 909.0,
     "list_price": 1049.0,
     "on_sale": true
   },
@@ -1822,9 +1822,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 989.0,
+    "price": 1099.0,
     "list_price": 1099.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 24/28cm Halo Eucalyptus",
@@ -1843,7 +1843,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1499.0,
+    "price": 1299.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -1864,7 +1864,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 8999.0,
+    "price": 7799.0,
     "list_price": 11999.0,
     "on_sale": true
   },
@@ -1906,9 +1906,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 5999.0,
     "list_price": 5999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Juego de sartenes 26/30 cm Hybrid Mesh",
@@ -1927,9 +1927,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 4999.0,
     "list_price": 4999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Freidora de Aire 6L Infrared XXL, Calentamiento Dual",
@@ -1948,9 +1948,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3149.0,
+    "price": 3499.0,
     "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Mini Procesador de Alimentos Actimix",
@@ -1969,9 +1969,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1259.0,
+    "price": 1399.0,
     "list_price": 1399.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batidora Bake Easy, Compacta y Fácil de Usar",
@@ -2032,9 +2032,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2699.0,
+    "price": 2999.0,
     "list_price": 2999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Tapa para cafetera compatible de repuesto universal",
@@ -2116,7 +2116,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1879.0,
+    "price": 1629.0,
     "list_price": 2499.0,
     "on_sale": true
   },
@@ -2200,7 +2200,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2999.0,
+    "price": 2799.0,
     "list_price": 3999.0,
     "on_sale": true
   },
@@ -2515,7 +2515,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2399.0,
+    "price": 2079.0,
     "list_price": 3199.0,
     "on_sale": true
   },
@@ -2599,7 +2599,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1239.0,
+    "price": 1079.0,
     "list_price": 1649.0,
     "on_sale": true
   },
@@ -2725,7 +2725,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1799.0,
+    "price": 1679.0,
     "list_price": 2399.0,
     "on_sale": true
   },
@@ -2767,7 +2767,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1499.0,
+    "price": 1399.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -2830,7 +2830,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1499.0,
+    "price": 1399.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -2851,7 +2851,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 749.0,
+    "price": 699.0,
     "list_price": 999.0,
     "on_sale": true
   },
@@ -2872,7 +2872,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1499.0,
+    "price": 1399.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -2893,7 +2893,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1949.0,
+    "price": 1819.0,
     "list_price": 2599.0,
     "on_sale": true
   },
@@ -2935,7 +2935,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3749.0,
+    "price": 3499.0,
     "list_price": 4999.0,
     "on_sale": true
   },
@@ -2956,7 +2956,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1239.0,
+    "price": 1159.0,
     "list_price": 1649.0,
     "on_sale": true
   },
@@ -2977,7 +2977,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 899.0,
+    "price": 839.0,
     "list_price": 1199.0,
     "on_sale": true
   },
@@ -2998,7 +2998,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1049.0,
+    "price": 979.0,
     "list_price": 1399.0,
     "on_sale": true
   },
@@ -3040,7 +3040,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1949.0,
+    "price": 1819.0,
     "list_price": 2599.0,
     "on_sale": true
   },
@@ -3124,7 +3124,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1199.0,
+    "price": 1119.0,
     "list_price": 1599.0,
     "on_sale": true
   },
@@ -3145,7 +3145,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2999.0,
+    "price": 2799.0,
     "list_price": 3999.0,
     "on_sale": true
   },
@@ -3166,7 +3166,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2029.0,
+    "price": 1889.0,
     "list_price": 2699.0,
     "on_sale": true
   },
@@ -3187,7 +3187,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1389.0,
+    "price": 1299.0,
     "list_price": 1849.0,
     "on_sale": true
   },
@@ -3208,7 +3208,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 939.0,
+    "price": 879.0,
     "list_price": 1249.0,
     "on_sale": true
   },
@@ -3313,7 +3313,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2999.0,
+    "price": 2799.0,
     "list_price": 3999.06,
     "on_sale": true
   },
@@ -3355,7 +3355,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 529.0,
+    "price": 489.0,
     "list_price": 699.0,
     "on_sale": true
   },
@@ -3376,7 +3376,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 6749.0,
+    "price": 5849.0,
     "list_price": 8999.0,
     "on_sale": true
   },
@@ -3460,7 +3460,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2399.0,
+    "price": 2239.0,
     "list_price": 3199.0,
     "on_sale": true
   },
@@ -3628,7 +3628,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1649.0,
+    "price": 1539.0,
     "list_price": 2199.01,
     "on_sale": true
   },
@@ -3649,7 +3649,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.0,
+    "price": 1329.0,
     "list_price": 1898.91,
     "on_sale": true
   },
@@ -3817,7 +3817,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 4199.0,
     "list_price": 5999.0,
     "on_sale": true
   },
@@ -3838,7 +3838,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 679.0,
+    "price": 589.0,
     "list_price": 899.0,
     "on_sale": true
   },
@@ -3882,27 +3882,6 @@
     "country": "México",
     "price": 34.0,
     "list_price": 34.0,
-    "on_sale": false
-  },
-  {
-    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-    "reference": "7114900087",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
-    "skus": [
-      {
-        "sku_id": "1017",
-        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2799.0,
-    "list_price": 2799.0,
     "on_sale": false
   },
   {
@@ -4011,6 +3990,27 @@
     "on_sale": false
   },
   {
+    "name": "Sartén 20cm Daily expert rojo",
+    "reference": "2100129936",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
+    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
+    "skus": [
+      {
+        "sku_id": "931",
+        "sku_name": "Sartén 20cm Daily expert rojo",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 849.0,
+    "list_price": 849.0,
+    "on_sale": false
+  },
+  {
     "name": "Cafetera Filtro Grand Cafe 1.8L",
     "reference": "1510001905",
     "brand": "T-fal",
@@ -4069,8 +4069,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": null,
-    "list_price": null,
+    "price": 999.0,
+    "list_price": 999.0,
     "on_sale": false
   },
   {
@@ -4111,8 +4111,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": null,
-    "list_price": null,
+    "price": 369.0,
+    "list_price": 369.0,
     "on_sale": false
   },
   {
