@@ -168,27 +168,6 @@
     "on_sale": true
   },
   {
-    "name": "Sartén Excellence+ 20cm Fusion Core",
-    "reference": "2100139014",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
-    "url": "https://www.t-fal.com.mx/sarten-excellence--20cm-fusion-core/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159465/2100139014_G3300202_SARTEN20CMCCEXCELLENCE--01-.jpg?v=639123224385570000",
-    "skus": [
-      {
-        "sku_id": "1094",
-        "sku_name": "Sartén Excellence+ 20cm Fusion Core",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159465/2100139014_G3300202_SARTEN20CMCCEXCELLENCE--01-.jpg?v=639123224385570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 979.0,
-    "list_price": 1499.0,
-    "on_sale": true
-  },
-  {
     "name": "Sartén Excellence+ 30cm Fusion Core",
     "reference": "2100139013",
     "brand": "T-fal",
@@ -228,6 +207,27 @@
     "country": "México",
     "price": 3329.0,
     "list_price": 3699.0,
+    "on_sale": true
+  },
+  {
+    "name": "Batería 12 piezas Refresh Ceramic Warm Beige",
+    "reference": "2100140958",
+    "brand": "T-fal",
+    "category": "Baterías de cocina",
+    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
+    "url": "https://www.t-fal.com.mx/bateria-12-piezas-refresh-ceramic-warm-beige/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000",
+    "skus": [
+      {
+        "sku_id": "1089",
+        "sku_name": "Batería 12 piezas Refresh Ceramic Warm Beige",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2429.0,
+    "list_price": 2699.0,
     "on_sale": true
   },
   {
@@ -651,27 +651,6 @@
     "on_sale": true
   },
   {
-    "name": "Batería 12 piezas Refresh Ceramic Warm Beige",
-    "reference": "2100140958",
-    "brand": "T-fal",
-    "category": "Baterías de cocina",
-    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
-    "url": "https://www.t-fal.com.mx/bateria-12-piezas-refresh-ceramic-warm-beige/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000",
-    "skus": [
-      {
-        "sku_id": "1089",
-        "sku_name": "Batería 12 piezas Refresh Ceramic Warm Beige",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2429.0,
-    "list_price": 2699.0,
-    "on_sale": true
-  },
-  {
     "name": "Vaso de vidrio de 1.75Lts para licuadoras del rango Optimix, Powermix e Infinyforce",
     "reference": "5861036615",
     "brand": "T-fal",
@@ -774,6 +753,27 @@
     "country": "México",
     "price": 279.0,
     "list_price": 309.0,
+    "on_sale": true
+  },
+  {
+    "name": "Procesador de Alimentos Chopper Power Max",
+    "reference": "8010000580",
+    "brand": "T-fal",
+    "category": "Procesadores de alimentos",
+    "description": "* AHORRO DE TIEMPO: Con una velocidad impresionante, el Chopper Max pica, muele y corta alimentos en segundos, transformando horas de preparación en minutos, ideal para facilitar tu rutina en la cocina.\n* PRECISIÓN AJUSTABLE: Ofrece dos velocidades que te permiten controlar la textura y el corte según tus recetas, garantizando resultados precisos y personalizados en cada platillo con el menor esfuerzo.\n* MANEJO DE GRANDES CANTIDADES: Su capacidad de 700 ml permite procesar grandes volúmenes, como 500 g de nueces o varias frutas y verduras, perfecto para preparar alimentos en porciones generosas sin complicaciones.\n* FÁCIL LIMPIEZA: Diseñado para desarmarse de manera simple y segura, el Chopper Max es apto para lavavajillas, asegurando que mantengas el aparato limpio con poco esfuerzo, listo para el próximo uso.\n* CALIDAD E INNOVACIÓN T-FAL: Respaldado por la confiabilidad de T-fal, este procesador combina eficiencia y libertad creativa, mejorando tu experiencia culinaria con soluciones prácticas e innovadoras.",
+    "url": "https://www.t-fal.com.mx/procesador-de-alimentos-chopper-power-max/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158723/8010000580_MF2528MX_ChopperPowerMax_-1-.jpg?v=638950361650200000",
+    "skus": [
+      {
+        "sku_id": "1020",
+        "sku_name": "Procesador de Alimentos Chopper Power Max",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158723/8010000580_MF2528MX_ChopperPowerMax_-1-.jpg?v=638950361650200000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 519.0,
+    "list_price": 569.0,
     "on_sale": true
   },
   {
@@ -987,6 +987,48 @@
     "on_sale": true
   },
   {
+    "name": "Sartén 20cm Daily expert rojo",
+    "reference": "2100129936",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
+    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
+    "skus": [
+      {
+        "sku_id": "931",
+        "sku_name": "Sartén 20cm Daily expert rojo",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 559.0,
+    "list_price": 849.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sartén Excellence+ 20cm Fusion Core",
+    "reference": "2100139014",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
+    "url": "https://www.t-fal.com.mx/sarten-excellence--20cm-fusion-core/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159465/2100139014_G3300202_SARTEN20CMCCEXCELLENCE--01-.jpg?v=639123224385570000",
+    "skus": [
+      {
+        "sku_id": "1094",
+        "sku_name": "Sartén Excellence+ 20cm Fusion Core",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159465/2100139014_G3300202_SARTEN20CMCCEXCELLENCE--01-.jpg?v=639123224385570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1499.0,
+    "list_price": 1499.0,
+    "on_sale": false
+  },
+  {
     "name": "Batería Ingenio XL Force 12 pzas, antiadherente, apilable",
     "reference": "2100125652",
     "brand": "T-fal",
@@ -1066,9 +1108,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 11999.0,
+    "price": 7799.0,
     "list_price": 11999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Aspiradora Vertical 6 en 1 Inalámbrica X-Pert 9.60 + Plumero",
@@ -1087,9 +1129,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 5899.0,
+    "price": 5309.0,
     "list_price": 5899.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
@@ -1129,8 +1171,29 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2499.0,
+    "price": 2249.0,
     "list_price": 2499.0,
+    "on_sale": true
+  },
+  {
+    "name": "Tapa para cafetera compatible de repuesto universal",
+    "reference": "9100036276",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/tapa-para-cafetera-compatible-de-repuesto-universal/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000",
+    "skus": [
+      {
+        "sku_id": "1106",
+        "sku_name": "Tapa para cafetera compatible de repuesto universal",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 59.0,
+    "list_price": 59.0,
     "on_sale": false
   },
   {
@@ -1171,9 +1234,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1679.0,
+    "price": 1519.0,
     "list_price": 1679.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 22 litros.",
@@ -1192,9 +1255,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 99.0,
+    "price": 89.0,
     "list_price": 99.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Tapa de vidrio templado de 28 cm con válvula de liberación de presión",
@@ -1213,9 +1276,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 329.0,
+    "price": 299.0,
     "list_price": 329.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Tapa de vidrio templado de 24 cm con válvula de liberación de presión",
@@ -1276,9 +1339,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2899.0,
+    "price": 2609.0,
     "list_price": 2899.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Sartén Delight 24 cm Mineralia+ con inducción",
@@ -1318,29 +1381,8 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1699.0,
+    "price": 1189.0,
     "list_price": 1699.0,
-    "on_sale": false
-  },
-  {
-    "name": "Procesador de Alimentos Chopper Power Max",
-    "reference": "8010000580",
-    "brand": "T-fal",
-    "category": "Procesadores de alimentos",
-    "description": "* AHORRO DE TIEMPO: Con una velocidad impresionante, el Chopper Max pica, muele y corta alimentos en segundos, transformando horas de preparación en minutos, ideal para facilitar tu rutina en la cocina.\n* PRECISIÓN AJUSTABLE: Ofrece dos velocidades que te permiten controlar la textura y el corte según tus recetas, garantizando resultados precisos y personalizados en cada platillo con el menor esfuerzo.\n* MANEJO DE GRANDES CANTIDADES: Su capacidad de 700 ml permite procesar grandes volúmenes, como 500 g de nueces o varias frutas y verduras, perfecto para preparar alimentos en porciones generosas sin complicaciones.\n* FÁCIL LIMPIEZA: Diseñado para desarmarse de manera simple y segura, el Chopper Max es apto para lavavajillas, asegurando que mantengas el aparato limpio con poco esfuerzo, listo para el próximo uso.\n* CALIDAD E INNOVACIÓN T-FAL: Respaldado por la confiabilidad de T-fal, este procesador combina eficiencia y libertad creativa, mejorando tu experiencia culinaria con soluciones prácticas e innovadoras.",
-    "url": "https://www.t-fal.com.mx/procesador-de-alimentos-chopper-power-max/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158723/8010000580_MF2528MX_ChopperPowerMax_-1-.jpg?v=638950361650200000",
-    "skus": [
-      {
-        "sku_id": "1020",
-        "sku_name": "Procesador de Alimentos Chopper Power Max",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158723/8010000580_MF2528MX_ChopperPowerMax_-1-.jpg?v=638950361650200000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 519.0,
-    "list_price": 569.0,
     "on_sale": true
   },
   {
@@ -1402,9 +1444,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 799.0,
+    "price": 719.0,
     "list_price": 799.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Set de 4 cuchillos Ice Force de acero inoxidable",
@@ -1423,9 +1465,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 999.0,
+    "price": 899.0,
     "list_price": 999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Ventilador de Pedestal  Air Pro con mallas metálicas de 22\"",
@@ -1444,9 +1486,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1999.0,
+    "price": 1799.0,
     "list_price": 1999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Vaporizador Pure Pop Verde, con estilo en cualquier lugar",
@@ -1465,9 +1507,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 799.0,
+    "price": 719.0,
     "list_price": 799.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Plancha Ultragliss Plus Autoclean, resultados impecables",
@@ -1486,9 +1528,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2399.0,
+    "price": 1679.0,
     "list_price": 2399.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Plancha Puregliss Black and Gold, planchado impecable",
@@ -1528,9 +1570,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3599.0,
+    "price": 2339.0,
     "list_price": 3599.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Mango Ingenio Basic desmontable ultra seguro",
@@ -1570,7 +1612,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 529.0,
+    "price": 489.0,
     "list_price": 699.0,
     "on_sale": true
   },
@@ -1612,9 +1654,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 499.0,
+    "price": 349.0,
     "list_price": 499.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Set Olla a Presión Clipso América de 8L + 2 cuchillos con funda protectora Chef de 15 cm y pelador de 9 cm Comfort, P4500937M",
@@ -1696,9 +1738,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2499.0,
+    "price": 2249.0,
     "list_price": 2499.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Batería 9 piezas roja Elemental Plus con antiadherente y termo señal",
@@ -1717,9 +1759,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1899.0,
+    "price": 1709.0,
     "list_price": 1899.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Batería de 22 Piezas Supercook Roja con Antiadherente Titanium y Thermo-Señal, B969SM84",
@@ -1738,9 +1780,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3499.0,
+    "price": 3149.0,
     "list_price": 3499.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "B464SK84 EASY CARE Batería 20 pz",
@@ -1759,9 +1801,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3299.0,
+    "price": 2969.0,
     "list_price": 3299.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Vaporizador de Mano T-fal Steamy Plegable",
@@ -1822,9 +1864,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1099.0,
+    "price": 989.0,
     "list_price": 1099.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Juego de sartenes 24/28cm Halo Eucalyptus",
@@ -1885,7 +1927,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4499.0,
+    "price": 3899.0,
     "list_price": 5999.0,
     "on_sale": true
   },
@@ -1906,9 +1948,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 5999.0,
+    "price": 3899.0,
     "list_price": 5999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Juego de sartenes 26/30 cm Hybrid Mesh",
@@ -1927,9 +1969,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4999.0,
+    "price": 4499.0,
     "list_price": 4999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Freidora de Aire 6L Infrared XXL, Calentamiento Dual",
@@ -1948,9 +1990,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3499.0,
+    "price": 3149.0,
     "list_price": 3499.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Mini Procesador de Alimentos Actimix",
@@ -1969,9 +2011,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1399.0,
+    "price": 1259.0,
     "list_price": 1399.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Batidora Bake Easy, Compacta y Fácil de Usar",
@@ -2032,30 +2074,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2999.0,
+    "price": 2699.0,
     "list_price": 2999.0,
-    "on_sale": false
-  },
-  {
-    "name": "Tapa para cafetera compatible de repuesto universal",
-    "reference": "9100036276",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/tapa-para-cafetera-compatible-de-repuesto-universal/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000",
-    "skus": [
-      {
-        "sku_id": "1106",
-        "sku_name": "Tapa para cafetera compatible de repuesto universal",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 59.0,
-    "list_price": 59.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 12 y 16 litros.",
@@ -3987,27 +4008,6 @@
     "country": "México",
     "price": 699.0,
     "list_price": 699.0,
-    "on_sale": false
-  },
-  {
-    "name": "Sartén 20cm Daily expert rojo",
-    "reference": "2100129936",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
-    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
-    "skus": [
-      {
-        "sku_id": "931",
-        "sku_name": "Sartén 20cm Daily expert rojo",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 849.0,
-    "list_price": 849.0,
     "on_sale": false
   },
   {
