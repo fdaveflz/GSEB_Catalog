@@ -42,27 +42,6 @@
     "on_sale": true
   },
   {
-    "name": "Sartén Excellence+ 30cm Fusion Core",
-    "reference": "2100139013",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
-    "url": "https://www.t-fal.com.mx/sarten-excellence--30cm-fusion-core/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159477/2100139013_G3300702_SARTEN30CMCCEXCELLENCE--01-.jpg?v=639123224580430000",
-    "skus": [
-      {
-        "sku_id": "1092",
-        "sku_name": "Sartén Excellence+ 30cm Fusion Core",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159477/2100139013_G3300702_SARTEN30CMCCEXCELLENCE--01-.jpg?v=639123224580430000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1499.0,
-    "list_price": 2299.0,
-    "on_sale": true
-  },
-  {
     "name": "Batería 20 piezas Easy Care",
     "reference": "2100124664",
     "brand": "T-fal",
@@ -205,9 +184,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2429.0,
+    "price": 2699.0,
     "list_price": 2699.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Válvula de control para ollas a presión de alumino de 4, 6, 8, 12 y 16 litros.",
@@ -271,6 +250,27 @@
     "price": 3849.0,
     "list_price": 3849.0,
     "on_sale": false
+  },
+  {
+    "name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
+    "reference": "2100122016",
+    "brand": "T-fal",
+    "category": "Sets de cuchillos",
+    "description": "* Incluye cuchillo chef de 15 cm y pelador de 9 cm, forjados en una sola pieza.\n* Hojas muy afiladas facilitan los cortes, aumentando eficiencia.\n* Diseño ergonómico y fácil agarre para uso cómodo.\n* Tecnología de titanio y antiadherente, rendimiento superior.\n* Ideal para cualquier cocina, asegurando durabilidad y resistencia.",
+    "url": "https://www.t-fal.com.mx/set-de-2-cuchillos-titanio-antiadherente-fresh-kitchen/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000",
+    "skus": [
+      {
+        "sku_id": "1041",
+        "sku_name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 279.0,
+    "list_price": 309.0,
+    "on_sale": true
   },
   {
     "name": "One pick pot pan 24cm Lichen",
@@ -373,9 +373,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 979.0,
+    "price": 1399.01,
     "list_price": 1399.01,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Pozolera Supercook 26 cm con tapa vidrio",
@@ -457,9 +457,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2599.0,
+    "price": 3999.0,
     "list_price": 3999.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Batería Lichen Supercook 26 pzas",
@@ -499,9 +499,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 129.0,
-    "list_price": 179.0,
-    "on_sale": true
+    "price": 499.0,
+    "list_price": 499.0,
+    "on_sale": false
   },
   {
     "name": "Hervidor Maxx Negro 1.5L",
@@ -583,9 +583,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 319.0,
+    "price": 349.0,
     "list_price": 349.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
@@ -604,30 +604,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.0,
+    "price": 2039.0,
     "list_price": 2039.0,
-    "on_sale": true
-  },
-  {
-    "name": "Juego de sartenes 24/30 cm Excellence+",
-    "reference": "9100062038",
-    "brand": "T-fal",
-    "category": "Sets de sartenes",
-    "description": "¡Rendimiento inigualable! Con la exclusiva teconología FUSIONCORE de Tefal, este set de anitadherente resistente está diseñado para chefs demandantes. Disfruta de la maestría culinari; con antiadherente de larga duración, resistente a rayaduras siendo seguro para utensilios de metal, alta eficiencia en la base de inducción para resultados perfectos. Fabricado en Francia por Tefal, la marca número 1 en cocina.",
-    "url": "https://www.t-fal.com.mx/juego-de-sartenes-24-30-cm-excellence/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000",
-    "skus": [
-      {
-        "sku_id": "1123",
-        "sku_name": "Juego de sartenes 24/30 cm Excellence+",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2278.99,
-    "list_price": 3499.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Ventilador de Pedestal  Air Maxx de 16\"",
@@ -648,6 +627,27 @@
     "country": "México",
     "price": 899.0,
     "list_price": 999.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sartén Excellence+ 30cm Fusion Core",
+    "reference": "2100139013",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
+    "url": "https://www.t-fal.com.mx/sarten-excellence--30cm-fusion-core/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159477/2100139013_G3300702_SARTEN30CMCCEXCELLENCE--01-.jpg?v=639123224580430000",
+    "skus": [
+      {
+        "sku_id": "1092",
+        "sku_name": "Sartén Excellence+ 30cm Fusion Core",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159477/2100139013_G3300702_SARTEN30CMCCEXCELLENCE--01-.jpg?v=639123224580430000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1499.0,
+    "list_price": 2299.0,
     "on_sale": true
   },
   {
@@ -756,27 +756,6 @@
     "on_sale": true
   },
   {
-    "name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
-    "reference": "2100122016",
-    "brand": "T-fal",
-    "category": "Sets de cuchillos",
-    "description": "* Incluye cuchillo chef de 15 cm y pelador de 9 cm, forjados en una sola pieza.\n* Hojas muy afiladas facilitan los cortes, aumentando eficiencia.\n* Diseño ergonómico y fácil agarre para uso cómodo.\n* Tecnología de titanio y antiadherente, rendimiento superior.\n* Ideal para cualquier cocina, asegurando durabilidad y resistencia.",
-    "url": "https://www.t-fal.com.mx/set-de-2-cuchillos-titanio-antiadherente-fresh-kitchen/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000",
-    "skus": [
-      {
-        "sku_id": "1041",
-        "sku_name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 279.0,
-    "list_price": 309.0,
-    "on_sale": true
-  },
-  {
     "name": "Procesador de Alimentos Chopper Power Max",
     "reference": "8010000580",
     "brand": "T-fal",
@@ -835,9 +814,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1959.0,
+    "price": 2799.0,
     "list_price": 2799.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Robot de Cocina Easy Soup",
@@ -1024,9 +1003,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 559.0,
+    "price": 849.0,
     "list_price": 849.0,
-    "on_sale": true
+    "on_sale": false
   },
   {
     "name": "Olla a presión Compact Easy 6L inox., compacta y segura",
@@ -1155,6 +1134,27 @@
     "on_sale": true
   },
   {
+    "name": "Batería 10 piezas Sensation Force Red",
+    "reference": "2100144771",
+    "brand": "T-fal",
+    "category": "Baterías de cocina",
+    "description": "Descubre Sensation Force, la batería extra resistente para resultados atemporales en la cocina. Con un antiadhereten resistente y duradero que permite uso diario mientras que su composición reforzada de aluminio forjado permite mejor distribución de calor para deliciosos resultados en la cocina. Ideal para preparar recetas para compartir en reuniones.",
+    "url": "https://www.t-fal.com.mx/bateria-10-piezas-sensation-force-red/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159868/2100144771_E291SA84_Bat10PzsSensationForceRed-1-.webp?v=639184576501970000",
+    "skus": [
+      {
+        "sku_id": "1129",
+        "sku_name": "Batería 10 piezas Sensation Force Red",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159868/2100144771_E291SA84_Bat10PzsSensationForceRed-1-.webp?v=639184576501970000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 3899.0,
+    "list_price": 5999.0,
+    "on_sale": true
+  },
+  {
     "name": "Juego de sartenes 20/24/28 cm Cartisian Character",
     "reference": "9100060762",
     "brand": "T-fal",
@@ -1173,6 +1173,27 @@
     "country": "México",
     "price": 1169.0,
     "list_price": 1799.0,
+    "on_sale": true
+  },
+  {
+    "name": "Juego de sartenes 24/30 cm Excellence+",
+    "reference": "9100062038",
+    "brand": "T-fal",
+    "category": "Sets de sartenes",
+    "description": "¡Rendimiento inigualable! Con la exclusiva teconología FUSIONCORE de Tefal, este set de anitadherente resistente está diseñado para chefs demandantes. Disfruta de la maestría culinari; con antiadherente de larga duración, resistente a rayaduras siendo seguro para utensilios de metal, alta eficiencia en la base de inducción para resultados perfectos. Fabricado en Francia por Tefal, la marca número 1 en cocina.",
+    "url": "https://www.t-fal.com.mx/juego-de-sartenes-24-30-cm-excellence/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000",
+    "skus": [
+      {
+        "sku_id": "1123",
+        "sku_name": "Juego de sartenes 24/30 cm Excellence+",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2278.99,
+    "list_price": 3499.0,
     "on_sale": true
   },
   {
@@ -1195,27 +1216,6 @@
     "price": 2249.0,
     "list_price": 2499.0,
     "on_sale": true
-  },
-  {
-    "name": "Tapa para cafetera compatible de repuesto universal",
-    "reference": "9100036276",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/tapa-para-cafetera-compatible-de-repuesto-universal/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000",
-    "skus": [
-      {
-        "sku_id": "1106",
-        "sku_name": "Tapa para cafetera compatible de repuesto universal",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 59.0,
-    "list_price": 59.0,
-    "on_sale": false
   },
   {
     "name": "Moldes y rejillas para cocinar en air fryer y hornos",
@@ -1278,6 +1278,27 @@
     "country": "México",
     "price": 89.0,
     "list_price": 99.0,
+    "on_sale": true
+  },
+  {
+    "name": "Tapa de vidrio templado de 30 cm con válvula de liberación de presión",
+    "reference": "2028097812",
+    "brand": "T-fal",
+    "category": "Tapas de vidrio",
+    "description": "*Monitoreo visual sin interrupciones:El vidrio templado permite supervisar el avance de la cocción en tiempo real sin necesidad de levantar la tapa, manteniendo el calor constante dentro del utensilio.<br> *Control inteligente de vapor: Incluye una válvula de liberación de presión que gestiona el exceso de vapor de manera segura, evitando derrames y garantizando una cocción precisa.<br> *Sellado de máxima jugosidad: Su borde de acero inoxidable de alta calidad asegura un ajuste perfecto que retiene la humedad y los nutrientes, logrando resultados más sabrosos y tiernos.<br> *Resistencia y seguridad térmica: Fabricadas con materiales diseñados para soportar altas temperaturas y cambios bruscos de calor, ofreciendo durabilidad excepcional en el uso diario.<br> *Higiene y limpieza profunda: Gracias a su superficie lisa y materiales premium, son totalmente aptas para lavavajillas, facilitando la limpieza y evitando la acumulación de olores.",
+    "url": "https://www.t-fal.com.mx/tapa-de-vidrio-templado-de-28-cm-con-valvula-de-liberacion-de-presion/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159276/2028097812_28097812_TAPADEVIDRIO30CM-1-.jpg?v=639092783670730000",
+    "skus": [
+      {
+        "sku_id": "1071",
+        "sku_name": "Tapa de vidrio templado de 30 cm con válvula de liberación de presión",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159276/2028097812_28097812_TAPADEVIDRIO30CM-1-.jpg?v=639092783670730000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 299.0,
+    "list_price": 329.0,
     "on_sale": true
   },
   {
@@ -1551,27 +1572,6 @@
     "country": "México",
     "price": 1679.0,
     "list_price": 2399.0,
-    "on_sale": true
-  },
-  {
-    "name": "Mango Ingenio Basic desmontable ultra seguro",
-    "reference": "2100125708",
-    "brand": "T-fal",
-    "category": "Ingenio - mango extraíble",
-    "description": "* Mango desmontable ultra seguro. \n* Diseñado para ofrecer comodidad y facilidad de uso en la cocina diaria. \n* Ideal para pasar de la estufa al horno y al refrigerador. \n* Sistema de fijación patentado de 3 puntos que garantiza máxima estabilidad y seguridad al cocinar. \n* Proporcionando tranquilidad en cada uso. \n* Soporta hasta 10 kg de peso gracias a su construcción reforzada. \n* Ofreciendo un rendimiento confiable incluso con ollas y sartenes llenos. \n* Fabricado en Francia con altos estándares de calidad. \n* Cuenta con una garantía de 10 años que asegura durabilidad y confianza a largo plazo. \n* Compatible exclusivamente con menaje Tefal Ingenio. \n* Garantizando el mejor desempeño y seguridad al combinarse con sartenes. \n* Ollas y cazos de la gama.",
-    "url": "https://www.t-fal.com.mx/mango-ingenio-basic-desmontable-ultra-seguro-949/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158009/2100125708_L9863302_REMOVHDLING6MOUNTEDBASICTEFFR-1-.jpg?v=638930560606130000",
-    "skus": [
-      {
-        "sku_id": "949",
-        "sku_name": "Mango Ingenio Basic desmontable ultra seguro",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158009/2100125708_L9863302_REMOVHDLING6MOUNTEDBASICTEFFR-1-.jpg?v=638930560606130000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 409.0,
-    "list_price": 449.0,
     "on_sale": true
   },
   {
@@ -1890,27 +1890,6 @@
     "on_sale": true
   },
   {
-    "name": "Batería 10 piezas Sensation Force Red",
-    "reference": "2100144771",
-    "brand": "T-fal",
-    "category": "Baterías de cocina",
-    "description": "Descubre Sensation Force, la batería extra resistente para resultados atemporales en la cocina. Con un antiadhereten resistente y duradero que permite uso diario mientras que su composición reforzada de aluminio forjado permite mejor distribución de calor para deliciosos resultados en la cocina. Ideal para preparar recetas para compartir en reuniones.",
-    "url": "https://www.t-fal.com.mx/bateria-10-piezas-sensation-force-red/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159868/2100144771_E291SA84_Bat10PzsSensationForceRed-1-.webp?v=639184576501970000",
-    "skus": [
-      {
-        "sku_id": "1129",
-        "sku_name": "Batería 10 piezas Sensation Force Red",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159868/2100144771_E291SA84_Bat10PzsSensationForceRed-1-.webp?v=639184576501970000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 3899.0,
-    "list_price": 5999.0,
-    "on_sale": true
-  },
-  {
     "name": "Juego de sartenes 26/30 cm Hybrid Mesh",
     "reference": "9100062040",
     "brand": "T-fal",
@@ -2035,6 +2014,27 @@
     "price": 2699.0,
     "list_price": 2999.0,
     "on_sale": true
+  },
+  {
+    "name": "Tapa para cafetera compatible de repuesto universal",
+    "reference": "9100036276",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/tapa-para-cafetera-compatible-de-repuesto-universal/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000",
+    "skus": [
+      {
+        "sku_id": "1106",
+        "sku_name": "Tapa para cafetera compatible de repuesto universal",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159618/9100036276_FS-9100036276_Tapa-cafetera-01.jpg?v=639131799907330000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 59.0,
+    "list_price": 59.0,
+    "on_sale": false
   },
   {
     "name": "Válvula de seguridad para olla a presión de aluminio de 12 y 16 litros.",
@@ -2181,27 +2181,6 @@
     "country": "México",
     "price": 2799.0,
     "list_price": 3999.0,
-    "on_sale": true
-  },
-  {
-    "name": "Tapa de vidrio templado de 30 cm con válvula de liberación de presión",
-    "reference": "2028097812",
-    "brand": "T-fal",
-    "category": "Tapas de vidrio",
-    "description": "*Monitoreo visual sin interrupciones:El vidrio templado permite supervisar el avance de la cocción en tiempo real sin necesidad de levantar la tapa, manteniendo el calor constante dentro del utensilio.<br> *Control inteligente de vapor: Incluye una válvula de liberación de presión que gestiona el exceso de vapor de manera segura, evitando derrames y garantizando una cocción precisa.<br> *Sellado de máxima jugosidad: Su borde de acero inoxidable de alta calidad asegura un ajuste perfecto que retiene la humedad y los nutrientes, logrando resultados más sabrosos y tiernos.<br> *Resistencia y seguridad térmica: Fabricadas con materiales diseñados para soportar altas temperaturas y cambios bruscos de calor, ofreciendo durabilidad excepcional en el uso diario.<br> *Higiene y limpieza profunda: Gracias a su superficie lisa y materiales premium, son totalmente aptas para lavavajillas, facilitando la limpieza y evitando la acumulación de olores.",
-    "url": "https://www.t-fal.com.mx/tapa-de-vidrio-templado-de-28-cm-con-valvula-de-liberacion-de-presion/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159276/2028097812_28097812_TAPADEVIDRIO30CM-1-.jpg?v=639092783670730000",
-    "skus": [
-      {
-        "sku_id": "1071",
-        "sku_name": "Tapa de vidrio templado de 30 cm con válvula de liberación de presión",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159276/2028097812_28097812_TAPADEVIDRIO30CM-1-.jpg?v=639092783670730000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 299.0,
-    "list_price": 329.0,
     "on_sale": true
   },
   {
@@ -3738,6 +3717,27 @@
     "on_sale": true
   },
   {
+    "name": "Mango Ingenio Basic desmontable ultra seguro",
+    "reference": "2100125708",
+    "brand": "T-fal",
+    "category": "Ingenio - mango extraíble",
+    "description": "* Mango desmontable ultra seguro. \n* Diseñado para ofrecer comodidad y facilidad de uso en la cocina diaria. \n* Ideal para pasar de la estufa al horno y al refrigerador. \n* Sistema de fijación patentado de 3 puntos que garantiza máxima estabilidad y seguridad al cocinar. \n* Proporcionando tranquilidad en cada uso. \n* Soporta hasta 10 kg de peso gracias a su construcción reforzada. \n* Ofreciendo un rendimiento confiable incluso con ollas y sartenes llenos. \n* Fabricado en Francia con altos estándares de calidad. \n* Cuenta con una garantía de 10 años que asegura durabilidad y confianza a largo plazo. \n* Compatible exclusivamente con menaje Tefal Ingenio. \n* Garantizando el mejor desempeño y seguridad al combinarse con sartenes. \n* Ollas y cazos de la gama.",
+    "url": "https://www.t-fal.com.mx/mango-ingenio-basic-desmontable-ultra-seguro-949/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158009/2100125708_L9863302_REMOVHDLING6MOUNTEDBASICTEFFR-1-.jpg?v=638930560606130000",
+    "skus": [
+      {
+        "sku_id": "949",
+        "sku_name": "Mango Ingenio Basic desmontable ultra seguro",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158009/2100125708_L9863302_REMOVHDLING6MOUNTEDBASICTEFFR-1-.jpg?v=638930560606130000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 409.0,
+    "list_price": 449.0,
+    "on_sale": true
+  },
+  {
     "name": "Set de 5 contenedores de plástico  Master Seal Fresh",
     "reference": "3100517990",
     "brand": "T-fal",
@@ -3927,27 +3927,6 @@
     "on_sale": false
   },
   {
-    "name": "Sartén Excellence+ 24cm Fusion Core",
-    "reference": "2100139011",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
-    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
-    "skus": [
-      {
-        "sku_id": "1088",
-        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1699.0,
-    "list_price": 1699.0,
-    "on_sale": false
-  },
-  {
     "name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
     "reference": "9100057309",
     "brand": "T-fal",
@@ -3966,6 +3945,27 @@
     "country": "México",
     "price": 69.0,
     "list_price": 69.0,
+    "on_sale": false
+  },
+  {
+    "name": "Sartén Excellence+ 24cm Fusion Core",
+    "reference": "2100139011",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
+    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
+    "skus": [
+      {
+        "sku_id": "1088",
+        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1699.0,
+    "list_price": 1699.0,
     "on_sale": false
   },
   {
