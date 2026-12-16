@@ -63,27 +63,6 @@
     "on_sale": true
   },
   {
-    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-    "reference": "7114900087",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
-    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
-    "skus": [
-      {
-        "sku_id": "1017",
-        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2519.0,
-    "list_price": 2799.0,
-    "on_sale": true
-  },
-  {
     "name": "Batería Red Supercook 26 piezas",
     "reference": "2100131913",
     "brand": "T-fal",
@@ -166,27 +145,6 @@
     "price": 3329.0,
     "list_price": 3699.0,
     "on_sale": true
-  },
-  {
-    "name": "Batería 12 piezas Refresh Ceramic Warm Beige",
-    "reference": "2100140958",
-    "brand": "T-fal",
-    "category": "Baterías de cocina",
-    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
-    "url": "https://www.t-fal.com.mx/bateria-12-piezas-refresh-ceramic-warm-beige/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000",
-    "skus": [
-      {
-        "sku_id": "1089",
-        "sku_name": "Batería 12 piezas Refresh Ceramic Warm Beige",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2699.0,
-    "list_price": 2699.0,
-    "on_sale": false
   },
   {
     "name": "Válvula de control para ollas a presión de alumino de 4, 6, 8, 12 y 16 litros.",
@@ -373,9 +331,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1399.01,
+    "price": 979.0,
     "list_price": 1399.01,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Pozolera Supercook 26 cm con tapa vidrio",
@@ -457,9 +415,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3999.0,
+    "price": 2599.0,
     "list_price": 3999.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Batería Lichen Supercook 26 pzas",
@@ -583,9 +541,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 349.0,
+    "price": 319.0,
     "list_price": 349.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Vaporizador Pure Force 3 en 1: Vapor, Planchado y Eliminación de Pelusa",
@@ -604,9 +562,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2039.0,
+    "price": 1429.0,
     "list_price": 2039.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Ventilador de Pedestal  Air Maxx de 16\"",
@@ -669,6 +627,27 @@
     "country": "México",
     "price": 1299.0,
     "list_price": 1999.0,
+    "on_sale": true
+  },
+  {
+    "name": "Batería 12 piezas Refresh Ceramic Warm Beige",
+    "reference": "2100140958",
+    "brand": "T-fal",
+    "category": "Baterías de cocina",
+    "description": "Ceramic Refresh es la fusión perfecta entre estética de vanguardia y rendimiento superior, diseñada específicamente para quienes buscan integrar un estilo de vida saludable en su cocina. Esta línea no solo destaca por sus colores de tendencia, sino por su compromiso con el bienestar al incorporar el antiadherente cerámico InoCeram, una tecnología de alto desempeño totalmente libre de PFOA, plomo y cadmio. Para garantizar resultados óptimos, cuenta con la exclusiva tecnología Thermo-Signal™, que cambia de color para indicar el momento preciso en que la temperatura es ideal para comenzar a cocinar. Su versatilidad es excepcional, permitiendo finalizar preparaciones directamente en el horno (hasta 175°C) y ofreciendo compatibilidad con todos tipos de estufas, excepto inducción. Gracias a su base de difusión de calor, se logra una distribución térmica uniforme para cocciones siempre homogéneas, convirtiéndola en la aliada perfecta para quienes desean transformar su alimentación y proyectar una imagen moderna en su hogar.",
+    "url": "https://www.t-fal.com.mx/bateria-12-piezas-refresh-ceramic-warm-beige/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000",
+    "skus": [
+      {
+        "sku_id": "1089",
+        "sku_name": "Batería 12 piezas Refresh Ceramic Warm Beige",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159453/2100140958_C487SC74_T-REFRESHCERAMIC12PCSETWARMBEIGE-01-.jpg?v=639123224166100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2429.0,
+    "list_price": 2699.0,
     "on_sale": true
   },
   {
@@ -814,9 +793,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2799.0,
+    "price": 1959.0,
     "list_price": 2799.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Robot de Cocina Easy Soup",
@@ -1003,9 +982,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 849.0,
+    "price": 559.0,
     "list_price": 849.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Olla a presión Compact Easy 6L inox., compacta y segura",
@@ -1173,27 +1152,6 @@
     "country": "México",
     "price": 1169.0,
     "list_price": 1799.0,
-    "on_sale": true
-  },
-  {
-    "name": "Juego de sartenes 24/30 cm Excellence+",
-    "reference": "9100062038",
-    "brand": "T-fal",
-    "category": "Sets de sartenes",
-    "description": "¡Rendimiento inigualable! Con la exclusiva teconología FUSIONCORE de Tefal, este set de anitadherente resistente está diseñado para chefs demandantes. Disfruta de la maestría culinari; con antiadherente de larga duración, resistente a rayaduras siendo seguro para utensilios de metal, alta eficiencia en la base de inducción para resultados perfectos. Fabricado en Francia por Tefal, la marca número 1 en cocina.",
-    "url": "https://www.t-fal.com.mx/juego-de-sartenes-24-30-cm-excellence/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000",
-    "skus": [
-      {
-        "sku_id": "1123",
-        "sku_name": "Juego de sartenes 24/30 cm Excellence+",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2278.99,
-    "list_price": 3499.0,
     "on_sale": true
   },
   {
@@ -1365,27 +1323,6 @@
     "on_sale": true
   },
   {
-    "name": "Set Renew On 20, 24 y 28 cm cerámico Inoceram y base inducción",
-    "reference": "2100128301",
-    "brand": "T-fal",
-    "category": "Sets de sartenes",
-    "description": "* Revestimiento cerámico Inoceram antiadherente * Base difusora para calor uniforme * Compatible con todas las fuentes incluida inducción * Apto para lavavajillas, Fabricado en Francia",
-    "url": "https://www.t-fal.com.mx/set-renew-on-20-24-y-28-cm-ceramico-inoceram-y-base-induccion/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158297/2100128301_C4279132_Set-20_24_28_Cm_Renew_On-1-.jpg?v=638962988737600000",
-    "skus": [
-      {
-        "sku_id": "1049",
-        "sku_name": "Set Renew On 20, 24 y 28 cm cerámico Inoceram y base inducción",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158297/2100128301_C4279132_Set-20_24_28_Cm_Renew_On-1-.jpg?v=638962988737600000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2609.0,
-    "list_price": 2899.0,
-    "on_sale": true
-  },
-  {
     "name": "Sartén Delight 24 cm Mineralia+ con inducción",
     "reference": "2100125859",
     "brand": "T-fal",
@@ -1533,6 +1470,27 @@
     "on_sale": true
   },
   {
+    "name": "Vaporizador vertical con back Origin Home, prendas siempre listas",
+    "reference": "7211005234",
+    "brand": "T-fal",
+    "category": "Vaporizadores verticales",
+    "description": "* SOPORTE INTEGRADO: Este vaporizador vertical tiene un back incluido, el cual ofrece mayor comodidad al colgar tus prendas directamente en el vaporizador, permitiéndote alisar vestidos, camisas o abrigos sin necesidad de buscar dónde apoyarlos, haciendo cada sesión más práctica y ordenada.\n* VAPOR PARA TODAS LAS TELAS: Sus 3 niveles de vapor permiten cuidar desde prendas delicadas hasta telas más gruesas, siempre con resultados perfectos.\n* PERCHERO INTEGRADO: Su diseño tipo perchero con soporte trasero permite colgar prendas largas como vestidos o abrigos, haciéndolo más práctico y cómodo.\n* REFRESCA Y SANITIZA: El poder del vapor no solo elimina arrugas, también ayuda a reducir olores y bacterias, ofreciendo ropa fresca y cuidada.\n* DISEÑO ESTÉTICO Y FUNCIONAL: Su estilo minimalista combina con cualquier espacio del hogar, mientras que el tanque removible facilita su uso diario.",
+    "url": "https://www.t-fal.com.mx/vaporizador-vertical-con-back-origin-home-prendas-siempre-listas-919/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159154/7211005234_IT3280X1_ORIGINHOME_WITHBACKING_-1-.jpg?v=638965716807930000",
+    "skus": [
+      {
+        "sku_id": "919",
+        "sku_name": "Vaporizador vertical con back Origin Home, prendas siempre listas",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159154/7211005234_IT3280X1_ORIGINHOME_WITHBACKING_-1-.jpg?v=638965716807930000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2239.0,
+    "list_price": 3199.0,
+    "on_sale": true
+  },
+  {
     "name": "Vaporizador Pure Pop Verde, con estilo en cualquier lugar",
     "reference": "1830009127",
     "brand": "T-fal",
@@ -1677,27 +1635,6 @@
     "country": "México",
     "price": 879.0,
     "list_price": 969.0,
-    "on_sale": true
-  },
-  {
-    "name": "Clipso America de 8L de Acero Inoxidable, P4500937",
-    "reference": "7114000673",
-    "brand": "T-fal",
-    "category": "Ollas a Presión",
-    "description": "* Su capacidad de 8 litros es ideal para preparar porciones familiares y recetas en mayor volumen.<br>* El cuerpo de acero inoxidable 18/10 ofrece resistencia y cuenta con garantía de 10 años.<br>* Integra 5 sistemas de seguridad para cocinar a presión con mayor confianza.<br>* El mecanismo Clipso permite abrir y cerrar la tapa de forma segura usando una sola mano.<br>* Reduce el tiempo de cocción hasta 70% y es compatible con todas las fuentes de calor, incluida inducción.",
-    "url": "https://www.t-fal.com.mx/clipso-america-de-8-l-t-fal-de-acero-p4500937/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/160025/7114000673_P4500937-_CLIPSO-AMERICA-8QT-MX-01.jpg?v=639308032924800000",
-    "skus": [
-      {
-        "sku_id": "1144",
-        "sku_name": "Clipso America de 8L Tefal de Acero Inoxidable, P4500937",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/160025/7114000673_P4500937-_CLIPSO-AMERICA-8QT-MX-01.jpg?v=639308032924800000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2929.0,
-    "list_price": 3249.0,
     "on_sale": true
   },
   {
@@ -1908,6 +1845,27 @@
     "country": "México",
     "price": 4499.0,
     "list_price": 4999.0,
+    "on_sale": true
+  },
+  {
+    "name": "Juego de sartenes 24/30 cm Excellence+",
+    "reference": "9100062038",
+    "brand": "T-fal",
+    "category": "Sets de sartenes",
+    "description": "¡Rendimiento inigualable! Con la exclusiva teconología FUSIONCORE de Tefal, este set de anitadherente resistente está diseñado para chefs demandantes. Disfruta de la maestría culinari; con antiadherente de larga duración, resistente a rayaduras siendo seguro para utensilios de metal, alta eficiencia en la base de inducción para resultados perfectos. Fabricado en Francia por Tefal, la marca número 1 en cocina.",
+    "url": "https://www.t-fal.com.mx/juego-de-sartenes-24-30-cm-excellence/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000",
+    "skus": [
+      {
+        "sku_id": "1123",
+        "sku_name": "Juego de sartenes 24/30 cm Excellence+",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159832/9100062038_G332430EXC_Excellence-2430-01-.jpg?v=639184478493930000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2278.99,
+    "list_price": 3499.0,
     "on_sale": true
   },
   {
@@ -2370,6 +2328,27 @@
     "country": "México",
     "price": 1349.0,
     "list_price": 1499.0,
+    "on_sale": true
+  },
+  {
+    "name": "Set Renew On 20, 24 y 28 cm cerámico Inoceram y base inducción",
+    "reference": "2100128301",
+    "brand": "T-fal",
+    "category": "Sets de sartenes",
+    "description": "* Revestimiento cerámico Inoceram antiadherente * Base difusora para calor uniforme * Compatible con todas las fuentes incluida inducción * Apto para lavavajillas, Fabricado en Francia",
+    "url": "https://www.t-fal.com.mx/set-renew-on-20-24-y-28-cm-ceramico-inoceram-y-base-induccion/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158297/2100128301_C4279132_Set-20_24_28_Cm_Renew_On-1-.jpg?v=638962988737600000",
+    "skus": [
+      {
+        "sku_id": "1049",
+        "sku_name": "Set Renew On 20, 24 y 28 cm cerámico Inoceram y base inducción",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158297/2100128301_C4279132_Set-20_24_28_Cm_Renew_On-1-.jpg?v=638962988737600000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2609.0,
+    "list_price": 2899.0,
     "on_sale": true
   },
   {
@@ -3402,27 +3381,6 @@
     "on_sale": true
   },
   {
-    "name": "Vaporizador vertical con back Origin Home, prendas siempre listas",
-    "reference": "7211005234",
-    "brand": "T-fal",
-    "category": "Vaporizadores verticales",
-    "description": "* SOPORTE INTEGRADO: Este vaporizador vertical tiene un back incluido, el cual ofrece mayor comodidad al colgar tus prendas directamente en el vaporizador, permitiéndote alisar vestidos, camisas o abrigos sin necesidad de buscar dónde apoyarlos, haciendo cada sesión más práctica y ordenada.\n* VAPOR PARA TODAS LAS TELAS: Sus 3 niveles de vapor permiten cuidar desde prendas delicadas hasta telas más gruesas, siempre con resultados perfectos.\n* PERCHERO INTEGRADO: Su diseño tipo perchero con soporte trasero permite colgar prendas largas como vestidos o abrigos, haciéndolo más práctico y cómodo.\n* REFRESCA Y SANITIZA: El poder del vapor no solo elimina arrugas, también ayuda a reducir olores y bacterias, ofreciendo ropa fresca y cuidada.\n* DISEÑO ESTÉTICO Y FUNCIONAL: Su estilo minimalista combina con cualquier espacio del hogar, mientras que el tanque removible facilita su uso diario.",
-    "url": "https://www.t-fal.com.mx/vaporizador-vertical-con-back-origin-home-prendas-siempre-listas-919/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159154/7211005234_IT3280X1_ORIGINHOME_WITHBACKING_-1-.jpg?v=638965716807930000",
-    "skus": [
-      {
-        "sku_id": "919",
-        "sku_name": "Vaporizador vertical con back Origin Home, prendas siempre listas",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159154/7211005234_IT3280X1_ORIGINHOME_WITHBACKING_-1-.jpg?v=638965716807930000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 2239.0,
-    "list_price": 3199.0,
-    "on_sale": true
-  },
-  {
     "name": "Vaporizador Origin Travel, plegable y portátil",
     "reference": "1830009412",
     "brand": "T-fal",
@@ -3885,6 +3843,27 @@
     "on_sale": false
   },
   {
+    "name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+    "reference": "7114900087",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* Con una generosa capacidad de 22 litros, esta olla a presión está especialmente diseñada para realizar grandes preparaciones garantizando máxima seguridad y facilidad de uso.\n* Equipada con 5 sistemas de seguridad integrados que proporcionan una experiencia de cocina sin riesgos, asegurando que prepares grandes cantidad de comidas eficientemente.\n* Su construcción en aluminio ofrece un manejo liviano y fácil, permitiendo que puedas moverla y utilizarla sin esfuerzo incluso durante largas jornadas de cocina.\n* Su versatilidad excepcional es perfecta para una variead de recetas, destacando por su capacidad de satisfacer diferentes necesidades culinarias con gran facilidad.\n* La elección ideal para quienes necesitan cocinar grandes volúmenes de alimentos rápidamente, asegurando la frescura y calidad en cada preparación.",
+    "url": "https://www.t-fal.com.mx/olla-a-presion-de-22-l-de-aluminio-segura-y-facil-de-utilizar/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000",
+    "skus": [
+      {
+        "sku_id": "1017",
+        "sku_name": "Olla a presión de 22 L de aluminio, segura y fácil de utilizar",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158692/7114900087_P3105231_ALUCANNERPC22QT-1-.jpg?v=638950351298270000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 2799.0,
+    "list_price": 2799.0,
+    "on_sale": false
+  },
+  {
     "name": "Jarra para cafetera CM3218MX original de repuesto",
     "reference": "9100017766",
     "brand": "T-fal",
@@ -3927,27 +3906,6 @@
     "on_sale": false
   },
   {
-    "name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
-    "reference": "9100057309",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/empaque-junta-para-ollas-de-presion-de-aluminio-de-12--16-y-22-litros-/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159409/9100057309_SS-7129901057M_EMPOAPALU121622-01-.jpg?v=639119678273700000",
-    "skus": [
-      {
-        "sku_id": "1086",
-        "sku_name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159409/9100057309_SS-7129901057M_EMPOAPALU121622-01-.jpg?v=639119678273700000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 69.0,
-    "list_price": 69.0,
-    "on_sale": false
-  },
-  {
     "name": "Sartén Excellence+ 24cm Fusion Core",
     "reference": "2100139011",
     "brand": "T-fal",
@@ -3966,6 +3924,27 @@
     "country": "México",
     "price": 1699.0,
     "list_price": 1699.0,
+    "on_sale": false
+  },
+  {
+    "name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
+    "reference": "9100057309",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/empaque-junta-para-ollas-de-presion-de-aluminio-de-12--16-y-22-litros-/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159409/9100057309_SS-7129901057M_EMPOAPALU121622-01-.jpg?v=639119678273700000",
+    "skus": [
+      {
+        "sku_id": "1086",
+        "sku_name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159409/9100057309_SS-7129901057M_EMPOAPALU121622-01-.jpg?v=639119678273700000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 69.0,
+    "list_price": 69.0,
     "on_sale": false
   },
   {
@@ -4029,6 +4008,27 @@
     "country": "México",
     "price": 1299.0,
     "list_price": 1299.0,
+    "on_sale": false
+  },
+  {
+    "name": "Clipso America de 8L de Acero Inoxidable, P4500937",
+    "reference": "7114000673",
+    "brand": "T-fal",
+    "category": "Ollas a Presión",
+    "description": "* Su capacidad de 8 litros es ideal para preparar porciones familiares y recetas en mayor volumen.<br>* El cuerpo de acero inoxidable 18/10 ofrece resistencia y cuenta con garantía de 10 años.<br>* Integra 5 sistemas de seguridad para cocinar a presión con mayor confianza.<br>* El mecanismo Clipso permite abrir y cerrar la tapa de forma segura usando una sola mano.<br>* Reduce el tiempo de cocción hasta 70% y es compatible con todas las fuentes de calor, incluida inducción.",
+    "url": "https://www.t-fal.com.mx/clipso-america-de-8-l-t-fal-de-acero-p4500937/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/160025/7114000673_P4500937-_CLIPSO-AMERICA-8QT-MX-01.jpg?v=639308032924800000",
+    "skus": [
+      {
+        "sku_id": "1144",
+        "sku_name": "Clipso America de 8L Tefal de Acero Inoxidable, P4500937",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/160025/7114000673_P4500937-_CLIPSO-AMERICA-8QT-MX-01.jpg?v=639308032924800000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 3249.0,
+    "list_price": 3249.0,
     "on_sale": false
   },
   {
