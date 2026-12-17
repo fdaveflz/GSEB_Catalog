@@ -142,7 +142,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2099.0,
+    "price": 2249.0,
     "list_price": 2999.0,
     "on_sale": true
   },
@@ -229,27 +229,6 @@
     "price": 3849.0,
     "list_price": 3849.0,
     "on_sale": false
-  },
-  {
-    "name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
-    "reference": "2100122016",
-    "brand": "T-fal",
-    "category": "Sets de cuchillos",
-    "description": "* Incluye cuchillo chef de 15 cm y pelador de 9 cm, forjados en una sola pieza.\n* Hojas muy afiladas facilitan los cortes, aumentando eficiencia.\n* Diseño ergonómico y fácil agarre para uso cómodo.\n* Tecnología de titanio y antiadherente, rendimiento superior.\n* Ideal para cualquier cocina, asegurando durabilidad y resistencia.",
-    "url": "https://www.t-fal.com.mx/set-de-2-cuchillos-titanio-antiadherente-fresh-kitchen/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000",
-    "skus": [
-      {
-        "sku_id": "1041",
-        "sku_name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 279.0,
-    "list_price": 309.0,
-    "on_sale": true
   },
   {
     "name": "One pick pot pan 24cm Lichen",
@@ -352,7 +331,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 979.0,
+    "price": 1049.0,
     "list_price": 1399.01,
     "on_sale": true
   },
@@ -478,9 +457,9 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 499.0,
+    "price": 449.0,
     "list_price": 499.0,
-    "on_sale": false
+    "on_sale": true
   },
   {
     "name": "Hervidor Maxx Negro 1.5L",
@@ -583,7 +562,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1429.0,
+    "price": 1529.0,
     "list_price": 2039.0,
     "on_sale": true
   },
@@ -646,7 +625,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1299.0,
+    "price": 1499.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -756,6 +735,27 @@
     "on_sale": true
   },
   {
+    "name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
+    "reference": "2100122016",
+    "brand": "T-fal",
+    "category": "Sets de cuchillos",
+    "description": "* Incluye cuchillo chef de 15 cm y pelador de 9 cm, forjados en una sola pieza.\n* Hojas muy afiladas facilitan los cortes, aumentando eficiencia.\n* Diseño ergonómico y fácil agarre para uso cómodo.\n* Tecnología de titanio y antiadherente, rendimiento superior.\n* Ideal para cualquier cocina, asegurando durabilidad y resistencia.",
+    "url": "https://www.t-fal.com.mx/set-de-2-cuchillos-titanio-antiadherente-fresh-kitchen/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000",
+    "skus": [
+      {
+        "sku_id": "1041",
+        "sku_name": "Set de 2 cuchillos titanio antiadherente Fresh Kitchen",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158863/2100122016_K122S205_SETCUCH2PZS9-15CMFRESHKITCHEN-1-.jpg?v=638962987068570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 279.0,
+    "list_price": 309.0,
+    "on_sale": true
+  },
+  {
     "name": "Procesador de Alimentos Chopper Power Max",
     "reference": "8010000580",
     "brand": "T-fal",
@@ -793,7 +793,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 909.0,
+    "price": 979.0,
     "list_price": 1299.0,
     "on_sale": true
   },
@@ -814,7 +814,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1959.0,
+    "price": 2099.0,
     "list_price": 2799.0,
     "on_sale": true
   },
@@ -856,7 +856,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 3499.0,
+    "price": 3749.0,
     "list_price": 4999.0,
     "on_sale": true
   },
@@ -940,7 +940,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1539.0,
+    "price": 1649.0,
     "list_price": 2199.0,
     "on_sale": true
   },
@@ -984,27 +984,6 @@
     "country": "México",
     "price": 719.0,
     "list_price": 799.0,
-    "on_sale": true
-  },
-  {
-    "name": "Sartén 20cm Daily expert rojo",
-    "reference": "2100129936",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
-    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
-    "skus": [
-      {
-        "sku_id": "931",
-        "sku_name": "Sartén 20cm Daily expert rojo",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 559.0,
-    "list_price": 849.0,
     "on_sale": true
   },
   {
@@ -1344,6 +1323,27 @@
     "on_sale": true
   },
   {
+    "name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
+    "reference": "5861031951",
+    "brand": "T-fal",
+    "category": "Licuadoras",
+    "description": "* VERSATILIDAD DE 10 FUNCIONES: Ofrece programas para crear desde salsas y purés hasta sopas y postres, incluyendo función Pulso para un control adicional, adaptándose a todas tus necesidades culinarias.\n* GRAN CAPACIDAD Y RESISTENCIA: Con un vaso de vidrio templado de 2.2 L, soporta temperaturas de hasta 80°C, permitiendo preparar el licuado completo de toda la familia en una sola operación sin preocuparte por el choque térmico.\n* TECNOLOGÍA POWELIX EFICIENTE: La licuadora T-Fal Infinyforce XL utiliza 6 cuchillas de acero inoxidable, dos de ellas dentadas, para ofrecer una eficiencia hasta 3 veces mayor y resultados homogéneos con ingredientes duros.\n* DURABILIDAD Y FÁCIL LIMPIEZA: Equipado con un acople Carbon Drive robusto que no se oxida ni se barre, garantiza una larga vida útil. Además, los componentes del vaso son desmontables para simplificar el proceso de limpieza.\n* MOTOR POTENTE DE 550 W: Su motor de alto desempeño permite mezclar ingredientes duros y triturar hielo, asegurando potencia y eficacia en cada uso, con una optimización de flujo de aire que prolonga su duración.",
+    "url": "https://www.t-fal.com.mx/licuadora-10-v-vaso-vidrio-infinyforce-xl-312/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159765/5861031951_LN8208MX_LIC INFINYFORCE XL 10V NG 00.webp?v=639150826519500000",
+    "skus": [
+      {
+        "sku_id": "1061",
+        "sku_name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159765/5861031951_LN8208MX_LIC INFINYFORCE XL 10V NG 00.webp?v=639150826519500000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 769.0,
+    "list_price": 849.0,
+    "on_sale": true
+  },
+  {
     "name": "Sartén Delight 24 cm Mineralia+ con inducción",
     "reference": "2100125859",
     "brand": "T-fal",
@@ -1530,6 +1530,27 @@
     "country": "México",
     "price": 719.0,
     "list_price": 799.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sartén 20cm Daily expert rojo",
+    "reference": "2100129936",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "* Sartén de 20 cm Daily Expert con recubrimiento antiadherente. \n* Diseñado para resistir el uso diario y facilitar la limpieza después de cada preparación. \n* Base difusora que distribuye el calor de manera uniforme. \n* Evitando puntos calientes y asegurando cocciones homogéneas en todo momento. \n* Mango ergonómico que brinda un agarre firme y cómodo. \n* Incluso durante sesiones largas de cocina. \n* Compatible con todas las cocinas. \n* Incluida la inducción. \n* Ofreciendo versatilidad para adaptarse a distintos tipos de estufa sin comprometer el rendimiento. \n* Fabricada con materiales de alta calidad que garantizan durabilidad. \n* Eficiencia y un rendimiento óptimo en la cocina cotidiana.",
+    "url": "https://www.t-fal.com.mx/sarten-20cm-daily-expert-rojo-931/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000",
+    "skus": [
+      {
+        "sku_id": "931",
+        "sku_name": "Sartén 20cm Daily expert rojo",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/158432/2100129936_C2890202_SARTEN20CMDAILYEXPERT-1-.jpg?v=638950302804570000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 639.0,
+    "list_price": 849.0,
     "on_sale": true
   },
   {
@@ -2247,27 +2268,6 @@
     "on_sale": true
   },
   {
-    "name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
-    "reference": "5861031951",
-    "brand": "T-fal",
-    "category": "Licuadoras",
-    "description": "* VERSATILIDAD DE 10 FUNCIONES: Ofrece programas para crear desde salsas y purés hasta sopas y postres, incluyendo función Pulso para un control adicional, adaptándose a todas tus necesidades culinarias.\n* GRAN CAPACIDAD Y RESISTENCIA: Con un vaso de vidrio templado de 2.2 L, soporta temperaturas de hasta 80°C, permitiendo preparar el licuado completo de toda la familia en una sola operación sin preocuparte por el choque térmico.\n* TECNOLOGÍA POWELIX EFICIENTE: La licuadora T-Fal Infinyforce XL utiliza 6 cuchillas de acero inoxidable, dos de ellas dentadas, para ofrecer una eficiencia hasta 3 veces mayor y resultados homogéneos con ingredientes duros.\n* DURABILIDAD Y FÁCIL LIMPIEZA: Equipado con un acople Carbon Drive robusto que no se oxida ni se barre, garantiza una larga vida útil. Además, los componentes del vaso son desmontables para simplificar el proceso de limpieza.\n* MOTOR POTENTE DE 550 W: Su motor de alto desempeño permite mezclar ingredientes duros y triturar hielo, asegurando potencia y eficacia en cada uso, con una optimización de flujo de aire que prolonga su duración.",
-    "url": "https://www.t-fal.com.mx/licuadora-10-v-vaso-vidrio-infinyforce-xl-312/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159765/5861031951_LN8208MX_LIC INFINYFORCE XL 10V NG 00.webp?v=639150826519500000",
-    "skus": [
-      {
-        "sku_id": "1061",
-        "sku_name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159765/5861031951_LN8208MX_LIC INFINYFORCE XL 10V NG 00.webp?v=639150826519500000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 769.0,
-    "list_price": 849.0,
-    "on_sale": true
-  },
-  {
     "name": "Licuadora 2 V Vaso Vidrio Power Mix",
     "reference": "5861030995",
     "brand": "T-fal",
@@ -2473,7 +2473,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 2079.0,
+    "price": 2399.0,
     "list_price": 3199.0,
     "on_sale": true
   },
@@ -2683,7 +2683,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1679.0,
+    "price": 1799.0,
     "list_price": 2399.0,
     "on_sale": true
   },
@@ -2725,7 +2725,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1399.0,
+    "price": 1499.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -2788,7 +2788,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1399.0,
+    "price": 1499.0,
     "list_price": 1999.0,
     "on_sale": true
   },
@@ -2809,7 +2809,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 699.0,
+    "price": 749.0,
     "list_price": 999.0,
     "on_sale": true
   },
@@ -2914,7 +2914,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1159.0,
+    "price": 1239.0,
     "list_price": 1649.0,
     "on_sale": true
   },
@@ -3124,7 +3124,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1889.0,
+    "price": 2029.0,
     "list_price": 2699.0,
     "on_sale": true
   },
@@ -3145,7 +3145,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 1299.0,
+    "price": 1389.0,
     "list_price": 1849.0,
     "on_sale": true
   },
@@ -3166,7 +3166,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 879.0,
+    "price": 939.0,
     "list_price": 1249.0,
     "on_sale": true
   },
@@ -3796,7 +3796,7 @@
     ],
     "site": "T-Fal México",
     "country": "México",
-    "price": 4199.0,
+    "price": 4499.0,
     "list_price": 5999.0,
     "on_sale": true
   },
@@ -3906,27 +3906,6 @@
     "on_sale": false
   },
   {
-    "name": "Sartén Excellence+ 24cm Fusion Core",
-    "reference": "2100139011",
-    "brand": "T-fal",
-    "category": "Sartenes y ollas individuales",
-    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
-    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
-    "skus": [
-      {
-        "sku_id": "1088",
-        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1699.0,
-    "list_price": 1699.0,
-    "on_sale": false
-  },
-  {
     "name": "Empaque/Junta para ollas de presión de aluminio de 12, 16 y 22 litros.",
     "reference": "9100057309",
     "brand": "T-fal",
@@ -4029,6 +4008,27 @@
     "country": "México",
     "price": 1799.0,
     "list_price": 1799.0,
+    "on_sale": false
+  },
+  {
+    "name": "Sartén Excellence+ 24cm Fusion Core",
+    "reference": "2100139011",
+    "brand": "T-fal",
+    "category": "Sartenes y ollas individuales",
+    "description": "Haciendo honor a su nombre, Excellence tiene el recubrimiento más resistente en la historia de Tefal. Gracias a la tecnología FusionCore, el recubrimiento está diseñado para resistir el uso de utensilios metálicos y el desgaste diario, permitiéndote cocinar con absoluta tranquilidad. Para asegurar resultados perfectos, la tecnología Thermo-Signal™ te indica el momento exacto para comenzar: el sello central se vuelve rojo intenso cuando la temperatura es ideal, dejando atrás las dudas. Además, Excellence redefine la eficiencia en tu hogar con el diseño Space+, que optimiza hasta un 40% de espacio en comparación con baterías convencionales. Su superficie de fácil limpieza, su uso para horno hasta 175°C, su compatibilidad total con todo tipo de estufas —incluyendo inducción— garantizan versatilidad. Con una conducción de calor superior para cocciones perfectamente homogéneas, Excellence representa el equilibrio definitivo entre durabilidad extrema y practicidad en la cocina moderna.",
+    "url": "https://www.t-fal.com.mx/sarten-excellence--24cm-fusion-core/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000",
+    "skus": [
+      {
+        "sku_id": "1088",
+        "sku_name": "Sartén Excellence+ 24cm Fusion Core",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159471/2100139011_G3300402_SARTEN24CMCCEXCELLENCE--01-.jpg?v=639123224485830000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1699.0,
+    "list_price": 1699.0,
     "on_sale": false
   },
   {
