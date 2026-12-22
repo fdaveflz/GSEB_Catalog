@@ -63,6 +63,48 @@
     "on_sale": true
   },
   {
+    "name": "Picadora Manual 5-Second Chopper",
+    "reference": "2100105212",
+    "brand": "Tefal",
+    "category": "Contenedores de Alimentos y Bebidas",
+    "description": "5-Second Chopper: La revolución del corte para picar de forma perfecta en un abrir y cerrar de ojos. |  La tecnología inteligente y el diseño de esta picadora manual de alimentos garantizan resultados eficientes en todo tipo de ingredientes. | Simplemente coloca la base para picar, agrega los ingredientes, cierra la tapa y tire del asa. | Esta picadora manual ecológica está equipada con cuchillas independientes de acero inoxidable ultrarresistentes que pueden hacer frente a cualquier tipo de alimento, así como un sistema de bloqueo seguro que promete total tranquilidad. |Recipiente cristalino, con una generosa capacidad de 900 ml, permite controlar fácilmente el progreso del corte, con una base antideslizante para una total comodidad y estabilidad.",
+    "url": "https://www.tefalstore.cl/moulinex-picadora-manual-5-second-chopper/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000",
+    "skus": [
+      {
+        "sku_id": "194",
+        "sku_name": "Picadora Manual 5-Second Chopper",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 14990.0,
+    "list_price": 21990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Bateria de cocina Acero Inoxidable Daily Cook 10 Piezas Tefal",
+    "reference": "2100121274",
+    "brand": "Tefal",
+    "category": "Baterías de Cocina",
+    "description": "Batería de cocina Daily Cook: las innovadoras ollas de cocina de Tefal Daily Cook hacen que cocinar sea fácil y sin complicaciones.| Todo se reduce a las funciones inteligentes y convenientes de Daily Cook que ayudará que todas tus comidas diarias sean fáciles de cocinar. |Una tapa de vidrio única con un diseño articulado que garantiza una limpieza mínima y una cocina sin desorden, así como manijas ergonómicas que se mantienen frescas que ofrecen comodidad y conveniencia mientras cocina.| Las marcas de medición muy visibles en el interior de las ollas garantizan resultados perfectos y sin complicaciones. |Compatible con todas las estufas, incluida la de inducción. |Disfruta de resultados perfectos gracias a su base de inducción que garantiza una cocción uniforme",
+    "url": "https://www.tefalstore.cl/tefal-bateria-10-piezas-daily-cook/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205507/2100121274.png?v=639232636933170000",
+    "skus": [
+      {
+        "sku_id": "139",
+        "sku_name": "Bateria de cocina Acero Inoxidable DailyCook 10 Piezas",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205507/2100121274.png?v=639232636933170000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 84990.0,
+    "list_price": 119990.0,
+    "on_sale": true
+  },
+  {
     "name": "Batería de Cocina Ingenio Serenity 11 Piezas Rosado Tefal",
     "reference": "2100139679",
     "brand": "Tefal",
@@ -123,6 +165,27 @@
     "country": "Chile",
     "price": 259990.0,
     "list_price": 399990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Wok 28cm Excellence Cerámica FusionCore Tefal",
+    "reference": "2100137571",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
+    "url": "https://www.tefalstore.cl/wok-28cm-excellence-ceramica-fusioncore-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000",
+    "skus": [
+      {
+        "sku_id": "389",
+        "sku_name": "Wok 28 cm Excellence Cerámica FusionCore Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 43990.0,
+    "list_price": 54990.0,
     "on_sale": true
   },
   {
@@ -420,24 +483,24 @@
     "on_sale": true
   },
   {
-    "name": "Picadora Manual 5-Second Chopper",
-    "reference": "2100105212",
+    "name": "Wok 28 cm + Tapa Super Cook",
+    "reference": "2100123989",
     "brand": "Tefal",
-    "category": "Contenedores de Alimentos y Bebidas",
-    "description": "5-Second Chopper: La revolución del corte para picar de forma perfecta en un abrir y cerrar de ojos. |  La tecnología inteligente y el diseño de esta picadora manual de alimentos garantizan resultados eficientes en todo tipo de ingredientes. | Simplemente coloca la base para picar, agrega los ingredientes, cierra la tapa y tire del asa. | Esta picadora manual ecológica está equipada con cuchillas independientes de acero inoxidable ultrarresistentes que pueden hacer frente a cualquier tipo de alimento, así como un sistema de bloqueo seguro que promete total tranquilidad. |Recipiente cristalino, con una generosa capacidad de 900 ml, permite controlar fácilmente el progreso del corte, con una base antideslizante para una total comodidad y estabilidad.",
-    "url": "https://www.tefalstore.cl/moulinex-picadora-manual-5-second-chopper/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000",
+    "category": "Sartenes y Woks",
+    "description": "La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras. | Posee una base difusora que permite una conducción perfecta de calor. | No solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. | Compatible con todo tipo de cocinas, excepto inducción.",
+    "url": "https://www.tefalstore.cl/tefal-wok-28-cm---tapa-super-cook/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000",
     "skus": [
       {
-        "sku_id": "194",
-        "sku_name": "Picadora Manual 5-Second Chopper",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206387/2100105212.png?v=639241506147730000"
+        "sku_id": "207",
+        "sku_name": "Wok 28 cm + Tapa Super Cook",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 14990.0,
-    "list_price": 21990.0,
+    "price": 24990.0,
+    "list_price": 31990.0,
     "on_sale": true
   },
   {
@@ -462,24 +525,24 @@
     "on_sale": true
   },
   {
-    "name": "Bateria de cocina Acero Inoxidable Daily Cook 10 Piezas Tefal",
-    "reference": "2100121274",
-    "brand": "Tefal",
-    "category": "Baterías de Cocina",
-    "description": "Batería de cocina Daily Cook: las innovadoras ollas de cocina de Tefal Daily Cook hacen que cocinar sea fácil y sin complicaciones.| Todo se reduce a las funciones inteligentes y convenientes de Daily Cook que ayudará que todas tus comidas diarias sean fáciles de cocinar. |Una tapa de vidrio única con un diseño articulado que garantiza una limpieza mínima y una cocina sin desorden, así como manijas ergonómicas que se mantienen frescas que ofrecen comodidad y conveniencia mientras cocina.| Las marcas de medición muy visibles en el interior de las ollas garantizan resultados perfectos y sin complicaciones. |Compatible con todas las estufas, incluida la de inducción. |Disfruta de resultados perfectos gracias a su base de inducción que garantiza una cocción uniforme",
-    "url": "https://www.tefalstore.cl/tefal-bateria-10-piezas-daily-cook/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205507/2100121274.png?v=639232636933170000",
+    "name": "Plancha de Vapor Vertical ProStyle Negro Rowenta",
+    "reference": "1830006981",
+    "brand": "Rowenta",
+    "category": "Planchas Verticales",
+    "description": "Con cabezal de metal extragrande, potente chorro de vapor, Excelente precisión, Rápido calentamiento sólo en 45 seg. | 3 niveles de vapor. | Barra de tamaño ajustable. | Máxima durabilidad gracias a su filtro anti-calc. | Incluye cepillo para cabezal y gancho para colgar.",
+    "url": "https://www.tefalstore.cl/rowenta-plancha-vapor-vertical-pro-style/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205668/1830006981-01.jpg?v=639076473430270000",
     "skus": [
       {
-        "sku_id": "139",
-        "sku_name": "Bateria de cocina Acero Inoxidable DailyCook 10 Piezas",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205507/2100121274.png?v=639232636933170000"
+        "sku_id": "75",
+        "sku_name": "Plancha Vapor Vertical ProStyle",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205668/1830006981-01.jpg?v=639076473430270000"
       }
     ],
     "site": "Tefal Store Chile",
     "country": "Chile",
-    "price": 84990.0,
-    "list_price": 119990.0,
+    "price": 79990.0,
+    "list_price": 109990.0,
     "on_sale": true
   },
   {
@@ -564,27 +627,6 @@
     "country": "Chile",
     "price": 329990.0,
     "list_price": 399990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Sarten 26 CM Excellence Plus Fusion Core Tefal",
-    "reference": "2100142106",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "INQUEBRANTABLE: Experimenta FUSIONCORE—la revolución anti-rayaduras de Tefal. Núcleo de matriz infusionado para una resistencia imbatible contra utensilios de metal|\nCOCINA EXCEPCIONAL: Antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos con el tiempo. ¡Bon appétit!|\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡para el placer de compartir!|\nCALENTAMIENTO DEFINITIVO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier tipo de cocina (gas, inducción, etc.)|\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" es útil? Thermo-Signal se vuelve rojo sólido cuando tu sartén está lista para cocinar—¡logra un sellado impecable!|\nAPTO PARA HORNO, POSIBILIDADES DE COCCIÓN INFINITAS: Este utensilio de cocina es apto para horno hasta 250°C - ¡cocina, asa, sirve!|\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el número 1 mundial en utensilios de cocina. Calidad en la que puedes confiar, en cada comida",
-    "url": "https://www.tefalstore.cl/sarten-26-cm-excellence-plus-fusion-core-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206265/01-portada.jpg?v=639202415104570000",
-    "skus": [
-      {
-        "sku_id": "412",
-        "sku_name": "Sarten 26 CM Excellence Plus Fusion Core Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206265/01-portada.jpg?v=639202415104570000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 39990.0,
-    "list_price": 47990.0,
     "on_sale": true
   },
   {
@@ -714,6 +756,27 @@
     "on_sale": true
   },
   {
+    "name": "Sarten 24 CM Excellence Plus Fusion Core Tefal",
+    "reference": "2100139011",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "INQUEBRANTABLE: Experimenta FUSIONCORE—la revolución anti-rayaduras de Tefal. Núcleo de matriz infusionado para una resistencia imbatible contra utensilios de metal |\nCOCINA EXCEPCIONAL: Antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos con el tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡para el placer de compartir!|\nCALENTAMIENTO DEFINITIVO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier tipo de cocina (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" es útil? Thermo-Signal se vuelve rojo sólido cuando tu sartén está lista para cocinar—¡logra un sellado impecable! |\nAPTO PARA HORNO, POSIBILIDADES DE COCCIÓN INFINITAS: Este utensilio de cocina es apto para horno hasta 250°C - ¡cocina, asa, sirve!|\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el número 1 mundial en utensilios de cocina. Calidad en la que puedes confiar, en cada comida",
+    "url": "https://www.tefalstore.cl/sarten-24-cm-excellence-plus-fusion-core-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206240/01-imagen.jpg?v=639201689392800000",
+    "skus": [
+      {
+        "sku_id": "394",
+        "sku_name": "Sarten 24 CM Excellence Plus Fusion Core Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206240/01-imagen.jpg?v=639201689392800000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 36990.0,
+    "list_price": 44990.0,
+    "on_sale": true
+  },
+  {
     "name": "Sarten 28 CM Excellence Plus Fusion Core Tefal",
     "reference": "2100139012",
     "brand": "Tefal",
@@ -735,27 +798,6 @@
     "on_sale": true
   },
   {
-    "name": "Wok 28cm Excellence Cerámica FusionCore Tefal",
-    "reference": "2100137571",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "IRROMPIBLE: Experimenta FUSIONCORE—la revolución de Tefal a prueba de arañazos. Núcleo de matriz infusionada para una resistencia imbatible a los utensilios de metal |\nCOCCIÓN EXCEPCIONAL: Revestimiento cerámico antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos a lo largo del tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡por el placer de compartir! |\nCALENTAMIENTO MÁXIMO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier placa (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" era útil? Thermo-Signal se vuelve rojo sólido cuando tu utensilio de cocina está listo para cocinar—¡logra un sellado impecable! |\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el n.º 1 del mundo en utensilios de cocina. Calidad en la que puedes confiar, en cada comida.",
-    "url": "https://www.tefalstore.cl/wok-28cm-excellence-ceramica-fusioncore-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000",
-    "skus": [
-      {
-        "sku_id": "389",
-        "sku_name": "Wok 28 cm Excellence Cerámica FusionCore Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205835/01-portada.jpg?v=639106678433230000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 43990.0,
-    "list_price": 54990.0,
-    "on_sale": true
-  },
-  {
     "name": "Licuadora de Inmersión Minipimer Infinyforce Pro 4 en 1 1200 W Moulinex",
     "reference": "7211003929",
     "brand": "Moulinex",
@@ -774,6 +816,27 @@
     "country": "Chile",
     "price": 59990.0,
     "list_price": 99990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
+    "reference": "8010001435",
+    "brand": "Krups",
+    "category": "Cafeteras Automáticas",
+    "description": "SABOR PERFECTO: 6 bebidas únicas de café y latte elaboradas con granos de café recién molidos, optimizadas por las tecnologías Barista Inside y Milk Maestro para garantizar una calidad excepcional.|\nTECNOLOGÍA MILK MAESTRO: Máquina de café automática equipada con tecnología exclusiva que ofrece espuma caliente perfecta con solo un toque—para preparar cafés y lattes con calidad de barista de forma sencilla.|\nFÁCIL DE USAR Y PERSONALIZAR: Selección directa de bebidas y acceso sencillo a los ajustes—elige el volumen, la intensidad y la cantidad de espuma caliente, desde ligera hasta generosa.|\nFÁCIL DE LIMPIAR: Proceso de limpieza automática completo tres veces al año con pastilla limpiadora, para una limpieza sin esfuerzo.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\n100 % APTA PARA LAVAVAJILLAS: Además de la limpieza automática, todas las piezas del recipiente de leche son desmontables y aptas para lavavajillas, lo que garantiza una limpieza sencilla, higiene perfecta y resultados deliciosos—taza tras taza.|\nMANTENIMIENTO FÁCIL: La cafetera automática te guía mediante alertas luminosas.|\nDISEÑO COMPACTO: Diseño que ahorra espacio y se adapta discretamente a cualquier lugar.|\nCONTENIDO DE LA CAJA: Máquina de café automática Sensation Milk, recipiente de leche Milk Maestro, 10 pastillas limpiadoras, 4 descalcificadores, 2 cartuchos de filtro.",
+    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-full-auto-sensation-milk---kit-accesorios/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000",
+    "skus": [
+      {
+        "sku_id": "376",
+        "sku_name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 549990.0,
+    "list_price": 699990.0,
     "on_sale": true
   },
   {
@@ -1092,27 +1155,6 @@
     "on_sale": true
   },
   {
-    "name": "Bateria de cocina Antiadherente Enhance 10 PCS Tefal",
-    "reference": "2100126319",
-    "brand": "Tefal",
-    "category": "Baterías de Cocina",
-    "description": "Revestimiento antiadherente de Titanio de alta calidad que ofrece un excelente rendimiento anti rayaduras.|\nCuenta con mangos ergonómicos para una fácil manipulación de sartenes y ollas.|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos para cocinar.|\ngarantizando mantener sus nutrientes, vitaminas y minerales.|\nCompatible con todas las cocinas, incluida inducción.|\nTodos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nEste set de 10 piezas, está compuesto por: Sartenes 22/26 cm/ Cacerola 16/18/20 cm + tapas/ Olla 24 cm + tapa.",
-    "url": "https://www.tefalstore.cl/set-10-piezas-tefal-enhance/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206433/foto-1-enhance.jpg?v=639241506868700000",
-    "skus": [
-      {
-        "sku_id": "271",
-        "sku_name": "Bateria de cocina Antiadherente Enhance 10 PCS",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206433/foto-1-enhance.jpg?v=639241506868700000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 89990.0,
-    "list_price": 139990.0,
-    "on_sale": true
-  },
-  {
     "name": "Bateria de cocina Antiadherente Easy Care 20 Piezas Negro Tefal",
     "reference": "2100124692",
     "brand": "Tefal",
@@ -1215,27 +1257,6 @@
     "country": "Chile",
     "price": 74990.0,
     "list_price": 109990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Wok 28 cm + Tapa Super Cook",
-    "reference": "2100123989",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "La línea Super Cook de Tefal, cuenta con el exclusivo antiadherente de Titanio de larga duración, cuyo principal beneficio es su resistencia a las rayaduras. | Posee una base difusora que permite una conducción perfecta de calor. | No solo tendrás excelentes resultados gracias a sus beneficios, también contarás con el  nuevo sistema Thermo-Signal,   indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos a cocinar con lo que mantendrás los nutrientes, vitaminas y minerales de todos tus alimentos. | Compatible con todo tipo de cocinas, excepto inducción.",
-    "url": "https://www.tefalstore.cl/tefal-wok-28-cm---tapa-super-cook/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000",
-    "skus": [
-      {
-        "sku_id": "207",
-        "sku_name": "Wok 28 cm + Tapa Super Cook",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205467/microsoftteams-image-1-e3aee0c7-539a-4329-96ce-086eef63dd77.jpg?v=639035774971430000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 24990.0,
-    "list_price": 31990.0,
     "on_sale": true
   },
   {
@@ -1386,27 +1407,6 @@
     "on_sale": true
   },
   {
-    "name": "Plancha de Vapor Vertical ProStyle Negro Rowenta",
-    "reference": "1830006981",
-    "brand": "Rowenta",
-    "category": "Planchas Verticales",
-    "description": "Con cabezal de metal extragrande, potente chorro de vapor, Excelente precisión, Rápido calentamiento sólo en 45 seg. | 3 niveles de vapor. | Barra de tamaño ajustable. | Máxima durabilidad gracias a su filtro anti-calc. | Incluye cepillo para cabezal y gancho para colgar.",
-    "url": "https://www.tefalstore.cl/rowenta-plancha-vapor-vertical-pro-style/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205668/1830006981-01.jpg?v=639076473430270000",
-    "skus": [
-      {
-        "sku_id": "75",
-        "sku_name": "Plancha Vapor Vertical ProStyle",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205668/1830006981-01.jpg?v=639076473430270000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 79990.0,
-    "list_price": 109990.0,
-    "on_sale": true
-  },
-  {
     "name": "Cafetera Espresso Full Auto",
     "reference": "8000035039",
     "brand": "Krups",
@@ -1467,6 +1467,27 @@
     "country": "Chile",
     "price": 79990.0,
     "list_price": 129990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Sarten 26 CM Excellence Plus Fusion Core Tefal",
+    "reference": "2100142106",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "INQUEBRANTABLE: Experimenta FUSIONCORE—la revolución anti-rayaduras de Tefal. Núcleo de matriz infusionado para una resistencia imbatible contra utensilios de metal|\nCOCINA EXCEPCIONAL: Antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos con el tiempo. ¡Bon appétit!|\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡para el placer de compartir!|\nCALENTAMIENTO DEFINITIVO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier tipo de cocina (gas, inducción, etc.)|\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" es útil? Thermo-Signal se vuelve rojo sólido cuando tu sartén está lista para cocinar—¡logra un sellado impecable!|\nAPTO PARA HORNO, POSIBILIDADES DE COCCIÓN INFINITAS: Este utensilio de cocina es apto para horno hasta 250°C - ¡cocina, asa, sirve!|\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el número 1 mundial en utensilios de cocina. Calidad en la que puedes confiar, en cada comida",
+    "url": "https://www.tefalstore.cl/sarten-26-cm-excellence-plus-fusion-core-tefal/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206265/01-portada.jpg?v=639202415104570000",
+    "skus": [
+      {
+        "sku_id": "412",
+        "sku_name": "Sarten 26 CM Excellence Plus Fusion Core Tefal",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206265/01-portada.jpg?v=639202415104570000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 39990.0,
+    "list_price": 47990.0,
     "on_sale": true
   },
   {
@@ -1533,27 +1554,6 @@
     "on_sale": true
   },
   {
-    "name": "Sarten 24 CM Excellence Plus Fusion Core Tefal",
-    "reference": "2100139011",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "INQUEBRANTABLE: Experimenta FUSIONCORE—la revolución anti-rayaduras de Tefal. Núcleo de matriz infusionado para una resistencia imbatible contra utensilios de metal |\nCOCINA EXCEPCIONAL: Antiadherente extremadamente resistente y de alto rendimiento para resultados de cocción 100% perfectos con el tiempo. ¡Bon appétit! |\nSARTÉN PROFUNDA: Una forma profunda, robusta y versátil para cocinar de manera audaz y generosa, ¡para el placer de compartir!|\nCALENTAMIENTO DEFINITIVO: Experiencia de cocción definitiva gracias a una base de inducción de alta eficiencia para un calentamiento rápido y uniforme en cualquier tipo de cocina (gas, inducción, etc.) |\nSELLADO PERFECTO: ¿Sabías que el punto rojo \"T\" es útil? Thermo-Signal se vuelve rojo sólido cuando tu sartén está lista para cocinar—¡logra un sellado impecable! |\nAPTO PARA HORNO, POSIBILIDADES DE COCCIÓN INFINITAS: Este utensilio de cocina es apto para horno hasta 250°C - ¡cocina, asa, sirve!|\nNÚMERO UNO: Diseñado y fabricado en Francia por Tefal, el número 1 mundial en utensilios de cocina. Calidad en la que puedes confiar, en cada comida",
-    "url": "https://www.tefalstore.cl/sarten-24-cm-excellence-plus-fusion-core-tefal/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206240/01-imagen.jpg?v=639201689392800000",
-    "skus": [
-      {
-        "sku_id": "394",
-        "sku_name": "Sarten 24 CM Excellence Plus Fusion Core Tefal",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206240/01-imagen.jpg?v=639201689392800000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 36990.0,
-    "list_price": 44990.0,
-    "on_sale": true
-  },
-  {
     "name": "Sartén 28cm Excellence Cerámica Fusioncore Tefal",
     "reference": "2100137574",
     "brand": "Tefal",
@@ -1593,27 +1593,6 @@
     "country": "Chile",
     "price": 18990.0,
     "list_price": 24990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
-    "reference": "8010001435",
-    "brand": "Krups",
-    "category": "Cafeteras Automáticas",
-    "description": "SABOR PERFECTO: 6 bebidas únicas de café y latte elaboradas con granos de café recién molidos, optimizadas por las tecnologías Barista Inside y Milk Maestro para garantizar una calidad excepcional.|\nTECNOLOGÍA MILK MAESTRO: Máquina de café automática equipada con tecnología exclusiva que ofrece espuma caliente perfecta con solo un toque—para preparar cafés y lattes con calidad de barista de forma sencilla.|\nFÁCIL DE USAR Y PERSONALIZAR: Selección directa de bebidas y acceso sencillo a los ajustes—elige el volumen, la intensidad y la cantidad de espuma caliente, desde ligera hasta generosa.|\nFÁCIL DE LIMPIAR: Proceso de limpieza automática completo tres veces al año con pastilla limpiadora, para una limpieza sin esfuerzo.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\n100 % APTA PARA LAVAVAJILLAS: Además de la limpieza automática, todas las piezas del recipiente de leche son desmontables y aptas para lavavajillas, lo que garantiza una limpieza sencilla, higiene perfecta y resultados deliciosos—taza tras taza.|\nMANTENIMIENTO FÁCIL: La cafetera automática te guía mediante alertas luminosas.|\nDISEÑO COMPACTO: Diseño que ahorra espacio y se adapta discretamente a cualquier lugar.|\nCONTENIDO DE LA CAJA: Máquina de café automática Sensation Milk, recipiente de leche Milk Maestro, 10 pastillas limpiadoras, 4 descalcificadores, 2 cartuchos de filtro.",
-    "url": "https://www.tefalstore.cl/krups-cafetera-espresso-full-auto-sensation-milk---kit-accesorios/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000",
-    "skus": [
-      {
-        "sku_id": "376",
-        "sku_name": "Cafetera Espresso Full Auto Sensation Milk + Kit Accesorios",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205615/01-portada.png?v=639051227130100000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 549990.0,
-    "list_price": 699990.0,
     "on_sale": true
   },
   {
@@ -1692,27 +1671,6 @@
         "sku_id": "354",
         "sku_name": "Cafetera Espresso Authentic Black",
         "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205130/01-portada.jpg?v=638929621484370000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 109990.0,
-    "list_price": 179990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Cafetera Espresso Authentic Grey Krups",
-    "reference": "8010001296",
-    "brand": "Krups",
-    "category": "Cafeteras Espresso",
-    "description": "EXTRACCIÓN DE SABOR COMPLETO: Disfruta de un auténtico espresso con crema perfecta, gracias a la presión de 15 bares y una caldera que mantiene la temperatura del agua constante para una extracción excelente.|\nFÁCIL DE USAR Y DOMINAR: Una taza, dos tazas o espuma de leche: el selector manual inclinado y frontal ofrece un control intuitivo al alcance de tu mano.|\nDISEÑO ÚNICO E INGENIOSO: KRUPS lleva su experiencia en café un paso más allá, con una estética elegante y acabado gris claro de estilo moderno, además de patas de goma grandes para mayor estabilidad y almacenamiento inteligente de los filtros.|\nESPUMA DE LECHE DELICIOSA: Espuma leche fácilmente para preparar cappuccinos cremosos y más, gracias a la boquilla de vapor integrada en la máquina.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\nDEPÓSITO DE AGUA PRÁCTICO: Disfruta taza tras taza sin necesidad de rellenar, gracias al depósito de agua de 2 L, con ventana frontal del nivel de agua y diseño desmontable para un manejo sencillo.|\nPORTAFILTRO DE FÁCIL VACIADO: Retira los restos de café con facilidad y evita perder el filtro en la basura, gracias al diseño inteligente con gancho en el portafiltro.|\nCAFÉ A TU MANERA: Elige entre café fresco o molido y utiliza uno de los dos filtros incluidos en el paquete—para una o dos tazas.|\nUSA TU TAZA FAVORITA: La taza adecuada para cada bebida: nuestra ingeniosa y compacta máquina de espresso manual se adapta a cualquier taza o pocillo que elijas.|\nCONTENIDO DE LA CAJA: Máquina de espresso manual C40 auténtica, cuchara dosificadora con prensador, filtro para una taza, filtro para dos tazas, portafiltro.",
-    "url": "https://www.tefalstore.cl/cafetera-espresso-authentic-grey-krups/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205275/proyecto-nuevo-37.png?v=638942476975570000",
-    "skus": [
-      {
-        "sku_id": "352",
-        "sku_name": "Cafetera Espresso Authentic Gris",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205275/proyecto-nuevo-37.png?v=638942476975570000"
       }
     ],
     "site": "Tefal Store Chile",
@@ -2037,6 +1995,27 @@
     "on_sale": true
   },
   {
+    "name": "Bateria de cocina Antiadherente Enhance 10 PCS Tefal",
+    "reference": "2100126319",
+    "brand": "Tefal",
+    "category": "Baterías de Cocina",
+    "description": "Revestimiento antiadherente de Titanio de alta calidad que ofrece un excelente rendimiento anti rayaduras.|\nCuenta con mangos ergonómicos para una fácil manipulación de sartenes y ollas.|\nTecnología Thermo-Signal, indicador de temperatura de Tefal, que muestra el momento exacto en el que puedes poner tus alimentos para cocinar.|\ngarantizando mantener sus nutrientes, vitaminas y minerales.|\nCompatible con todas las cocinas, incluida inducción.|\nTodos nuestros antiadherentes son libres de PFOA, cadmio y plomo.|\nEste set de 10 piezas, está compuesto por: Sartenes 22/26 cm/ Cacerola 16/18/20 cm + tapas/ Olla 24 cm + tapa.",
+    "url": "https://www.tefalstore.cl/set-10-piezas-tefal-enhance/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206433/foto-1-enhance.jpg?v=639241506868700000",
+    "skus": [
+      {
+        "sku_id": "271",
+        "sku_name": "Bateria de cocina Antiadherente Enhance 10 PCS",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/206433/foto-1-enhance.jpg?v=639241506868700000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 89990.0,
+    "list_price": 139990.0,
+    "on_sale": true
+  },
+  {
     "name": "Olla 22 cm  + tapa Super Cook",
     "reference": "2100123980",
     "brand": "Tefal",
@@ -2331,6 +2310,27 @@
     "on_sale": true
   },
   {
+    "name": "Cafetera Espresso Authentic Grey Krups",
+    "reference": "8010001296",
+    "brand": "Krups",
+    "category": "Cafeteras Espresso",
+    "description": "EXTRACCIÓN DE SABOR COMPLETO: Disfruta de un auténtico espresso con crema perfecta, gracias a la presión de 15 bares y una caldera que mantiene la temperatura del agua constante para una extracción excelente.|\nFÁCIL DE USAR Y DOMINAR: Una taza, dos tazas o espuma de leche: el selector manual inclinado y frontal ofrece un control intuitivo al alcance de tu mano.|\nDISEÑO ÚNICO E INGENIOSO: KRUPS lleva su experiencia en café un paso más allá, con una estética elegante y acabado gris claro de estilo moderno, además de patas de goma grandes para mayor estabilidad y almacenamiento inteligente de los filtros.|\nESPUMA DE LECHE DELICIOSA: Espuma leche fácilmente para preparar cappuccinos cremosos y más, gracias a la boquilla de vapor integrada en la máquina.|\nREPARABILIDAD DE 15 AÑOS: Piezas de bajo costo disponibles en nuestros 6200 centros de reparación en todo el mundo, para reparaciones rápidas durante muchos años—como parte de nuestro compromiso con el medio ambiente y la reducción de residuos.|\nDEPÓSITO DE AGUA PRÁCTICO: Disfruta taza tras taza sin necesidad de rellenar, gracias al depósito de agua de 2 L, con ventana frontal del nivel de agua y diseño desmontable para un manejo sencillo.|\nPORTAFILTRO DE FÁCIL VACIADO: Retira los restos de café con facilidad y evita perder el filtro en la basura, gracias al diseño inteligente con gancho en el portafiltro.|\nCAFÉ A TU MANERA: Elige entre café fresco o molido y utiliza uno de los dos filtros incluidos en el paquete—para una o dos tazas.|\nUSA TU TAZA FAVORITA: La taza adecuada para cada bebida: nuestra ingeniosa y compacta máquina de espresso manual se adapta a cualquier taza o pocillo que elijas.|\nCONTENIDO DE LA CAJA: Máquina de espresso manual C40 auténtica, cuchara dosificadora con prensador, filtro para una taza, filtro para dos tazas, portafiltro.",
+    "url": "https://www.tefalstore.cl/cafetera-espresso-authentic-grey-krups/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205275/proyecto-nuevo-37.png?v=638942476975570000",
+    "skus": [
+      {
+        "sku_id": "352",
+        "sku_name": "Cafetera Espresso Authentic Gris",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/205275/proyecto-nuevo-37.png?v=638942476975570000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 109990.0,
+    "list_price": 179990.0,
+    "on_sale": true
+  },
+  {
     "name": "Batería de cocina antiadherente 16 piezas Culinare Champagne Tefal",
     "reference": "2100112169",
     "brand": "Tefal",
@@ -2391,27 +2391,6 @@
     "country": "Chile",
     "price": 69990.0,
     "list_price": 99990.0,
-    "on_sale": true
-  },
-  {
-    "name": "Cacerola 16 cm acero inoxidable Primary",
-    "reference": "2100120952",
-    "brand": "Tefal",
-    "category": "Sartenes y Woks",
-    "description": "\"Hecha de acero inoxidable de alta calidad y  diseñada para una larga vida útil. | Ideales para cocinar comidas diarias como pastas o arroz, así como para cocinar a fuego lento, hervir y cocinar salsas.|\nCuenta con graduaciónes interiores para dosificar facilmente, tapa de Cristal transparente para revisar tus preparaciónes sin tener que levantar la tapa y bordes convenientes para verter y  mantener tu cocina impecable!|\nApta para todo tipo de cocinas, incluso inducción.\"",
-    "url": "https://www.tefalstore.cl/tefal-cacerola-16-cm-acero-inoxidable-primary/p",
-    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204891/digital-e3082404-primary-saucepan-20cm-05ja-4428-94515206-71e3-403d-8c87-b14e782228e9.png?v=638913180580870000",
-    "skus": [
-      {
-        "sku_id": "311",
-        "sku_name": "Cacerola 16 cm acero inoxidable Primary",
-        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204891/digital-e3082404-primary-saucepan-20cm-05ja-4428-94515206-71e3-403d-8c87-b14e782228e9.png?v=638913180580870000"
-      }
-    ],
-    "site": "Tefal Store Chile",
-    "country": "Chile",
-    "price": 18990.0,
-    "list_price": 21990.0,
     "on_sale": true
   },
   {
@@ -3000,6 +2979,27 @@
     "country": "Chile",
     "price": 64990.0,
     "list_price": 119990.0,
+    "on_sale": true
+  },
+  {
+    "name": "Cacerola 16 cm acero inoxidable Primary",
+    "reference": "2100120952",
+    "brand": "Tefal",
+    "category": "Sartenes y Woks",
+    "description": "\"Hecha de acero inoxidable de alta calidad y  diseñada para una larga vida útil. | Ideales para cocinar comidas diarias como pastas o arroz, así como para cocinar a fuego lento, hervir y cocinar salsas.|\nCuenta con graduaciónes interiores para dosificar facilmente, tapa de Cristal transparente para revisar tus preparaciónes sin tener que levantar la tapa y bordes convenientes para verter y  mantener tu cocina impecable!|\nApta para todo tipo de cocinas, incluso inducción.\"",
+    "url": "https://www.tefalstore.cl/tefal-cacerola-16-cm-acero-inoxidable-primary/p",
+    "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204891/digital-e3082404-primary-saucepan-20cm-05ja-4428-94515206-71e3-403d-8c87-b14e782228e9.png?v=638913180580870000",
+    "skus": [
+      {
+        "sku_id": "311",
+        "sku_name": "Cacerola 16 cm acero inoxidable Primary",
+        "image": "https://tefalstorecl.vteximg.com.br/arquivos/ids/204891/digital-e3082404-primary-saucepan-20cm-05ja-4428-94515206-71e3-403d-8c87-b14e782228e9.png?v=638913180580870000"
+      }
+    ],
+    "site": "Tefal Store Chile",
+    "country": "Chile",
+    "price": 18990.0,
+    "list_price": 21990.0,
     "on_sale": true
   },
   {
