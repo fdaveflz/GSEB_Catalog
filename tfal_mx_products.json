@@ -987,27 +987,6 @@
     "on_sale": true
   },
   {
-    "name": "Robot de Cocina Easy Soup",
-    "reference": "7211419521",
-    "brand": "T-fal",
-    "category": "Licuadoras",
-    "description": "* VERSATILIDAD CON 5 PROGRAMAS AUTOMÁTICOS: Este robot de cocina ofrece programas específicamente diseñados para preparar sopas, cremas, papillas y batidos, además de contar con una función de autolimpieza para mayor comodidad.\n* CAPACIDAD ÓPTIMA DE 1.2 L: Su tamaño ideal permite elaborar de 1 a 4 porciones, perfecto para familias pequeñas o preparaciones individuales, maximizando la eficiencia en la cocina.\n* FUNCIÓN AUTOMÁTICA DE MANTENER CALIENTE: Mantiene tus comidas a la temperatura adecuada con una función automática que conserva el calor durante 40 minutos después de la preparación.\n* POTENTE MOTOR DE 800 WATTS: Con alta potencia, garantiza un rendimiento eficaz al mezclar y calentar ingredientes, optimizando tiempo y resultados en cada preparación.\n* DISEÑO COMPACTO Y FÁCIL DE LIMPIAR: Su exterior de plástico es sencillo de limpiar, y el diseño compacto hace que se ajuste perfectamente a cualquier espacio de cocina, sin ocupar demasiado lugar.",
-    "url": "https://www.t-fal.com.mx/robot-de-cocina-easy-soup/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159742/7211419521_BL8411X0_SOUP MAKER 00.webp?v=639150824575100000",
-    "skus": [
-      {
-        "sku_id": "1009",
-        "sku_name": "Robot de Cocina Easy Soup",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159742/7211419521_BL8411X0_SOUP MAKER 00.webp?v=639150824575100000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 1799.0,
-    "list_price": 2399.0,
-    "on_sale": true
-  },
-  {
     "name": "Licuadora 10 V Vaso Vidrio Infinyforce XL",
     "reference": "5861033121",
     "brand": "T-fal",
@@ -2478,6 +2457,27 @@
     "on_sale": true
   },
   {
+    "name": "Robot de Cocina Easy Soup",
+    "reference": "7211419521",
+    "brand": "T-fal",
+    "category": "Licuadoras",
+    "description": "* VERSATILIDAD CON 5 PROGRAMAS AUTOMÁTICOS: Este robot de cocina ofrece programas específicamente diseñados para preparar sopas, cremas, papillas y batidos, además de contar con una función de autolimpieza para mayor comodidad.\n* CAPACIDAD ÓPTIMA DE 1.2 L: Su tamaño ideal permite elaborar de 1 a 4 porciones, perfecto para familias pequeñas o preparaciones individuales, maximizando la eficiencia en la cocina.\n* FUNCIÓN AUTOMÁTICA DE MANTENER CALIENTE: Mantiene tus comidas a la temperatura adecuada con una función automática que conserva el calor durante 40 minutos después de la preparación.\n* POTENTE MOTOR DE 800 WATTS: Con alta potencia, garantiza un rendimiento eficaz al mezclar y calentar ingredientes, optimizando tiempo y resultados en cada preparación.\n* DISEÑO COMPACTO Y FÁCIL DE LIMPIAR: Su exterior de plástico es sencillo de limpiar, y el diseño compacto hace que se ajuste perfectamente a cualquier espacio de cocina, sin ocupar demasiado lugar.",
+    "url": "https://www.t-fal.com.mx/robot-de-cocina-easy-soup/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159742/7211419521_BL8411X0_SOUP MAKER 00.webp?v=639150824575100000",
+    "skus": [
+      {
+        "sku_id": "1009",
+        "sku_name": "Robot de Cocina Easy Soup",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159742/7211419521_BL8411X0_SOUP MAKER 00.webp?v=639150824575100000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 1799.0,
+    "list_price": 2399.0,
+    "on_sale": true
+  },
+  {
     "name": "Licuadora Vaso Vidrio Ultraforce Auto",
     "reference": "5861035291",
     "brand": "T-fal",
@@ -3717,27 +3717,6 @@
     "on_sale": true
   },
   {
-    "name": "Set de cuchillas para licuadoras vaso vidrio del rango Optimix, Powermix e Infinyforce",
-    "reference": "5861036616",
-    "brand": "T-fal",
-    "category": "Accesorios Y Repuestos",
-    "description": "<br>",
-    "url": "https://www.t-fal.com.mx/set-de-cuchillas-para-licuadoras-vaso-vidrio-del-rango-optimix--powermix-e-infinyforce/p",
-    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159404/5861036616_XF25F0IX_PCUCHILLAOPTIMIX-POWERMIXV.VIDNGACC-01-.jpg?v=639119570253130000",
-    "skus": [
-      {
-        "sku_id": "1083",
-        "sku_name": "Set de cuchillas para licuadoras vaso vidrio del rango Optimix, Powermix e Infinyforce",
-        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159404/5861036616_XF25F0IX_PCUCHILLAOPTIMIX-POWERMIXV.VIDNGACC-01-.jpg?v=639119570253130000"
-      }
-    ],
-    "site": "T-Fal México",
-    "country": "México",
-    "price": 59.0,
-    "list_price": 59.0,
-    "on_sale": false
-  },
-  {
     "name": "Empaque/Junta para licuadoras vaso vidiro del rango Infinyforce xl y Ultraforce+",
     "reference": "5861032672",
     "brand": "T-fal",
@@ -3777,6 +3756,27 @@
     "country": "México",
     "price": 34.0,
     "list_price": 34.0,
+    "on_sale": false
+  },
+  {
+    "name": "Set de cuchillas para licuadoras vaso vidrio del rango Optimix, Powermix e Infinyforce",
+    "reference": "5861036616",
+    "brand": "T-fal",
+    "category": "Accesorios Y Repuestos",
+    "description": "<br>",
+    "url": "https://www.t-fal.com.mx/set-de-cuchillas-para-licuadoras-vaso-vidrio-del-rango-optimix--powermix-e-infinyforce/p",
+    "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159404/5861036616_XF25F0IX_PCUCHILLAOPTIMIX-POWERMIXV.VIDNGACC-01-.jpg?v=639119570253130000",
+    "skus": [
+      {
+        "sku_id": "1083",
+        "sku_name": "Set de cuchillas para licuadoras vaso vidrio del rango Optimix, Powermix e Infinyforce",
+        "image": "https://tfalmx.vteximg.com.br/arquivos/ids/159404/5861036616_XF25F0IX_PCUCHILLAOPTIMIX-POWERMIXV.VIDNGACC-01-.jpg?v=639119570253130000"
+      }
+    ],
+    "site": "T-Fal México",
+    "country": "México",
+    "price": 59.0,
+    "list_price": 59.0,
     "on_sale": false
   },
   {
